@@ -21,6 +21,6 @@ ENTITY state_of_biological_system_component
 END_ENTITY;
 ```
 
-[1]: state_of_system_component.md
-[2]: biological_system_component.md
-[3]: class_of_state_of_biological_system_component.md
+[1]: state_of_system_component
+[2]: biological_system_component
+[3]: class_of_state_of_biological_system_component

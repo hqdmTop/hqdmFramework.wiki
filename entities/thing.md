@@ -20,4 +20,4 @@ ENTITY thing
 END_ENTITY;
 ```
 
-[1]: class.md
+[1]: class

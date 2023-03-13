@@ -21,6 +21,6 @@ ENTITY state_of_sales_product_instance
 END_ENTITY;
 ```
 
-[1]: state_of_ordinary_functional_object.md
-[2]: sales_product_instance.md
-[3]: class_of_state_of_sales_product_instance.md
+[1]: state_of_ordinary_functional_object
+[2]: sales_product_instance
+[3]: class_of_state_of_sales_product_instance

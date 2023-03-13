@@ -21,7 +21,7 @@ ENTITY state_of_organization_component
 END_ENTITY;
 ```
 
-[1]: state_of_system_component.md
-[2]: state_of_socially_constructed_object.md
-[3]: organization_component.md
-[4]: class_of_state_of_organization_component.md
+[1]: state_of_system_component
+[2]: state_of_socially_constructed_object
+[3]: organization_component
+[4]: class_of_state_of_organization_component

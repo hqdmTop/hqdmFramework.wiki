@@ -22,6 +22,6 @@ ENTITY employment
 END_ENTITY;
 ```
 
-[1]: association.md
-[2]: employer.md
-[3]: employee.md
+[1]: association
+[2]: employer
+[3]: employee

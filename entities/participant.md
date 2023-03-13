@@ -22,8 +22,8 @@ ENTITY participant
 END_ENTITY;
 ```
 
-[1]: state.md
-[2]: activity.md
-[3]: association.md
-[4]: class_of_participant.md
-[5]: role.md
+[1]: state
+[2]: activity
+[3]: association
+[4]: class_of_participant
+[5]: role

@@ -21,5 +21,5 @@ ENTITY aggregation
 END_ENTITY;
 ```
 
-[1]: relationship.md
-[2]: spatio_temporal_extent.md
+[1]: relationship
+[2]: spatio_temporal_extent

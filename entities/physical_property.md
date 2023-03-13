@@ -23,6 +23,6 @@ ENTITY physical_property
 END_ENTITY;
 ```
 
-[1]: class_of_state.md
-[2]: class_of_physical_property.md
-[3]: kind_of_physical_property.md
+[1]: class_of_state
+[2]: class_of_physical_property
+[3]: kind_of_physical_property

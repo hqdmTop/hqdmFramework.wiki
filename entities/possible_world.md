@@ -19,5 +19,5 @@ ENTITY possible_world
 END_ENTITY;
 ```
 
-[1]: individual.md
-[2]: class_of_possible_world.md
+[1]: individual
+[2]: class_of_possible_world

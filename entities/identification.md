@@ -14,5 +14,5 @@ ENTITY identification
 END_ENTITY;
 ```
 
-[1]: representation_by_pattern.md
-[2]: thing.md
+[1]: representation_by_pattern
+[2]: thing

@@ -14,7 +14,7 @@ ENTITY kind_of_ordinary_functional_object
 END_ENTITY;
 ```
 
-[1]: class_of_ordinary_biological_object.md
-[2]: kind_of_ordinary_physical_object.md
-[3]: kind_of_biological_object.md
-[4]: kind_of_ordinary_biological_object.md
+[1]: class_of_ordinary_biological_object
+[2]: kind_of_ordinary_physical_object
+[3]: kind_of_biological_object
+[4]: kind_of_ordinary_biological_object

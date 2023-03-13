@@ -21,7 +21,7 @@ ENTITY biological_object
 END_ENTITY;
 ```
 
-[1]: state_of_biological_object.md
-[2]: physical_object.md
-[3]: class_of_biological_object.md
-[4]: kind_of_biological_object.md
+[1]: state_of_biological_object
+[2]: physical_object
+[3]: class_of_biological_object
+[4]: kind_of_biological_object

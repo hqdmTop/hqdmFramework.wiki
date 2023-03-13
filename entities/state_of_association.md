@@ -21,6 +21,6 @@ ENTITY state_of_association
 END_ENTITY;
 ```
 
-[1]: state.md
-[2]: association.md
-[3]: class_of_state_of_association.md
+[1]: state
+[2]: association
+[3]: class_of_state_of_association

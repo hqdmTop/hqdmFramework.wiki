@@ -14,6 +14,6 @@ ENTITY class_of_state_of_person
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_biological_system.md
-[2]: class_of_state_of_party.md
-[3]: state_of_person.md
+[1]: class_of_state_of_biological_system
+[2]: class_of_state_of_party
+[3]: state_of_person

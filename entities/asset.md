@@ -19,6 +19,6 @@ ENTITY asset
 END_ENTITY;
 ```
 
-[1]: state_of_physical_object.md
-[2]: participant.md
-[3]: ownership.md
+[1]: state_of_physical_object
+[2]: participant
+[3]: ownership

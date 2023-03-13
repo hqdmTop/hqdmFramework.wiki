@@ -22,4 +22,4 @@ END_ENTITY;
 ```
 
 [1]: activity
-[2]: class_of_state_of_activity.md
+[2]: class_of_state_of_activity

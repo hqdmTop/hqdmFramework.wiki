@@ -14,5 +14,5 @@ ENTITY money_asset
 END_ENTITY;
 ```
 
-[1]: asset.md
-[2]: state_of_amount_of_money.md
+[1]: asset
+[2]: state_of_amount_of_money

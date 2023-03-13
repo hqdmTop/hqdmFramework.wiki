@@ -23,7 +23,7 @@ ENTITY representation_by_pattern
 END_ENTITY;
 ```
 
-[1]: class_of_representation.md
-[2]: sign.md
-[3]: pattern.md
-[4]: recognizing_language_community.md
+[1]: class_of_representation
+[2]: sign
+[3]: pattern
+[4]: recognizing_language_community

@@ -14,5 +14,5 @@ ENTITY enumerated_class
 END_ENTITY;
 ```
 
-[1]: class.md
+[1]: class
 [2]: file

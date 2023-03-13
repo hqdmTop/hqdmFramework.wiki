@@ -21,7 +21,7 @@ ENTITY transfer_of_ownership_of_money
 END_ENTITY;
 ```
 
-[1]: transfer_of_ownership.md
-[2]: asset.md
-[3]: money_asset.md
-[4]: exchange_of_goods_and_money.md
+[1]: transfer_of_ownership
+[2]: asset
+[3]: money_asset
+[4]: exchange_of_goods_and_money

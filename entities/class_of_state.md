@@ -14,5 +14,5 @@ ENTITY class_of_state
 END_ENTITY;
 ```
 
-[1]: class_of_spatio_temporal_extent.md
-[2]: state.md
+[1]: class_of_spatio_temporal_extent
+[2]: state

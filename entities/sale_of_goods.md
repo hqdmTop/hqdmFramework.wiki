@@ -22,6 +22,6 @@ ENTITY sale_of_goods
 END_ENTITY;
 ```
 
-[1]: agreement_process.md
-[2]: offer_and_acceptance_for_goods.md
-[3]: exchange_of_goods_and_money.md
+[1]: agreement_process
+[2]: offer_and_acceptance_for_goods
+[3]: exchange_of_goods_and_money

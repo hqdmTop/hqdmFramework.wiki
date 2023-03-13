@@ -20,5 +20,5 @@ ENTITY relationship
 END_ENTITY;
 ```
 
-[1]: abstract_object.md
-[2]: class_of_relationship.md
+[1]: abstract_object
+[2]: class_of_relationship

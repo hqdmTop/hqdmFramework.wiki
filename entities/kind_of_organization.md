@@ -15,6 +15,6 @@ ENTITY kind_of_organization
 END_ENTITY;
 ```
 
-[1]: class_of_organization.md
-[2]: kind_of_party.md
-[3]: kind_of_socially_constructed_object.md
+[1]: class_of_organization
+[2]: kind_of_party
+[3]: kind_of_socially_constructed_object

@@ -13,5 +13,5 @@ ENTITY class_of_representation;
 END_ENTITY;
 ```
 
-[1]: class_of_association.md
-[2]: representation_by_sign.md
+[1]: class_of_association
+[2]: representation_by_sign

@@ -19,6 +19,6 @@ ENTITY owner
 END_ENTITY;
 ```
 
-[1]: state_of_party.md
-[2]: participant.md
-[3]: ownership.md
+[1]: state_of_party
+[2]: participant
+[3]: ownership

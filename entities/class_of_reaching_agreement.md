@@ -19,6 +19,6 @@ ENTITY class_of_reaching_agreement
 END_ENTITY;
 ```
 
-[1]: class_of_socially_constructed_activity.md
-[2]: reaching_agreement.md
-[3]: class_of_agreement_process.md
+[1]: class_of_socially_constructed_activity
+[2]: reaching_agreement
+[3]: class_of_agreement_process

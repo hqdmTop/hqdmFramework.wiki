@@ -16,6 +16,6 @@ ENTITY class_of_individual
 END_ENTITY;
 ```
 
-[1]: class_of_state.md
-[2]: individual.md
-[3]: state.md
+[1]: class_of_state
+[2]: individual
+[3]: state

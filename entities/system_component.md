@@ -23,7 +23,7 @@ ENTITY system_component
 END_ENTITY;
 ```
 
-[1]: physical_object.md
-[2]: system.md
-[3]: ordinary_physical_object.md
-[4]: class_of_system_component.md
+[1]: physical_object
+[2]: system
+[3]: ordinary_physical_object
+[4]: class_of_system_component

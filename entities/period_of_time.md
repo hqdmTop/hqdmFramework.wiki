@@ -21,6 +21,6 @@ ENTITY period_of_time
 END_ENTITY;
 ```
 
-[1]: state.md
-[2]: possible_world.md
-[3]: class_of_period_of_time.md
+[1]: state
+[2]: possible_world
+[3]: class_of_period_of_time

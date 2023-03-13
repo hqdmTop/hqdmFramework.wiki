@@ -21,5 +21,5 @@ ENTITY specialization
 END_ENTITY;
 ```
 
-[1]: relationship.md
-[2]: class.md
+[1]: relationship
+[2]: class

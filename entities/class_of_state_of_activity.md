@@ -14,5 +14,5 @@ ENTITY class_of_state_of_activity
 END_ENTITY;
 ```
 
-[1]: class_of_state.md
-[2]: class_of_activity.md
+[1]: class_of_state
+[2]: class_of_activity

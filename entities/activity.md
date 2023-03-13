@@ -34,9 +34,9 @@ ENTITY activity
 END_ENTITY;
 ```
 
-[1]: individual.md
-[2]: event.md
-[3]: thing.md
-[4]: class_of_activity.md
-[5]: kind_of_activity.md
-[6]: participant.md
+[1]: individual
+[2]: event
+[3]: thing
+[4]: class_of_activity
+[5]: kind_of_activity
+[6]: participant

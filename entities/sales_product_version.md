@@ -21,5 +21,5 @@ ENTITY sales_product_version
 END_ENTITY;
 ```
 
-[1]: class_of_sales_product_instance.md
-[2]: sales_product.md
+[1]: class_of_sales_product_instance
+[2]: sales_product

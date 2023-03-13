@@ -14,5 +14,5 @@ ENTITY unit_of_measure
 END_ENTITY;
 ```
 
-[1]: function_.md
-[2]: scale.md
+[1]: function_
+[2]: scale

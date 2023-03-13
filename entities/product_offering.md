@@ -19,5 +19,5 @@ ENTITY product_offering
 END_ENTITY;
 ```
 
-[1]: offering.md
-[2]: sales_product.md
+[1]: offering
+[2]: sales_product

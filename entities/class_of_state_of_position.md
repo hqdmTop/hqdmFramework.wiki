@@ -14,5 +14,5 @@ ENTITY class_of_state_of_position
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_organization_component.md
-[2]: state_of_position.md
+[1]: class_of_state_of_organization_component
+[2]: state_of_position

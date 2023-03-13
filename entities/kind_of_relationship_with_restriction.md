@@ -19,5 +19,5 @@ ENTITY kind_of_relationship_with_restriction
 END_ENTITY;
 ```
 
-[1]: kind_of_relationship_with_signature.md
-[2]: classification.md
+[1]: kind_of_relationship_with_signature
+[2]: classification

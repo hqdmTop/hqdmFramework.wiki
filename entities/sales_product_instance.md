@@ -19,5 +19,5 @@ ENTITY sales_product_instance
 END_ENTITY;
 ```
 
-[1]: ordinary_functional_object.md
-[2]: class_of_sales_product_instance.md
+[1]: ordinary_functional_object
+[2]: class_of_sales_product_instance

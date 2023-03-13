@@ -22,6 +22,6 @@ ENTITY state_of_party
 END_ENTITY;
 ```
 
-[1]: state_of_system.md
-[2]: party.md
-[3]: class_of_state_of_party.md
+[1]: state_of_system
+[2]: party
+[3]: class_of_state_of_party

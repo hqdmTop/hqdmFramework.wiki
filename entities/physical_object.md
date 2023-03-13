@@ -21,6 +21,6 @@ ENTITY physical_object
 END_ENTITY;
 ```
 
-[1]: individual.md
-[2]: class_of_physical_object.md
-[3]: kind_of_physical_object.md
+[1]: individual
+[2]: class_of_physical_object
+[3]: kind_of_physical_object

@@ -21,5 +21,5 @@ ENTITY physical_quantity_range
 END_ENTITY;
 ```
 
-[1]: physical_property_range.md
-[2]: physical_quantity.md
+[1]: physical_property_range
+[2]: physical_quantity

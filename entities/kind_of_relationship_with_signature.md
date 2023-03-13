@@ -19,5 +19,5 @@ ENTITY kind_of_relationship_with_signature
 END_ENTITY;
 ```
 
-[1]: class_of_relationship.md
-[2]: defined_relationship.md
+[1]: class_of_relationship
+[2]: defined_relationship

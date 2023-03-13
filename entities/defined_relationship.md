@@ -21,6 +21,6 @@ ENTITY defined_relationship
 END_ENTITY;
 ```
 
-[1]: relationship.md
-[2]: kind_of_relationship_with_signature.md
-[3]: classification.md
+[1]: relationship
+[2]: kind_of_relationship_with_signature
+[3]: classification

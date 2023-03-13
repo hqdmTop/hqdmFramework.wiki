@@ -14,5 +14,5 @@ ENTITY kind_of_socially_constructed_object
 END_ENTITY;
 ```
 
-[1]: class_of_socially_constructed_object.md
-[2]: kind_of_intentionally_constructed_object.md
+[1]: class_of_socially_constructed_object
+[2]: kind_of_intentionally_constructed_object

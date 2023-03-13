@@ -26,6 +26,6 @@ ENTITY identification_of_physical_quantity
 END_ENTITY;
 ```
 
-[1]: identification.md
-[2]: physical_quantity.md
-[3]: scale.md
+[1]: identification
+[2]: physical_quantity
+[3]: scale

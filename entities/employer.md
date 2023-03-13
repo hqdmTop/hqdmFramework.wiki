@@ -19,5 +19,5 @@ ENTITY employer
 END_ENTITY;
 ```
 
-[1]: state_of_party.md
-[2]: employment.md
+[1]: state_of_party
+[2]: employment

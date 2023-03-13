@@ -23,7 +23,7 @@ ENTITY functional_object
 END_ENTITY;
 ```
 
-[1]: intentionally_constructed_object.md
-[2]: physical_object.md
-[3]: class_of_functional_object.md
-[4]: kind_of_functional_object.md
+[1]: intentionally_constructed_object
+[2]: physical_object
+[3]: class_of_functional_object
+[4]: kind_of_functional_object

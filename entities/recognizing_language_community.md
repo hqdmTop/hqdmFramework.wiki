@@ -19,6 +19,6 @@ ENTITY recognizing_language_community
 END_ENTITY;
 ```
 
-[1]: state_of_language_community.md
-[2]: pattern.md
-[3]: representation_by_sign.md
+[1]: state_of_language_community
+[2]: pattern
+[3]: representation_by_sign

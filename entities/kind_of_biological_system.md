@@ -21,7 +21,7 @@ ENTITY kind_of_biological_system
 END_ENTITY;
 ```
 
-[1]: class_of_biological_system.md
-[2]: kind_of_system.md
-[3]: role.md
-[4]: kind_of_biological_system_component.md
+[1]: class_of_biological_system
+[2]: kind_of_system
+[3]: role
+[4]: kind_of_biological_system_component

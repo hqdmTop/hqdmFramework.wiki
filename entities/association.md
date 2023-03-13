@@ -25,8 +25,8 @@ ENTITY association
 END_ENTITY;
 ```
 
-[1]: individual.md
-[2]: period_of_time.md
-[3]: class_of_association.md
-[4]: kind_of_association.md
-[5]: participant.md
+[1]: individual
+[2]: period_of_time
+[3]: class_of_association
+[4]: kind_of_association
+[5]: participant

@@ -21,7 +21,7 @@ ENTITY state_of_functional_system_component
 END_ENTITY;
 ```
 
-[1]: state_of_intentionally_constructed_object.md
-[2]: system_component.md
-[3]: functional_system_component.md
-[4]: class_of_functional_system_component.md
+[1]: state_of_intentionally_constructed_object
+[2]: system_component
+[3]: functional_system_component
+[4]: class_of_functional_system_component

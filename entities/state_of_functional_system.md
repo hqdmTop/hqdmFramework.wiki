@@ -21,7 +21,7 @@ ENTITY state_of_functional_system
 END_ENTITY;
 ```
 
-[1]: state_of_ordinary_functional_object.md
-[2]: state_of_system.md
-[3]: functional_system.md
-[4]: class_of_state_of_functional_system.md
+[1]: state_of_ordinary_functional_object
+[2]: state_of_system
+[3]: functional_system
+[4]: class_of_state_of_functional_system

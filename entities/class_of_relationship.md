@@ -14,5 +14,5 @@ ENTITY class_of_relationship
 END_ENTITY;
 ```
 
-[1]: class.md
-[2]: relationship.md
+[1]: class
+[2]: relationship

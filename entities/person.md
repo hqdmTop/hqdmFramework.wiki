@@ -21,8 +21,8 @@ ENTITY person
 END_ENTITY;
 ```
 
-[1]: biological_system.md
-[2]: state_of_person.md
-[3]: party.md
-[4]: class_of_person.md
-[5]: kind_of_person.md
+[1]: biological_system
+[2]: state_of_person
+[3]: party
+[4]: class_of_person
+[5]: kind_of_person

@@ -19,9 +19,9 @@ ENTITY person_in_position
 END_ENTITY;
 ```
 
-[1]: state_of_position.md
-[2]: state_of_person.md
-[3]: installed_object.md
-[4]: person.md
-[5]: position.md
-[6]: class_of_person_in_position.md
+[1]: state_of_position
+[2]: state_of_person
+[3]: installed_object
+[4]: person
+[5]: position
+[6]: class_of_person_in_position

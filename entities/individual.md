@@ -23,7 +23,7 @@ ENTITY individual
 END_ENTITY;
 ```
 
-[1]: spatio_temporal_extent.md
-[2]: individual.md
-[3]: class_of_individual.md
-[4]: kind_of_individual.md
+[1]: spatio_temporal_extent
+[2]: individual
+[3]: class_of_individual
+[4]: kind_of_individual

@@ -21,6 +21,6 @@ ENTITY state_of_sign
 END_ENTITY;
 ```
 
-[1]: state_of_socially_constructed_object.md
-[2]: sign.md
-[3]: class_of_state_of_sign.md
+[1]: state_of_socially_constructed_object
+[2]: sign
+[3]: class_of_state_of_sign

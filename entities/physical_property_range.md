@@ -21,5 +21,5 @@ ENTITY physical_property_range
 END_ENTITY;
 ```
 
-[1]: class_of_state.md
-[2]: physical_property.md
+[1]: class_of_state
+[2]: physical_property

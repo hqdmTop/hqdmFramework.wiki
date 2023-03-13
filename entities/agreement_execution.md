@@ -21,6 +21,6 @@ ENTITY agreement_execution
 END_ENTITY;
 ```
 
-[1]: socially_constructed_activity.md
-[2]: class_of_agreement_execution.md
-[3]: agreement_process.md
+[1]: socially_constructed_activity
+[2]: class_of_agreement_execution
+[3]: agreement_process

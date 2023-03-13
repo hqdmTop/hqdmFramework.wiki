@@ -26,8 +26,8 @@ ENTITY agree_contract
 END_ENTITY;
 ```
 
-[1]: reaching_agreement.md
-[2]: offer.md
-[3]: acceptance_of_offer.md
-[4]: class_of_agree_contract.md
-[5]: contract_process.md
+[1]: reaching_agreement
+[2]: offer
+[3]: acceptance_of_offer
+[4]: class_of_agree_contract
+[5]: contract_process

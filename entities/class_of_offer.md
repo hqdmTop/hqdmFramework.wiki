@@ -14,5 +14,5 @@ ENTITY class_of_offer
 END_ENTITY;
 ```
 
-[1]: class_of_socially_constructed_activity.md
-[2]: offer.md
+[1]: class_of_socially_constructed_activity
+[2]: offer

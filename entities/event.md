@@ -19,5 +19,5 @@ ENTITY event
 END_ENTITY;
 ```
 
-[1]: spatio_temporal_extent.md
-[2]: class_of_event.md
+[1]: spatio_temporal_extent
+[2]: class_of_event

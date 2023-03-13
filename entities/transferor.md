@@ -21,7 +21,7 @@ ENTITY transferor
 END_ENTITY;
 ```
 
-[1]: state_of_party.md
-[2]: participant.md
-[3]: owner.md
-[4]: transfer_of_ownership.md
+[1]: state_of_party
+[2]: participant
+[3]: owner
+[4]: transfer_of_ownership

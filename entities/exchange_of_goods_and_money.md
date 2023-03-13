@@ -25,7 +25,7 @@ ENTITY exchange_of_goods_and_money
 END_ENTITY;
 ```
 
-[1]: agreement_execution.md
-[2]: transfer_of_ownership.md
-[3]: transfer_of_ownership_of_money.md
-[4]: sale_of_goods.md
+[1]: agreement_execution
+[2]: transfer_of_ownership
+[3]: transfer_of_ownership_of_money
+[4]: sale_of_goods

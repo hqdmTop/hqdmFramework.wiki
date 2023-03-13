@@ -23,7 +23,7 @@ ENTITY intentionally_constructed_object
 END_ENTITY;
 ```
 
-[1]: individual.md
-[2]: state_of_intentionally_constructed_object.md
-[3]: class_of_intentionally_constructed_object.md
-[4]: kind_of_intentionally_constructed_object.md
+[1]: individual
+[2]: state_of_intentionally_constructed_object
+[3]: class_of_intentionally_constructed_object
+[4]: kind_of_intentionally_constructed_object

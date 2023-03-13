@@ -14,4 +14,4 @@ ENTITY composition
 END_ENTITY;
 ```
 
-[1]: aggregation.md
+[1]: aggregation

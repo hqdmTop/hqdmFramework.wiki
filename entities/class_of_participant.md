@@ -14,5 +14,5 @@ ENTITY class_of_participant
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_physical_object.md
-[2]: participant.md
+[1]: class_of_state_of_physical_object
+[2]: participant

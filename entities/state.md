@@ -22,6 +22,6 @@ ENTITY state
 END_ENTITY;
 ```
 
-[1]: spatio_temporal_extent.md
-[2]: individual.md
-[3]: class_of_state.md
+[1]: spatio_temporal_extent
+[2]: individual
+[3]: class_of_state

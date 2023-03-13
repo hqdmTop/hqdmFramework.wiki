@@ -15,5 +15,5 @@ ENTITY class_of_abstract_object
 END_ENTITY;
 ```
 
-[1]: class.md
-[2]: abstract_object.md
+[1]: class
+[2]: abstract_object

@@ -16,5 +16,5 @@ ENTITY kind_of_physical_quantity
 END_ENTITY;
 ```
 
-[1]: class_of_physical_quantity.md
-[2]: kind_of_physical_property.md
+[1]: class_of_physical_quantity
+[2]: kind_of_physical_property

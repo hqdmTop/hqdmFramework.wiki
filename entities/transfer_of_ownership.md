@@ -30,12 +30,12 @@ ENTITY transfer_of_ownership
 END_ENTITY;
 ```
 
-[1]: socially_constructed_activity.md
-[2]: ownership.md
-[3]: physical_object.md
-[4]: beginning_of_ownership.md
-[5]: ending_of_ownership.md
-[6]: asset.md
-[7]: exchange_of_goods_and_money.md
-[8]: transferee.md
-[9]: transferor.md
+[1]: socially_constructed_activity
+[2]: ownership
+[3]: physical_object
+[4]: beginning_of_ownership
+[5]: ending_of_ownership
+[6]: asset
+[7]: exchange_of_goods_and_money
+[8]: transferee
+[9]: transferor

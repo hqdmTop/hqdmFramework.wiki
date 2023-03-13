@@ -19,6 +19,6 @@ ENTITY class_of_agree_contract
 END_ENTITY;
 ```
 
-[1]: class_of_reaching_agreement.md
-[2]: agree_contract.md
-[3]: class_of_contract_process.md
+[1]: class_of_reaching_agreement
+[2]: agree_contract
+[3]: class_of_contract_process

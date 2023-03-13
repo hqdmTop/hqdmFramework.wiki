@@ -19,7 +19,7 @@ ENTITY installed_functional_system_component
 END_ENTITY;
 ```
 
-[1]: installed_object.md
-[2]: state_of_ordinary_functional_object.md
-[3]: state_of_functional_system_component.md
-[4]: class_of_installed_functional_system_component.md
+[1]: installed_object
+[2]: state_of_ordinary_functional_object
+[3]: state_of_functional_system_component
+[4]: class_of_installed_functional_system_component

@@ -19,5 +19,5 @@ ENTITY point_in_time
 END_ENTITY;
 ```
 
-[1]: event.md
-[2]: class_of_point_in_time.md
+[1]: event
+[2]: class_of_point_in_time

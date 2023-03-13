@@ -14,6 +14,6 @@ ENTITY kind_of_functional_system_component
 END_ENTITY;
 ```
 
-[1]: class_of_functional_system_component.md
-[2]: kind_of_system_component.md
-[3]: kind_of_functional_system_component.md
+[1]: class_of_functional_system_component
+[2]: kind_of_system_component
+[3]: kind_of_functional_system_component

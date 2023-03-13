@@ -14,6 +14,6 @@ ENTITY class_of_intentionally_constructed_object
 END_ENTITY;
 ```
 
-[1]: class_of_individual.md
-[2]: class_of_state_of_intentionally_constructed_object.md
-[3]: intentionally_constructed_object.md
+[1]: class_of_individual
+[2]: class_of_state_of_intentionally_constructed_object
+[3]: intentionally_constructed_object

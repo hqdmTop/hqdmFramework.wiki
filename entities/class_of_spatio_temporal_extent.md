@@ -24,6 +24,6 @@ ENTITY class_of_spatio_temporal_extent
 END_ENTITY;
 ```
 
-[1]: class.md
-[2]: spatio_temporal_extent.md
-[3]: class_of_class_of_spatio_temporal_extent.md
+[1]: class
+[2]: spatio_temporal_extent
+[3]: class_of_class_of_spatio_temporal_extent

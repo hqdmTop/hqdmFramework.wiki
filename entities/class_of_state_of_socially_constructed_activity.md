@@ -14,5 +14,5 @@ ENTITY class_of_state_of_socially_constructed_activity
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_socially_constructed_object.md
-[2]: state_of_socially_constructed_activity.md
+[1]: class_of_state_of_socially_constructed_object
+[2]: state_of_socially_constructed_activity

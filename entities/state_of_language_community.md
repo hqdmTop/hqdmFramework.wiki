@@ -19,5 +19,5 @@ ENTITY state_of_language_community
 END_ENTITY;
 ```
 
-[1]: state_of_organization.md
-[2]: language_community.md
+[1]: state_of_organization
+[2]: language_community

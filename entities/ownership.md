@@ -26,8 +26,8 @@ ENTITY ownership
 END_ENTITY;
 ```
 
-[1]: association.md
-[2]: owner.md
-[3]: asset.md
-[4]: ending_of_ownership.md
-[5]: beginning_of_ownership.md
+[1]: association
+[2]: owner
+[3]: asset
+[4]: ending_of_ownership
+[5]: beginning_of_ownership

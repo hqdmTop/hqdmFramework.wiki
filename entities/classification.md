@@ -23,6 +23,6 @@ ENTITY classification
 END_ENTITY;
 ```
 
-[1]: relationship.md
-[2]: thing.md
-[3]: class.md
+[1]: relationship
+[2]: thing
+[3]: class

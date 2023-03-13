@@ -14,5 +14,5 @@ ENTITY class_of_period_of_time
 END_ENTITY;
 ```
 
-[1]: class_of_state.md
-[2]: period_of_time.md
+[1]: class_of_state
+[2]: period_of_time

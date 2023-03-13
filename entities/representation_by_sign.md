@@ -28,9 +28,9 @@ ENTITY representation_by_sign
 END_ENTITY;
 ```
 
-[1]: association.md
-[2]: sign.md
-[3]: recognizing_language_community.md
-[4]: thing.md
-[5]: class_of_representation.md
-[6]: representation_by_pattern.md
+[1]: association
+[2]: sign
+[3]: recognizing_language_community
+[4]: thing
+[5]: class_of_representation
+[6]: representation_by_pattern

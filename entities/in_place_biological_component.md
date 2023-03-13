@@ -19,7 +19,7 @@ ENTITY in_place_biological_component
 END_ENTITY;
 ```
 
-[1]: installed_object.md
-[2]: state_of_ordinary_biological_object.md
-[3]: state_of_system_component.md
-[4]: class_of_in_place_biological_component.md
+[1]: installed_object
+[2]: state_of_ordinary_biological_object
+[3]: state_of_system_component
+[4]: class_of_in_place_biological_component

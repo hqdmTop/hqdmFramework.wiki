@@ -22,9 +22,9 @@ ENTITY party
 END_ENTITY;
 ```
 
-[1]: state_of_party.md
-[2]: system.md
-[3]: person.md
-[4]: organization.md
-[5]: class_of_party.md
-[6]: kind_of_party.md
+[1]: state_of_party
+[2]: system
+[3]: person
+[4]: organization
+[5]: class_of_party
+[6]: kind_of_party

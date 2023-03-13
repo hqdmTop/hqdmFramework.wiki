@@ -21,9 +21,9 @@ ENTITY role
 END_ENTITY;
 ```
 
-[1]: class_of_participant.md
-[2]: activity.md
-[3]: association.md
-[4]: participant.md
-[5]: class_of_activity.md
-[6]: class.md
+[1]: class_of_participant
+[2]: activity
+[3]: association
+[4]: participant
+[5]: class_of_activity
+[6]: class

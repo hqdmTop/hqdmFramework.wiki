@@ -21,6 +21,6 @@ ENTITY offer_for_goods
 END_ENTITY;
 ```
 
-[1]: offer.md
-[2]: exchange_of_goods_and_money.md
-[3]: offer_and_acceptance_for_goods.md
+[1]: offer
+[2]: exchange_of_goods_and_money
+[3]: offer_and_acceptance_for_goods

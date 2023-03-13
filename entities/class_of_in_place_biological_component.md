@@ -14,7 +14,7 @@ ENTITY class_of_in_place_biological_component
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_biological_system_component.md
-[2]: class_of_state_of_ordinary_biological_object.md
-[3]: class_of_installed_object.md
-[4]: in_place_biological_component.md
+[1]: class_of_state_of_biological_system_component
+[2]: class_of_state_of_ordinary_biological_object
+[3]: class_of_installed_object
+[4]: in_place_biological_component

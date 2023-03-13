@@ -25,5 +25,5 @@ ENTITY scale
 END_ENTITY;
 ```
 
-[1]: kind_of_physical_quantity.md
-[2]: unit_of_measure.md
+[1]: kind_of_physical_quantity
+[2]: unit_of_measure

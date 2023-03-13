@@ -39,10 +39,10 @@ ENTITY spatio_temporal_extent
 END_ENTITY;
 ```
 
-[1]: thing.md
-[2]: composition.md
-[3]: event.md
-[4]: possible_world.md
-[5]: class_of_spatio_temporal_extent.md
-[6]: temporal_composition.md
-[7]: aggregation.md
+[1]: thing
+[2]: composition
+[3]: event
+[4]: possible_world
+[5]: class_of_spatio_temporal_extent
+[6]: temporal_composition
+[7]: aggregation

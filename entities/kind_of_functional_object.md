@@ -19,8 +19,8 @@ ENTITY kind_of_functional_object
 END_ENTITY;
 ```
 
-[1]: class_of_functional_object.md
-[2]: kind_of_physical_object.md
-[3]: kind_of_intentionally_constructed_object.md
-[4]: kind_of_functional_object.md
-[5]: role.md
+[1]: class_of_functional_object
+[2]: kind_of_physical_object
+[3]: kind_of_intentionally_constructed_object
+[4]: kind_of_functional_object
+[5]: role

@@ -14,5 +14,5 @@ ENTITY kind_of_person
 END_ENTITY;
 ```
 
-[1]: class_of_person.md
-[2]: kind_of_party.md
+[1]: class_of_person
+[2]: kind_of_party

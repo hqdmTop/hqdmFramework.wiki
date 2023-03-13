@@ -25,8 +25,8 @@ ENTITY offering
 END_ENTITY;
 ```
 
-[1]: class_of_offer.md
-[2]: class_of_individual.md
-[3]: price.md
-[4]: party.md
-[5]: period_of_time.md
+[1]: class_of_offer
+[2]: class_of_individual
+[3]: price
+[4]: party
+[5]: period_of_time

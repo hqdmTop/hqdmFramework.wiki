@@ -16,4 +16,4 @@ ENTITY language_community
 END_ENTITY;
 ```
 
-[1]: organization.md
+[1]: organization

@@ -23,7 +23,7 @@ ENTITY functional_system_component
 END_ENTITY;
 ```
 
-[1]: intentionally_constructed_object.md
-[2]: functional_system.md
-[3]: class_of_functional_system_component.md
-[4]: kind_of_functional_system_component.md
+[1]: intentionally_constructed_object
+[2]: functional_system
+[3]: class_of_functional_system_component
+[4]: kind_of_functional_system_component

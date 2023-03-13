@@ -14,5 +14,5 @@ ENTITY ending_of_ownership
 END_ENTITY;
 ```
 
-[1]: event.md
-[2]: ownership.md
+[1]: event
+[2]: ownership

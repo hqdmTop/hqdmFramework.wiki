@@ -14,4 +14,4 @@ ENTITY kind_of_individual
 END_ENTITY;
 ```
 
-[1]: class_of_individual.md
+[1]: class_of_individual

@@ -15,4 +15,4 @@ ENTITY abstract_object
 END_ENTITY;
 ```
 
-[1]: thing.md
+[1]: thing

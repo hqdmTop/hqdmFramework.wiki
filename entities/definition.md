@@ -19,5 +19,5 @@ ENTITY definition
 END_ENTITY;
 ```
 
-[1]: representation_by_pattern.md
-[2]: class.md
+[1]: representation_by_pattern
+[2]: class

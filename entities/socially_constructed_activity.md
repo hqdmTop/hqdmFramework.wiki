@@ -23,7 +23,7 @@ ENTITY socially_constructed_activity
 END_ENTITY;
 ```
 
-[1]: socially_constructed_object.md
-[2]: activity.md
-[3]: class_of_socially_constructed_activity.md
-[4]: reaching_agreement.md
+[1]: socially_constructed_object
+[2]: activity
+[3]: class_of_socially_constructed_activity
+[4]: reaching_agreement

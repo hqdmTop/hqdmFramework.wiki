@@ -21,6 +21,6 @@ ENTITY offer
 END_ENTITY;
 ```
 
-[1]: socially_constructed_activity.md
-[2]: class_of_offer.md
-[3]: agree_contract.md
+[1]: socially_constructed_activity
+[2]: class_of_offer
+[3]: agree_contract

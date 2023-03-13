@@ -16,4 +16,4 @@ ENTITY class_of_class
 END_ENTITY;
 ```
 
-[1]: class.md
+[1]: class

@@ -14,6 +14,6 @@ ENTITY class_of_possible_world
 END_ENTITY;
 ```
 
-[1]: class_of_individual.md
-[2]: class_of_period_of_time.md
-[3]: possible_world.md
+[1]: class_of_individual
+[2]: class_of_period_of_time
+[3]: possible_world

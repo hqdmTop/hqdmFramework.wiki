@@ -21,8 +21,8 @@ ENTITY system
 END_ENTITY;
 ```
 
-[1]: ordinary_physical_object.md
-[2]: physical_object.md
-[3]: system.md
-[4]: class_of_system.md
-[5]: kind_of_system.md
+[1]: ordinary_physical_object
+[2]: physical_object
+[3]: system
+[4]: class_of_system
+[5]: kind_of_system

@@ -14,7 +14,7 @@ ENTITY class_of_amount_of_money
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_amount_of_money.md
-[2]: class_of_socially_constructed_object.md
-[3]: class_of_physical_object.md
-[4]: amount_of_money.md
+[1]: class_of_state_of_amount_of_money
+[2]: class_of_socially_constructed_object
+[3]: class_of_physical_object
+[4]: amount_of_money

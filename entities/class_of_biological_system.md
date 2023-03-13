@@ -14,7 +14,7 @@ ENTITY class_of_biological_system
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_biological_system.md
-[2]: class_of_ordinary_biological_object.md
-[3]: class_of_system.md
-[4]: biological_system.md
+[1]: class_of_state_of_biological_system
+[2]: class_of_ordinary_biological_object
+[3]: class_of_system
+[4]: biological_system

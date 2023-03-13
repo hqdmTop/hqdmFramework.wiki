@@ -14,5 +14,5 @@ ENTITY price
 END_ENTITY;
 ```
 
-[1]: class_of_amount_of_money.md
-[2]: offering.md
+[1]: class_of_amount_of_money
+[2]: offering

@@ -24,8 +24,8 @@ ENTITY contract_process
 END_ENTITY;
 ```
 
-[1]: agreement_process.md
-[2]: agree_contract.md
-[3]: contract_execution.md
-[4]: class_of_contract_process.md
-[5]: agree_contract.md
+[1]: agreement_process
+[2]: agree_contract
+[3]: contract_execution
+[4]: class_of_contract_process
+[5]: agree_contract

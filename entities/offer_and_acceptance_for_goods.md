@@ -24,10 +24,10 @@ ENTITY offer_and_acceptance_for_goods
 END_ENTITY;
 ```
 
-[1]: reaching_agreement.md
-[2]: offer.md
-[3]: transfer_of_ownership_of_money.md
-[4]: transfer_of_ownership.md
-[5]: sale_of_goods.md
-[6]: offer_for_goods.md
-[7]: acceptance_of_offer_for_goods.md
+[1]: reaching_agreement
+[2]: offer
+[3]: transfer_of_ownership_of_money
+[4]: transfer_of_ownership
+[5]: sale_of_goods
+[6]: offer_for_goods
+[7]: acceptance_of_offer_for_goods

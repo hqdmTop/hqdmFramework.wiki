@@ -26,8 +26,8 @@ ENTITY kind_of_activity
 END_ENTITY;
 ```
 
-[1]: class_of_activity.md
-[2]: class.md
-[3]: class_of_event.md
-[4]: role.md
-[5]: participant.md
+[1]: class_of_activity
+[2]: class
+[3]: class_of_event
+[4]: role
+[5]: participant

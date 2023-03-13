@@ -21,8 +21,8 @@ ENTITY ordinary_functional_object
 END_ENTITY;
 ```
 
-[1]: state_of_ordinary_functional_object.md
-[2]: ordinary_physical_object.md
-[3]: functional_object.md
-[4]: class_of_ordinary_functional_object.md
-[5]: kind_of_ordinary_functional_object.md
+[1]: state_of_ordinary_functional_object
+[2]: ordinary_physical_object
+[3]: functional_object
+[4]: class_of_ordinary_functional_object
+[5]: kind_of_ordinary_functional_object

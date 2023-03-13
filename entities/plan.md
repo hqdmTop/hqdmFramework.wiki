@@ -14,4 +14,4 @@ ENTITY plan
 END_ENTITY;
 ```
 
-[1]: possible_world.md
+[1]: possible_world

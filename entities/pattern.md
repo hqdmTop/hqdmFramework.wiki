@@ -14,4 +14,4 @@ ENTITY pattern
 END_ENTITY;
 ```
 
-[1]: class_of_sign.md
+[1]: class_of_sign

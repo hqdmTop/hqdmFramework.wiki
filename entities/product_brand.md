@@ -14,5 +14,5 @@ ENTITY product_brand
 END_ENTITY;
 ```
 
-[1]: class_of_sales_product_instance.md
-[2]: sales_product_instance.md
+[1]: class_of_sales_product_instance
+[2]: sales_product_instance

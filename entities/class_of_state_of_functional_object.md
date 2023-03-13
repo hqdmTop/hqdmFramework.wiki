@@ -14,6 +14,6 @@ ENTITY class_of_state_of_functional_object
 END_ENTITY;
 ```
 
-[1]: class_of_state_of_physical_object.md
-[2]: class_of_state_of_intentionally_constructed_object.md
-[3]: state_of_functional_object.md
+[1]: class_of_state_of_physical_object
+[2]: class_of_state_of_intentionally_constructed_object
+[3]: state_of_functional_object

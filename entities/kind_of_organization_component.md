@@ -14,5 +14,5 @@ ENTITY kind_of_organization_component
 END_ENTITY;
 ```
 
-[1]: class_of_organization_component.md
-[2]: kind_of_system_component.md
+[1]: class_of_organization_component
+[2]: kind_of_system_component

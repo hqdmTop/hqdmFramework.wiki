@@ -14,4 +14,4 @@ ENTITY temporal_composition
 END_ENTITY;
 ```
 
-[1]: composition.md
+[1]: composition

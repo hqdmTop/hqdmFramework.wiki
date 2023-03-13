@@ -14,4 +14,4 @@ ENTITY beginning_of_ownership
 END_ENTITY;
 ```
 
-[1]: event.md
+[1]: event

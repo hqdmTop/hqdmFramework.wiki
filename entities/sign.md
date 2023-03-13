@@ -23,8 +23,8 @@ ENTITY sign
 END_ENTITY;
 ```
 
-[1]: state_of_sign.md
-[2]: socially_constructed_object.md
-[3]: participant.md
-[4]: thing.md
-[5]: representation_by_sign.md
+[1]: state_of_sign
+[2]: socially_constructed_object
+[3]: participant
+[4]: thing
+[5]: representation_by_sign

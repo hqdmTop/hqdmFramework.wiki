@@ -21,6 +21,6 @@ ENTITY state_of_system_component
 END_ENTITY;
 ```
 
-[1]: state_of_physical_object.md
-[2]: system_component.md
-[3]: class_of_state_of_system_component.md
+[1]: state_of_physical_object
+[2]: system_component
+[3]: class_of_state_of_system_component

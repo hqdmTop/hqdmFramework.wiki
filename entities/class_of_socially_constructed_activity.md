@@ -21,8 +21,8 @@ ENTITY class_of_socially_constructed_activity
 END_ENTITY;
 ```
 
-[1]: class_of_socially_constructed_object.md
-[2]: class_of_activity.md
-[3]: socially_constructed_activity.md
-[4]: class_of_reaching_agreement.md
-[5]: class_of_agreement_execution.md
+[1]: class_of_socially_constructed_object
+[2]: class_of_activity
+[3]: socially_constructed_activity
+[4]: class_of_reaching_agreement
+[5]: class_of_agreement_execution

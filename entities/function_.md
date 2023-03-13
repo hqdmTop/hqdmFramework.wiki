@@ -14,4 +14,4 @@ ENTITY function_
 END_ENTITY;
 ```
 
-[1]: relationship.md
+[1]: relationship

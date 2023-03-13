@@ -23,7 +23,7 @@ ENTITY position
 END_ENTITY;
 ```
 
-[1]: organization_component.md
-[2]: state_of_position.md
-[3]: class_of_position.md
-[4]: kind_of_position.md
+[1]: organization_component
+[2]: state_of_position
+[3]: class_of_position
+[4]: kind_of_position

@@ -14,5 +14,5 @@ ENTITY class_of_agreement_process
 END_ENTITY;
 ```
 
-[1]: class_of_socially_constructed_activity.md
-[2]: agreement_process.md
+[1]: class_of_socially_constructed_activity
+[2]: agreement_process

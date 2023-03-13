@@ -21,6 +21,6 @@ ENTITY requirement
 END_ENTITY;
 ```
 
-[1]: spatio_temporal_extent.md
-[2]: requirement_specification.md
-[3]: plan.md
+[1]: spatio_temporal_extent
+[2]: requirement_specification
+[3]: plan

@@ -20,4 +20,4 @@ ENTITY kind_of_association
 END_ENTITY;
 ```
 
-[1]: class_of_association.md
+[1]: class_of_association

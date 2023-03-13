@@ -21,6 +21,6 @@ ENTITY state_of_ordinary_physical_object
 END_ENTITY;
 ```
 
-[1]: state_of_physical_object.md
-[2]: ordinary_physical_object.md
-[3]: class_of_state_of_ordinary_physical_object.md
+[1]: state_of_physical_object
+[2]: ordinary_physical_object
+[3]: class_of_state_of_ordinary_physical_object

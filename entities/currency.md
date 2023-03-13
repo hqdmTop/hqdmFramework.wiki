@@ -14,5 +14,5 @@ ENTITY currency
 END_ENTITY;
 ```
 
-[1]: class_of_amount_of_money.md
-[2]: amount_of_money.md
+[1]: class_of_amount_of_money
+[2]: amount_of_money
