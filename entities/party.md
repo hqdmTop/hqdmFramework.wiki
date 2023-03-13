@@ -9,7 +9,7 @@
 
 ## EXPRESS Specification
 
-![Diagram 30](../diagrams/diagram_30.png)
+![Diagram 30](diagrams/diagram_30.png)
 
 ### Schema
 

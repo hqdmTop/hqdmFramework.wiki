@@ -11,7 +11,7 @@ Note: In standard mereology a spatio-temporal extent is a part of itself. Parts 
 
 ## EXPRESS Specification
 
-![Diagram 6](../diagrams/diagram_06.png)
+![Diagram 6](diagrams/diagram_06.png)
 
 ### Schema
 

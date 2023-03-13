@@ -4,7 +4,7 @@
 
 ## EXPRESS Specification
 
-![Diagram 12](../diagrams/diagram_12.png)
+![Diagram 12](diagrams/diagram_12.png)
 
 ### Schema
 

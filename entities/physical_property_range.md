@@ -10,7 +10,7 @@ Note: The `physical_property_range` is a supertype of each [`physical_property`]
 
 ## EXPRESS Specification
 
-![Diagram 46](../diagrams/diagram_46.png)
+![Diagram 46](diagrams/diagram_46.png)
 
 ### Schema
 

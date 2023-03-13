@@ -11,7 +11,7 @@ Example: The degree of hotness known as 20 Celsius is a `physical_quantity`.
 
 ## EXPRESS Specification
 
-![Diagram 12](../diagrams/diagram_12.png)
+![Diagram 12](diagrams/diagram_12.png)
 
 ### Schema
 

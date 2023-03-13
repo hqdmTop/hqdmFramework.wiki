@@ -11,7 +11,7 @@ Example: The color red is a `physical_property`.
 
 ## EXPRESS Specification
 
-![Diagram 12](../diagrams/diagram_12.png)
+![Diagram 12](diagrams/diagram_12.png)
 
 ### Schema
 

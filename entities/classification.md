@@ -11,7 +11,7 @@ Note: This entity type is replicated as the `member__of` relationship.
 
 ## EXPRESS Specification
 
-![Diagram 2](../diagrams/diagram_02.png)
+![Diagram 2](diagrams/diagram_02.png)
 
 ### Schema
 
