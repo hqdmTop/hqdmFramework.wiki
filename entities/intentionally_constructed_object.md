@@ -1,0 +1,29 @@
+# Intentionally Constructed Object
+
+> An [`individual`][1] and [`state_of_intentionally_constructed_object`][2] that is intentionally constructed.
+
+Note: being intentionally constructed means that it is an act of will or agreement that makes it what it is.
+
+## Attributes
+
+- `member_of`: A `member_of` relationship type where an `intentionally_constructed_object` may be a `member_of` one or more [`class_of_intentionally_constructed_object`][3].
+- `member_of_kind`: A `member_of_kind` relationship type where an `intentionally_constructed_object` may be a `member_of` one or more [`kind_of_intentionally_constructed_object`][4].
+
+## EXPRESS Specification
+
+![Diagram 25](../diagrams/diagram_25.png)
+
+### Schema
+
+```
+ENTITY intentionally_constructed_object
+  SUBTYPE OF(individual, state_of_intentionally_constructed_object);
+    SELF\individual.member_of      : OPTIONAL SET [1:?] OF class_of_intentionally_constructed_object;
+    SELF\individual.member_of_kind : OPTIONAL SET [1:?] OF kind_of_intentionally_constructed_object;
+END_ENTITY;
+```
+
+[1]: individual.md
+[2]: state_of_intentionally_constructed_object.md
+[3]: class_of_intentionally_constructed_object.md
+[4]: kind_of_intentionally_constructed_object.md

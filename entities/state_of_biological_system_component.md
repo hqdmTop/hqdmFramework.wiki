@@ -1,0 +1,26 @@
+# State of Biological System Component
+
+> A `state_of_biological_system_component` and [`state_of_system_component`][1] that is a [`biological_system_component`][2] or a `temporal_part_of` a [`biological_system_component`][2].
+
+## Attributes
+
+- `temporal_part_of`: A `temporal_part_of_relationship` type where a `state_of_biological_system_component` may be a `temporal_part_of` one or more [`biological_system_component`][2].
+- `member_of`: A `member_of` relationship type where a `state_of_biological_system_component` may be a `member_of` one or more [`class_of_state_of_biological_system_component`][3].
+
+## EXPRESS Specification
+
+![Diagram 24](../diagrams/diagram_24.png)
+
+### Schema
+
+```
+ENTITY state_of_biological_system_component
+  SUBTYPE OF(state_of_biological_object, state_of_system_component);
+    SELF\state_of_biological_object.temporal_part_of : OPTIONAL SET [1:?] OF biological_system_component;
+    SELF\state_of_biological_object.member_of        : OPTIONAL SET [1:?] OF class_of_state_of_biological_system_component;
+END_ENTITY;
+```
+
+[1]: state_of_system_component.md
+[2]: biological_system_component.md
+[3]: class_of_state_of_biological_system_component.md

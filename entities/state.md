@@ -1,0 +1,27 @@
+# State
+
+> A [`spatio_temporal_extent`][1] that is an [`individual`][2] or a `temporal_part_of` some [`individual`][2].
+
+## Attributes
+
+- `temporal_part_of`: A `temporal_part_of` relationship type where a state may be a `temporal_part_of` one or more [`individual`][2].
+  - Note: The relationship is optional because an individual is not necessarily a `temporal_part_of` another `individual`, yet is a `member_of` `state` as well as `individual`. This applies to all subtypes of `temporal_part_of` that are between a `state_of_X` and `X`.
+- `member_of`: A `member_of` relationship type where a state may be a `member_of` one or more [`class_of_state`][3].
+
+## EXPRESS Specification
+
+![Diagram 6](../diagrams/diagram_06.png)
+
+### Schema
+
+```
+ENTITY state
+  SUBTYPE OF(spatio_temporal_extent);
+    temporal_part_of                      : OPTIONAL SET [1:?] OF individual;
+    SELF\spatio_temporal_extent.member_of : OPTIONAL SET [1:?] OF class_of_state;
+END_ENTITY;
+```
+
+[1]: spatio_temporal_extent.md
+[2]: individual.md
+[3]: class_of_state.md

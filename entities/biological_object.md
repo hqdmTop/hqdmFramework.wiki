@@ -1,0 +1,27 @@
+# Biological Object
+
+> A [`state_of_biological_object`][1] that is also a [`physical_object`][2] that sustains itself and reproduces.
+
+## Attributes
+
+- `member_of`: A `member_of` relationship type where a `biological_object` may be a `member_of` one or more [`class_of_biological_object`][3].
+- `member_of_kind`: A `member_of` relationship type where a `biological_object` may be a `member_of` one or more [`kind_of_biological_object`][4].
+
+## EXPRESS Specification
+
+![Diagram 20](../diagrams/diagram_20.png)
+
+### Schema
+
+```
+ENTITY biological_object
+  SUBTYPE OF(state_of_biological_object, physical_object);
+    SELF\state_of_biological_object.member_of : OPTIONAL SET [1:?] OF class_of_biological_object;
+    SELF\physical_object.member_of_kind       : OPTIONAL SET [1:?] OF kind_of_biological_object;
+END_ENTITY;
+```
+
+[1]: state_of_biological_object.md
+[2]: physical_object.md
+[3]: class_of_biological_object.md
+[4]: kind_of_biological_object.md
