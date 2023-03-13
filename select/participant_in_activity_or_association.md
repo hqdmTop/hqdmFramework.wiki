@@ -11,6 +11,6 @@ TYPE participant_in_activity_or_association = SELECT
 END_TYPE;
 ```
 
-[1]: ../entities/participant.md
-[2]: ../entities/activity.md
-[3]: ../entities/association.md
+[1]: participant
+[2]: activity
+[3]: association
