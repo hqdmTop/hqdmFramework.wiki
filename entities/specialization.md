@@ -21,5 +21,27 @@ ENTITY specialization
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY specialization;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY relationship;
+    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+  ENTITY specialization;
+    superclass : class;
+    subclass : class;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: relationship
 [2]: class

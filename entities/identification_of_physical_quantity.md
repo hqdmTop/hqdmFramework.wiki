@@ -26,6 +26,28 @@ ENTITY identification_of_physical_quantity
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY identification_of_physical_quantity;
+  ENTITY class_of_representation;
+  ENTITY representation_by_pattern;
+    consists_of_in_members : SET [1:?] OF recognizing_language_community;
+  ENTITY identification;
+  ENTITY identification_of_physical_quantity;
+    represented : SET [1:1] OF physical_quantity;
+    value_ : SET [1:1] OF REAL;
+    uses : scale;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: identification
 [2]: physical_quantity
 [3]: scale

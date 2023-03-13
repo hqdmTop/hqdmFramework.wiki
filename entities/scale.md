@@ -25,5 +25,28 @@ ENTITY scale
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY scale;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY relationship;
+    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+  ENTITY function_;
+  ENTITY scale;
+    unit : OPTIONAL unit_of_measure;
+    domain : kind_of_physical_quantity;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: kind_of_physical_quantity
 [2]: unit_of_measure

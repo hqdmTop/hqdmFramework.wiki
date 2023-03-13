@@ -13,5 +13,20 @@ ENTITY class_of_representation;
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY class_of_representation;
+  ENTITY class_of_representation;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: class_of_association
 [2]: representation_by_sign

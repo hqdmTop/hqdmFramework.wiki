@@ -22,6 +22,38 @@ ENTITY state_of_party
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY state_of_party;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning : OPTIONAL event;
+    ending : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_ordinary_physical_object;
+  ENTITY state_of_system;
+  ENTITY state_of_party;
+    temporal_part_of : OPTIONAL SET [1:?] OF party;
+    member_of : OPTIONAL SET [1:?] OF class_of_state_of_party;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: state_of_system
 [2]: party
 [3]: class_of_state_of_party
