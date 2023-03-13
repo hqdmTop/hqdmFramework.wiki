@@ -1,0 +1,24 @@
+# Relationship
+
+> An [`abstract_object`][1] that is what one thing has to do with one or more others.
+
+## Attributes
+
+- `member_of` : A `member_of` relationship type where a `relationship` is a `member_of` a [`class_of_relationship`][2].
+
+## EXPRESS Specification
+
+![Diagram 3](diagrams/diagram_03.png)
+
+### Schema
+
+```
+ENTITY relationship
+  ABSTRACT SUPERTYPE OF (ONEOF(classification, aggregation, specialization, defined_relationship, function_))
+  SUBTYPE OF (abstract_object);
+    member_of: OPTIONAL SET [1:?] OF class_of_relationship;
+END_ENTITY;
+```
+
+[1]: abstract_object
+[2]: class_of_relationship

@@ -1,0 +1,29 @@
+# Class of Spatio-Temporal Extent
+
+> A [`class`][1] that is [`spatio_temporal_extent`][2] or any of its subsets.
+
+## Attributes
+
+- `member_of_`: A `member_of` relationship type where a `class_of_spatio_temporal_extent` may be a member of one or more [`class_of_class_of_spatio_temporal_extent`][3].
+- `part__of_by_class`: A relationship type where a `member_of` a `class_of_spatio_temporal_extent` is `part_of` a `member_of` some `class_of_spatio_temporal_extent`.
+- `consists__of_by_class`: An inverse `part__of_by_class` relationship type where a `member_of` one `class_of_spatio_temporal_extent` `consists_of` another `member_of` a `class_of_spatio_temporal_extent`.
+
+## EXPRESS Specification
+
+![Diagram 4](diagrams/diagram_04.png)
+
+### Schema
+
+```
+ENTITY class_of_spatio_temporal_extent
+  SUBTYPE OF(class);
+    member_of_            : OPTIONAL SET [1:?] OF class_of_class_of_spatio_temporal_extent;
+    part__of_by_class     : OPTIONAL SET [1:?] OF class_of_spatio_temporal_extent;
+  INVERSE
+    consists__of_by_class : SET [1:?] OF class_of_spatio_temporal_extent FOR part__of_by_class;
+END_ENTITY;
+```
+
+[1]: class
+[2]: spatio_temporal_extent
+[3]: class_of_class_of_spatio_temporal_extent

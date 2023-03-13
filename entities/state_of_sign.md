@@ -1,0 +1,26 @@
+# State of Sign
+
+> A [`state_of_socially_constructed_object`][1] that is a [`sign`][2] or a `temporal_part_of` a [`sign`][2].
+
+## Attributes
+
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sign` may be a `temporal_part_of` one or more [`sign`][2].
+- `member_of` : A `member_of` relationship type where a `state_of_sign` may be a `member_of` one or more [`class_of_state_of_sign`][3].
+
+## EXPRESS Specification
+
+![Diagram 45](diagrams/diagram_45.png)
+
+### Schema
+
+```
+ENTITY state_of_sign
+  SUBTYPE OF(state_of_socially_constructed_object);
+    SELF\state_of_socially_constructed_object.temporal_part_of : OPTIONAL SET [1:?] OF sign;
+    SELF\state_of_socially_constructed_object.member_of        : OPTIONAL SET [1:?] OF class_of_state_of_sign;
+END_ENTITY;
+```
+
+[1]: state_of_socially_constructed_object
+[2]: sign
+[3]: class_of_state_of_sign

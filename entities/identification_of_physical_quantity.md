@@ -1,0 +1,31 @@
+# Identification of Physical Quantity
+
+> An [`identification`][1] that identifies a [`physical_quantity`][2]. An `identification_of_physical_quantity` consists of a REAL that is a representation of the `value_` the physical quantity maps to on the [`scale`][3].
+
+## Attributes
+
+- `represented`: A relationship type where a `member_of` an `identification_of_physical_quantity` represents exactly one [`physical_quantity`][2].
+  - Note: Represents by class means that each `member_of` an `identification_of_physical_quantity` represents the [`physical_quantity`][2]. For example any writing down of 20C represents that particular degree of hotness.
+- `value_`: A relationship type where an `identification_of_physical_quantity` consists of exactly one REAL as its value.
+  - Note 1: The members of the data type REAL provide an identification of a real number.
+  - Note 2: The relationship name has been renamed from consists of by class to value.
+- `uses`: A relationship type where an `identification_of_physical_quantity` uses exactly one [`scale`][3].
+
+## EXPRESS Specification
+
+![Diagram 12](diagrams/diagram_12.png)
+
+### Schema
+
+```
+ENTITY identification_of_physical_quantity
+  SUBTYPE OF(identification);
+    SELF\representation_by_pattern.represented                         : SET [1:1] OF physical_quantity;
+    SELF\representation_by_pattern.consists_of_by_class RENAMED value_ : SET [1:1] OF REAL;
+    uses                                                               : scale;
+END_ENTITY;
+```
+
+[1]: identification
+[2]: physical_quantity
+[3]: scale
