@@ -14,13 +14,11 @@
 ### Schema
 
 ```
-ENTITY class;
-    ENTITY thing;
-        member__of    : OPTIONAL SET [1:?] OF class;
-    ENTITY abstract_object;
-    ENTITY class;
-        member_of     : OPTIONAL SET [1:?] OF class_of_class;
-        has_superclass: OPTIONAL SET [1:?] OF class;
+ENTITY class
+  SUPERTYPE OF (ONEOF(class_of_spatio_temporal_extent, class_of_abstract_object) ANDOR enumerated_class)
+  SUBTYPE OF(abstract_object);
+    member_of      : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass : OPTIONAL SET [1:?] OF class;
 END_ENTITY;
 ```
 
