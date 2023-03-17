@@ -7,6 +7,10 @@
 - `temporal_part_of_`: A `temporal_part_of` relationship type where a `period_of_time` may be a `temporal_part_of` one or more [`possible_world`][2].
 - `member_of`: A `member_of` relationship type where a `period_of_time` may be a `member_of` one or more [`class_of_period_of_time`][3].
 
+## Subtypes
+
+- [`possible_world`][2]
+
 ## EXPRESS Specification
 
 ![Diagram 11](diagrams/diagram_11.png)

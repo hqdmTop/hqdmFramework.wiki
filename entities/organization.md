@@ -7,6 +7,10 @@
 - `member_of`: A `member_of` relationship type where an `organization` may be a `member_of` one or more [`class_of_organization`][4].
 - `member_of_kind`: A `member_of_kind` relationship type where an `organization` may be a `member_of` one or more [`kind_of_organization`][5].
 
+## Subtypes
+
+- [`language_community`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 31](diagrams/diagram_31.png)
@@ -26,3 +30,4 @@ END_ENTITY;
 [3]: socially_constructed_object
 [4]: class_of_organization
 [5]: kind_of_organization
+[6]: language_community

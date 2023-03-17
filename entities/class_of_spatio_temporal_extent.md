@@ -8,6 +8,12 @@
 - `part__of_by_class`: A relationship type where a `member_of` a `class_of_spatio_temporal_extent` is `part_of` a `member_of` some `class_of_spatio_temporal_extent`.
 - `consists__of_by_class`: An inverse `part__of_by_class` relationship type where a `member_of` one `class_of_spatio_temporal_extent` `consists_of` another `member_of` a `class_of_spatio_temporal_extent`.
 
+## Subtypes
+
+- [`class_of_event`][4]
+- [`class_of_state`][5]
+- [`requirement_specification`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 4](diagrams/diagram_04.png)
@@ -27,3 +33,6 @@ END_ENTITY;
 [1]: class
 [2]: spatio_temporal_extent
 [3]: class_of_class_of_spatio_temporal_extent
+[4]: class_of_event
+[5]: class_of_state
+[6]: requirement_specification

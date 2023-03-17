@@ -7,6 +7,11 @@
 - `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_position` may be a `temporal_part_of` one or more [`position`][2].
 - `member_of`: A `member_of` relationship type where a `state_of_position` may be a `member_of` one or more [`class_of_state_of_position`][3].
 
+## Subtypes
+
+- [`person_in_position`][4]
+- [`position`][2]
+
 ## EXPRESS Specification
 
 ![Diagram 33](diagrams/diagram_33.png)
@@ -24,3 +29,4 @@ END_ENTITY;
 [1]: state_of_organization_component
 [2]: position
 [3]: class_of_state_of_position
+[4]: person_in_position

@@ -9,6 +9,10 @@
   - Example: My circulatory system has the natural role of circulating blood around the body.
 - `member_of_kind` : A `member_of_kind` relationship type where a `biological_system` may be a `member_of` one or more [`kind_of_biological_system`][5].
 
+## Subtypes
+
+- [`person`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 22](diagrams/diagram_22.png)
@@ -29,3 +33,4 @@ END_ENTITY;
 [3]: class_of_biological_system
 [4]: role
 [5]: kind_of_biological_system
+[6]: person

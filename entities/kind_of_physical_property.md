@@ -4,6 +4,10 @@
 
 Example: Color, with members including red, green, and blue.
 
+## Subtypes
+
+- [`kind_of_physical_quantity`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 12](diagrams/diagram_12.png)
@@ -18,3 +22,4 @@ END_ENTITY;
 
 [1]: class_of_physical_property
 [2]: kind_of_physical_property
+[3]: kind_of_physical_quantity

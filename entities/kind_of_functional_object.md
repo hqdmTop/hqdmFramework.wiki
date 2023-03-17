@@ -6,6 +6,10 @@
 
 - `intended_role_by_class`: A relationship type where each `member_of` a [`kind_of_functional_object`][4] is intended to play one or more [`role`(s)][5].
 
+## Subtypes
+
+- [`kind_of_ordinary_functional_object`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 9](diagrams/diagram_09.png)
@@ -24,3 +28,4 @@ END_ENTITY;
 [3]: kind_of_intentionally_constructed_object
 [4]: kind_of_functional_object
 [5]: role
+[6]: kind_of_ordinary_functional_object

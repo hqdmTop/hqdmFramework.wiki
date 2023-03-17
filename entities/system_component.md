@@ -9,6 +9,12 @@ Note: A `system_component` is existence dependent on the system it is a componen
 - `component_of`: A `part_of` relationship type where each `system_component` is `part_of` exactly one [`system`][2].
 - `member_of`: A `member_of` relationship type where a `system_component` may be a `member_of` one or more [`class_of_system_component`][4].
 
+## Subtypes
+
+- [`biological_system_component`][5]
+- [`functional_system_component`][6]
+- [`organization_component`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 18](diagrams/diagram_18.png)
@@ -27,3 +33,6 @@ END_ENTITY;
 [2]: system
 [3]: ordinary_physical_object
 [4]: class_of_system_component
+[5]: biological_system_component
+[6]: functional_system_component
+[7]: organization_component

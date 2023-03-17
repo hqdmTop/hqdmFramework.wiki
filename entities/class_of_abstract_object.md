@@ -2,6 +2,10 @@
 
 > A [`class`][1] that is [`abstract_object`][2] or any its subsets.
 
+## Subtypes
+
+- [`class_of_class`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 2](diagrams/diagram_02.png)
@@ -17,3 +21,4 @@ END_ENTITY;
 
 [1]: class
 [2]: abstract_object
+[3]: class_of_class

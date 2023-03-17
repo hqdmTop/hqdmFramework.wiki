@@ -7,6 +7,13 @@
 - `part_of_by_class`: A `part_of_by_class` where a `member_of` a `class_of_socially_constructed_activity` may be a `part_of` a `member_of` a [`class_of_reaching_agreement`][4].
 - `part_of_by_class_`: A `part_of_by_class` relationship type where a `member_of` a `class_of_socially_constructed_activity` may be a `part_of` a `member_of` a [`class_of_agreement_execution`][5].
 
+## Subtypes
+
+- [`class_of_agreement_execution`][5]
+- [`class_of_agreement_process`][6]
+- [`class_of_offer`][7]
+- [`class_of_reaching_agreement`][4]
+
 ## EXPRESS Specification
 
 ![Diagram 38](diagrams/diagram_38.png)
@@ -26,3 +33,5 @@ END_ENTITY;
 [3]: socially_constructed_activity
 [4]: class_of_reaching_agreement
 [5]: class_of_agreement_execution
+[6]: class_of_agreement_process
+[7]: class_of_offer

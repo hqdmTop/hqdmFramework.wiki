@@ -8,6 +8,10 @@
 - `member_of` : A `member_of` relationship type where an `organization_component` may be a `member_of` one or more [`class_of_organization_component`][5].
 - `member_of_kind` : A `member_of_kind` relationship type where an `organization_component` may be a `member_of` one or more [`kind_of_organization_component`][6].
 
+## Subtypes
+
+- [`position`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 33](diagrams/diagram_33.png)
@@ -29,3 +33,4 @@ END_ENTITY;
 [4]: organization
 [5]: class_of_organization_component
 [6]: kind_of_organization_component
+[7]: position

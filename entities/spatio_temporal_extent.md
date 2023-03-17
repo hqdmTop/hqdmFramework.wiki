@@ -18,6 +18,12 @@
 - `consists__of`: A relationship type where a `spatio_temporal_extent` may consist of one or more others.
   - Note: This is the inverse of `part__of`.
 
+## Subtypes
+
+- [`event`][3]
+- [`requirement`][8]
+- [`state`][9]
+
 ## EXPRESS Specification
 
 ![Diagram 4](diagrams/diagram_04.png)
@@ -46,3 +52,5 @@ END_ENTITY;
 [5]: class_of_spatio_temporal_extent
 [6]: temporal_composition
 [7]: aggregation
+[8]: requirement
+[9]: state

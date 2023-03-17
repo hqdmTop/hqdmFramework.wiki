@@ -9,6 +9,10 @@
 - `consists_of_`: A `consists_of` relationship type where an `agree_contract` `consists_of` exactly one offer.
 - `consists_of`: A `consists_of` relationship type where the `agree_contract` `consists_of` exactly one [`acceptance_of_offer`][3].
 
+## Subtypes
+
+- [`offer_and_acceptance_for_goods`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 40](diagrams/diagram_40.png)
@@ -31,3 +35,4 @@ END_ENTITY;
 [3]: acceptance_of_offer
 [4]: class_of_agree_contract
 [5]: contract_process
+[6]: offer_and_acceptance_for_goods

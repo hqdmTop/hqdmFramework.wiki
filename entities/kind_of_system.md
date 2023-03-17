@@ -6,6 +6,12 @@
 
 - `has_component_by_class`: A `consists_of_by_class` relationship type where each `member_of` a `kind_of_system` has a `member_of` one or more [`kind_of_system_component`][3] as a component.
 
+## Subtypes
+
+- [`kind_of_biological_system`][4]
+- [`kind_of_functional_system`][5]
+- [`kind_of_party`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 10](diagrams/diagram_10.png)
@@ -22,3 +28,6 @@ END_ENTITY;
 [1]: class_of_system
 [2]: kind_of_ordinary_physical_object
 [3]: kind_of_system_component
+[4]: kind_of_biological_system
+[5]: kind_of_functional_system
+[6]: kind_of_party

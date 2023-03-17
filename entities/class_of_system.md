@@ -2,6 +2,13 @@
 
 > A [`class_of_state_of_system`][1] that is also a [`class_of_ordinary_physical_object`][2] that is [`system`][3] or any of its subsets.
 
+## Subtypes
+
+- [`class_of_biological_system`][4]
+- [`class_of_functional_system`][5]
+- [`class_of_party`][6]
+- [`kind_of_system`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 17](diagrams/diagram_17.png)
@@ -17,3 +24,7 @@ END_ENTITY;
 [1]: class_of_state_of_person
 [2]: class_of_ordinary_physical_object
 [3]: system
+[4]: class_of_biological_system
+[5]: class_of_functional_system
+[6]: class_of_party
+[7]: kind_of_system

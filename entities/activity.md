@@ -13,6 +13,10 @@
 - `consists_of`: A `consists_of` relationship type where an `activity` may `consists_of` one or more other `activity`.
 - `consists_of_participant`: A `consists_of` relationship type where an `activity` `consists_of` one or more [`participant`s][6].
 
+## Subtypes
+
+- [`socially_constructed_activity`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 14](diagrams/diagram_14.png)
@@ -40,3 +44,4 @@ END_ENTITY;
 [4]: class_of_activity
 [5]: kind_of_activity
 [6]: participant
+[7]: socially_constructed_activity

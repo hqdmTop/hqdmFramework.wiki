@@ -7,6 +7,10 @@
 - `member_of`: A `member_of` relationship type where an `agreement_execution` may be a `member_of` one or more [`class_of_agreement_execution`][2].
 - `part_of`: A `part_of` relationship type where an `agreement_execution` is `part_of` exactly one [`agreement_process`][3].
 
+## Subtypes
+
+- [`contract_execution`][4]
+
 ## EXPRESS Specification
 
 ![Diagram 39](diagrams/diagram_39.png)
@@ -24,3 +28,4 @@ END_ENTITY;
 [1]: socially_constructed_activity
 [2]: class_of_agreement_execution
 [3]: agreement_process
+[4]: agreement_execution

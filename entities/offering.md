@@ -9,6 +9,10 @@
 - `offeror`: A relationship type where an `offering` has exactly one [`party`][4] who makes the `offering`.
 - `period_offered`: A relationship that is exactly one [`period_of_time`][5] for which the `offering` is valid.
 
+## Subtypes
+
+- [`product_offering`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 41](diagrams/diagram_41.png)
@@ -30,3 +34,4 @@ END_ENTITY;
 [3]: price
 [4]: party
 [5]: period_of_time
+[6]: product_offering

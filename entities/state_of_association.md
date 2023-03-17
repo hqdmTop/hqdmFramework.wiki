@@ -7,6 +7,10 @@
 - `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_association` may be a `temporal_part_of` one or more [`association`][2].
 - `member_of`: A `member_of` relationship type where a `state_of_association` may be a `member_of` one or more [`class_of_state_of_association`][3].
 
+## Subtypes
+
+- [`association`][2]
+
 ## EXPRESS Specification
 
 ![Diagram 13](diagrams/diagram_13.png)

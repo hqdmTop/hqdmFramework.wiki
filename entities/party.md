@@ -7,6 +7,11 @@
 - `member_of`: A `member_of` relationship type where a `party` may be a `member_of` one or more [`class_of_party`][5].
 - `member_of_kind`: A `member_of_kind` relationship type where each `party` may be a `member_of` one or more [`kind_of_party`][6].
 
+## Subtypes
+
+- [`organization`][7]
+- [`person`][8]
+
 ## EXPRESS Specification
 
 ![Diagram 30](diagrams/diagram_30.png)
@@ -28,3 +33,5 @@ END_ENTITY;
 [4]: organization
 [5]: class_of_party
 [6]: kind_of_party
+[7]: organization
+[8]: person

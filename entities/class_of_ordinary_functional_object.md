@@ -2,6 +2,12 @@
 
 > A [`class_of_state_of_ordinary_functional_object`][1], that is also a [`class_of_functional_object`][2], and a [`class_of_ordinary_physical_object`][3] that is [`ordinary_functional_object`][4] or any of its subsets.
 
+## Subtypes
+
+- [`class_of_functional_system`][5]
+- [`class_of_sales_product_instance`][6]
+- [`kind_of_ordinary_functional_object`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 27](diagrams/diagram_27.png)
@@ -18,3 +24,6 @@ END_ENTITY;
 [2]: class_of_functional_object
 [3]: class_of_ordinary_physical_object
 [4]: ordinary_functional_object
+[5]: class_of_functional_system
+[6]: class_of_sales_product_instance
+[7]: kind_of_ordinary_functional_object

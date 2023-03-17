@@ -9,6 +9,12 @@
 - `consists_of_participant`: A `consists_of` relationship type where each `association` consists of two or more [`participant`s][5].
   - Note: The cardinality constraint shows a minimum cardinality of one because this relationship will be retyped for particular participants in an association.
 
+## Subtypes
+
+- [`employment`][6]
+- [`ownership`][7]
+- [`representation_by_sign`][8]
+
 ## EXPRESS Specification
 
 ![Diagram 13](diagrams/diagram_13.png)
@@ -30,3 +36,6 @@ END_ENTITY;
 [3]: class_of_association
 [4]: kind_of_association
 [5]: participant
+[6]: employment
+[7]: ownership
+[8]: representation_by_sign

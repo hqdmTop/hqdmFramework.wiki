@@ -2,6 +2,16 @@
 
 > A [`class_of_state`][1] that is [`state_of_physical_object`][2] or any of its subsets.
 
+## Subtypes
+
+- [`class_of_participant`][3]
+- [`class_of_physical_object`][4]
+- [`class_of_state_of_amount_of_money`][5]
+- [`class_of_state_of_biological_object`][6]
+- [`class_of_state_of_functional_object`][7]
+- [`class_of_state_of_ordinary_physical_object`][8]
+- [`class_of_state_of_system_component`][9]
+
 ## EXPRESS Specification
 
 ![Diagram 7](diagrams/diagram_07.png)
@@ -16,3 +26,10 @@ END_ENTITY;
 
 [1]: class_of_state
 [2]: state_of_physical_object
+[3]: class_of_participant
+[4]: class_of_physical_object
+[5]: class_of_state_of_amount_of_money
+[6]: class_of_state_of_biological_object
+[7]: class_of_state_of_functional_object
+[8]: class_of_state_of_intentionally_constructed_object
+[9]: class_of_state_of_system_component

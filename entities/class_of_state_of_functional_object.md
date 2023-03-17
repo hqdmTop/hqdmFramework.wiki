@@ -2,6 +2,11 @@
 
 > A [`class_of_state_of_physical_object`][1] and [`class_of_state_of_intentionally_constructed_object`][2] that is [`state_of_functional_object`][3] or any of its subsets.
 
+## Subtypes
+
+- [`class_of_functional_object`][4]
+- [`class_of_state_of_ordinary_functional_object`][5]
+
 ## EXPRESS Specification
 
 ![Diagram 26](diagrams/diagram_26.png)
@@ -17,3 +22,5 @@ END_ENTITY;
 [1]: class_of_state_of_physical_object
 [2]: class_of_state_of_intentionally_constructed_object
 [3]: state_of_functional_object
+[4]: class_of_functional_object
+[5]: class_of_state_of_ordinary_functional_object

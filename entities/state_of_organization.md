@@ -7,6 +7,11 @@
 - `temporal_part_of` : A `temporal_part_of` relationship type where a `state_of_organization` may be a `temporal_part_of` one or more [`organization`][3].
 - `member_of` : A `member_of` relationship type where a `state_of_organization` may be a `member_of` one or more [`class_of_state_of_organization`][4].
 
+## Subtypes
+
+- [`organization`][3]
+- [`state_of_language_community`][5]
+
 ## EXPRESS Specification
 
 ![Diagram 31](diagrams/diagram_31.png)
@@ -25,3 +30,4 @@ END_ENTITY;
 [2]: state_of_socially_constructed_object
 [3]: organization
 [4]: class_of_state_of_organization
+[5]: state_of_language_community

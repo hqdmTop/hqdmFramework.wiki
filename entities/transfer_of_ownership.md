@@ -11,6 +11,10 @@
 - `consists_of_participant_`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferee`][8].
 - `consists_of_participant`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferor`][9].
 
+## Subtypes
+
+- [`transfer_of_ownership_of_money`][10]
+
 ## EXPRESS Specification
 
 ![Diagram 36](diagrams/diagram_36.png)
@@ -39,3 +43,4 @@ END_ENTITY;
 [7]: exchange_of_goods_and_money
 [8]: transferee
 [9]: transferor
+[10]: transfer_of_ownership_of_money

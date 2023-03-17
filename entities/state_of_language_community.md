@@ -6,6 +6,11 @@
 
 - `temporal_part_of` : A `temporal_part_of` relationship type where a `state_of_language_community` may be a `temporal_part_of` one or more [`language_community`][2].
 
+## Subtypes
+
+- [`language_community`][2]
+- [`recognizing_language_community`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 31](diagrams/diagram_31.png)
@@ -21,3 +26,4 @@ END_ENTITY;
 
 [1]: state_of_organization
 [2]: language_community
+[3]: recognizing_language_community

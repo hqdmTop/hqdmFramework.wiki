@@ -6,6 +6,10 @@
 
 - `roles`: The roles that must be filled by members of a `kind_of_relationship_with_signature`.
 
+## Subtypes
+
+- [`kind_of_relationship_with_restriction`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 3](diagrams/diagram_03.png)
@@ -21,3 +25,4 @@ END_ENTITY;
 
 [1]: class_of_relationship
 [2]: defined_relationship
+[3]: kind_of_relationship_with_restriction

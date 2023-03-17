@@ -7,6 +7,12 @@
 - `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_biological_object` may be a `temporal_part_of` one or more [`biological_object`][2].
 - `member_of`: A `member_of` relationship type where a `state_of_biological_object` may be a `member_of` one or more [`class_of_biological_object`][3].
 
+## Subtypes
+
+- [`biological_object`][2]
+- [`state_of_biological_system_component`][4]
+- [`state_of_ordinary_biological_object`][5]
+
 ## EXPRESS Specification
 
 ![Diagram 20](diagrams/diagram_20.png)
@@ -24,3 +30,5 @@ END_ENTITY;
 [1]: state_of_physical_object
 [2]: biological_object
 [3]: class_of_biological_object
+[4]: state_of_biological_system_component
+[5]: state_of_ordinary_biological_object

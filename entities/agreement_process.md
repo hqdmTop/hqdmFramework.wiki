@@ -8,6 +8,10 @@
 - `consists_of_`: A `consists_of` relationship type where an `agreement_process` consists of at least one [`agreement_execution`][3].
 - `consists_of`: A `consists_of` relationship type where an `agreement_process` consists of exactly one [`reaching_agreement`][2].
 
+## Subtypes
+
+- [`contract_process`][5]
+
 ## EXPRESS Specification
 
 ![Diagram 39](diagrams/diagram_39.png)
@@ -28,3 +32,4 @@ END_ENTITY;
 [2]: reaching_agreement
 [3]: agreement_execution
 [4]: class_of_agreement_process
+[5]: contract_process

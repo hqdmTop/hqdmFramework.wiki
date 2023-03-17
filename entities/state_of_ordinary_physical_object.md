@@ -7,6 +7,14 @@
 - `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_ordinary_physical_object` may be a `temporal_part_of` one or more [`ordinary_physical_object`][2].
 - `member_of`: A `member_of` relationship type where a `state_of_ordinary_physical_object` may be a `member_of` one or more [`class_of_state_of_ordinary_physical_object`][3].
 
+## Subtypes
+
+- [`installed_object`][4]
+- [`ordinary_physical_object`][2]
+- [`state_of_ordinary_biological_object`][5]
+- [`state_of_ordinary_functional_object`][6]
+- [`state_of_system`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 8](diagrams/diagram_08.png)
@@ -24,3 +32,7 @@ END_ENTITY;
 [1]: state_of_physical_object
 [2]: ordinary_physical_object
 [3]: class_of_state_of_ordinary_physical_object
+[4]: installed_object
+[5]: state_of_ordinary_biological_object
+[6]: state_of_ordinary_functional_object
+[7]: state_of_system

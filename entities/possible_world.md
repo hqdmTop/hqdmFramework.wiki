@@ -6,6 +6,10 @@
 
 - `member_of`: A `member_of` relationship type where a `possible_world` may be a `member_of` one or more [`class_of_possible_world`][2].
 
+## Subtypes
+
+- [`plan`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 11](diagrams/diagram_11.png)
@@ -21,3 +25,4 @@ END_ENTITY;
 
 [1]: individual
 [2]: class_of_possible_world
+[3]: plan

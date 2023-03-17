@@ -9,6 +9,11 @@ Note: being intentionally constructed means that it is an act of will or agreeme
 - `member_of`: A `member_of` relationship type where an `intentionally_constructed_object` may be a `member_of` one or more [`class_of_intentionally_constructed_object`][3].
 - `member_of_kind`: A `member_of_kind` relationship type where an `intentionally_constructed_object` may be a `member_of` one or more [`kind_of_intentionally_constructed_object`][4].
 
+## Subtypes
+
+- [`functional_object`][5]
+- [`socially_constructed_object`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 25](diagrams/diagram_25.png)
@@ -27,3 +32,5 @@ END_ENTITY;
 [2]: state_of_intentionally_constructed_object
 [3]: class_of_intentionally_constructed_object
 [4]: kind_of_intentionally_constructed_object
+[5]: functional_object
+[6]: socially_constructed_object

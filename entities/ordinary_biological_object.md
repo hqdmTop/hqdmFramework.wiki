@@ -7,6 +7,10 @@
 - `member_of` : A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`class_of_ordinary_biological_object`][4].
 - `member_of_kind` : A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`kind_of_ordinary_biological_object`][5].
 
+## Subtypes
+
+- [`biological_system`][6]
+
 ## EXPRESS Specification
 
 ![Diagram 21](diagrams/diagram_21.png)
@@ -26,3 +30,4 @@ END_ENTITY;
 [3]: ordinary_physical_object
 [4]: class_of_ordinary_biological_object
 [5]: kind_of_ordinary_biological_object
+[6]: biological_system

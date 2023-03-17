@@ -4,6 +4,10 @@
 
 Note: More formally this means that any `member_of` the powerset of [`class`][1] is a valid `member_of` `class_of_class`.
 
+## Subtypes
+
+- [`class_of_class_of_spatio_temporal_extent`][2]
+
 ## EXPRESS Specification
 
 ![Diagram 2](diagrams/diagram_02.png)
@@ -17,3 +21,4 @@ END_ENTITY;
 ```
 
 [1]: class
+[2]: class_of_class_of_spatio_temporal_extent

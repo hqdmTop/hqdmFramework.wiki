@@ -8,6 +8,10 @@ Note: The `physical_property_range` is a supertype of each [`physical_property`]
 
 - `ranges_over`: A `supertype_of` relationship type where the members of each [`physical_property`][2] in the `physical_property_range` are members of the `physical_property_range`.
 
+## Subtypes
+
+- [`physical_quantity_range`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 46](diagrams/diagram_46.png)
@@ -23,3 +27,4 @@ END_ENTITY;
 
 [1]: class_of_state
 [2]: physical_property
+[3]: physical_quantity_range
