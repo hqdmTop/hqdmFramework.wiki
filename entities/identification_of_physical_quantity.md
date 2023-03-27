@@ -39,9 +39,9 @@ ENTITY identification_of_physical_quantity;
     consists_of_in_members : SET [1:?] OF recognizing_language_community;
   ENTITY identification;
   ENTITY identification_of_physical_quantity;
-    represented : SET [1:1] OF physical_quantity;
-    value_ : SET [1:1] OF REAL;
-    uses : scale;
+    represented            : SET [1:1] OF physical_quantity;
+    value_                 : SET [1:1] OF REAL;
+    uses                   : scale;
 END_ENTITY;
 ```
 

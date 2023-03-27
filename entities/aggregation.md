@@ -33,10 +33,10 @@ ENTITY aggregation;
     member__of : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY relationship;
-    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
   ENTITY aggregation;
-    whole : spatio_temporal_extent;
-    part : spatio_temporal_extent;
+    whole      : spatio_temporal_extent;
+    part       : spatio_temporal_extent;
 END_ENTITY;
 ```
 

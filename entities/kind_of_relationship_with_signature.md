@@ -28,15 +28,15 @@ END_ENTITY;
 ```
 ENTITY kind_of_relationship_with_signature;
   ENTITY thing;
-    member__of : OPTIONAL SET [1:?] OF class;
+    member__of            : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY class;
-    member_of : OPTIONAL SET [1:?] OF class_of_class;
-    has_superclass : OPTIONAL SET [1:?] OF class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
   ENTITY class_of_abstract_object;
   ENTITY class_of_relationship;
   ENTITY kind_of_relationship_with_signature;
-    roles : BAG [2:?] OF class;
+    roles                 : BAG [2:?] OF class;
 END_ENTITY;
 ```
 

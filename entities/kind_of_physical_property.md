@@ -25,11 +25,11 @@ END_ENTITY;
 ```
 ENTITY kind_of_physical_property;
   ENTITY thing;
-    member__of : OPTIONAL SET [1:?] OF class;
+    member__of            : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY class;
-    member_of : OPTIONAL SET [1:?] OF class_of_class;
-    has_superclass : OPTIONAL SET [1:?] OF class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
   ENTITY class_of_abstract_object;
   ENTITY class_of_class;
   ENTITY class_of_class_of_spatio_temporal_extent;

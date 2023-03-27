@@ -37,11 +37,11 @@ ENTITY scale;
     member__of : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY relationship;
-    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
   ENTITY function_;
   ENTITY scale;
-    unit : OPTIONAL unit_of_measure;
-    domain : kind_of_physical_quantity;
+    unit       : OPTIONAL unit_of_measure;
+    domain     : kind_of_physical_quantity;
 END_ENTITY;
 ```
 

@@ -31,10 +31,10 @@ END_ENTITY;
 ```
 ENTITY class;
   ENTITY thing;
-        member__of : OPTIONAL SET [1:?] OF class;
+        member__of     : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY class;
-        member_of : OPTIONAL SET [1:?] OF class_of_class;
+        member_of      : OPTIONAL SET [1:?] OF class_of_class;
         has_superclass : OPTIONAL SET [1:?] OF class;
 END_ENTITY;
 ```

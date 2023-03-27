@@ -32,7 +32,7 @@ ENTITY relationship;
     member__of : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY relationship;
-    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
 END_ENTITY;
 ```
 

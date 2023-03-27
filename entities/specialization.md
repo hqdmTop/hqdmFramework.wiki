@@ -33,10 +33,10 @@ ENTITY specialization;
     member__of : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY relationship;
-    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
   ENTITY specialization;
     superclass : class;
-    subclass : class;
+    subclass   : class;
 END_ENTITY;
 ```
 

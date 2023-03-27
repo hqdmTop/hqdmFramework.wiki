@@ -30,13 +30,13 @@ END_ENTITY;
 ```
 ENTITY defined_relationship;
   ENTITY thing;
-    member__of : OPTIONAL SET [1:?] OF class;
+    member__of     : OPTIONAL SET [1:?] OF class;
   ENTITY abstract_object;
   ENTITY relationship;
-    member_of : OPTIONAL SET [1:?] OF class_of_relationship;
+    member_of      : OPTIONAL SET [1:?] OF class_of_relationship;
   ENTITY defined_relationship;
     member_of_kind : SET [1:1] OF kind_of_relationship_with_signature;
-    involves : BAG [2:?] OF classification;
+    involves       : BAG [2:?] OF classification;
 END_ENTITY;
 ```
 
