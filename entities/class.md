@@ -28,6 +28,26 @@ ENTITY class
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY class;
+  ENTITY thing;
+        member__of     : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+        member_of      : OPTIONAL SET [1:?] OF class_of_class;
+        has_superclass : OPTIONAL SET [1:?] OF class;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: abstract_object
 [2]: class_of_class
 [3]: class_of_abstract_object

@@ -19,5 +19,31 @@ ENTITY kind_of_relationship_with_restriction
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY kind_of_relationship_with_restriction;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_abstract_object;
+  ENTITY class_of_relationship;
+  ENTITY kind_of_relationship_with_signature;
+    roles                 : BAG [2:?] OF class;
+  ENTITY kind_of_relationship_with_restriction;
+    required_role_player  : SET [1:?] OF classification;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: kind_of_relationship_with_signature
 [2]: classification

@@ -25,6 +25,22 @@ ENTITY thing
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY thing;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: class
 [2]: abstract_object
 [3]: spatio_temporal_extent

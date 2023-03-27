@@ -20,6 +20,23 @@ ENTITY abstract_object
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY abstract_object;
+ ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: thing
 [2]: class
 [3]: relationship
