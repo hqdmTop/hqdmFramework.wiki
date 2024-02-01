@@ -8,6 +8,10 @@ Note: The `physical_property_range` is a supertype of each [`physical_property`]
 
 - `ranges_over`: A `supertype_of` relationship type where the members of each [`physical_property`][2] in the `physical_property_range` are members of the `physical_property_range`.
 
+## Subtypes
+
+- [`physical_quantity_range`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 46](diagrams/diagram_46.png)
@@ -21,5 +25,34 @@ ENTITY physical_property_range
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY physical_property_range;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_spatio_temporal_extent;
+    member_of_            : OPTIONAL SET [1:?] OF class_of_class_of_spatio_temporal_extent;
+    part__of_by_class     : OPTIONAL SET [1:?] OF class_of_spatio_temporal_extent;
+  INVERSE
+    consists__of_by_class : SET [1:?] OF class_of_spatio_temporal_extent FOR part__of_by_class;
+  ENTITY class_of_state;
+  ENTITY physical_property_range;
+    ranges_over           : SET [1:?] OF physical_property;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: class_of_state
 [2]: physical_property
+[3]: physical_quantity_range

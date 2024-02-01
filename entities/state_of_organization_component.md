@@ -7,6 +7,11 @@
 - `temporal_part_of` : A `temporal_part_of` relationship type where a `state_of_organization_component` may be a `temporal_part_of` one or more [`organization_component`][3].
 - `member_of` : A `member_of` relationship type where a `state_of_organization_component` may be a `member_of` one or more [`class_of_state_of_organization_component`][4].
 
+## Subtypes
+
+- [`organization_component`][3]
+- [`state_of_position`][5]
+
 ## EXPRESS Specification
 
 ![Diagram 33](diagrams/diagram_33.png)
@@ -21,7 +26,55 @@ ENTITY state_of_organization_component
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY state_of_organization_component;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_system_component;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_intentionally_constructed_object;
+  ENTITY state_of_socially_constructed_object;
+    member_of              : OPTIONAL SET [1:?] OF class_of_state_of_socially_constructed_object;
+    temporal_part_of       : OPTIONAL SET [1:?] OF socially_constructed_object;
+  ENTITY state_of_organization_component;
+    temporal_part_of       : OPTIONAL SET [1:?] OF organization_component;
+    member_of              : OPTIONAL SET [1:?] OF class_of_state_of_organization_component;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: state_of_system_component
 [2]: state_of_socially_constructed_object
 [3]: organization_component
 [4]: class_of_state_of_organization_component
+[5]: state_of_position

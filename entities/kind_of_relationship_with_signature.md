@@ -6,6 +6,10 @@
 
 - `roles`: The roles that must be filled by members of a `kind_of_relationship_with_signature`.
 
+## Subtypes
+
+- [`kind_of_relationship_with_restriction`][3]
+
 ## EXPRESS Specification
 
 ![Diagram 3](diagrams/diagram_03.png)
@@ -19,5 +23,30 @@ ENTITY kind_of_relationship_with_signature
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY kind_of_relationship_with_signature;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_abstract_object;
+  ENTITY class_of_relationship;
+  ENTITY kind_of_relationship_with_signature;
+    roles                 : BAG [2:?] OF class;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: class_of_relationship
 [2]: defined_relationship
+[3]: kind_of_relationship_with_restriction

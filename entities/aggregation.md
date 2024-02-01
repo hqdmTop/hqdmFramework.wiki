@@ -21,5 +21,27 @@ ENTITY aggregation
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY aggregation;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
+  ENTITY aggregation;
+    whole      : spatio_temporal_extent;
+    part       : spatio_temporal_extent;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: relationship
 [2]: spatio_temporal_extent

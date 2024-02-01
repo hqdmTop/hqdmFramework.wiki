@@ -21,6 +21,28 @@ ENTITY defined_relationship
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY defined_relationship;
+  ENTITY thing;
+    member__of     : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY relationship;
+    member_of      : OPTIONAL SET [1:?] OF class_of_relationship;
+  ENTITY defined_relationship;
+    member_of_kind : SET [1:1] OF kind_of_relationship_with_signature;
+    involves       : BAG [2:?] OF classification;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: relationship
 [2]: kind_of_relationship_with_signature
 [3]: classification

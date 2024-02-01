@@ -2,6 +2,13 @@
 
 > A [`class_of_state_of_functional_object`][1] that is also a [`class_of_state_of_ordinary_physical_object`][2] that is [`state_of_ordinary_functional_object`][3] or any of its subsets.
 
+## Subtypes
+
+- [`class_of_ordinary_functional_object`][4]
+- [`class_of_state_of_functional_system`][5]
+- [`class_of_state_of_functional_system_component`][6]
+- [`class_of_state_of_sales_product_instance`][7]
+
 ## EXPRESS Specification
 
 ![Diagram 27](diagrams/diagram_27.png)
@@ -14,6 +21,66 @@ ENTITY class_of_state_of_ordinary_functional_object
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY class_of_state_of_ordinary_functional_object;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_spatio_temporal_extent;
+    member_of_            : OPTIONAL SET [1:?] OF class_of_class_of_spatio_temporal_extent;
+    part__of_by_class     : OPTIONAL SET [1:?] OF class_of_spatio_temporal_extent;
+  INVERSE
+    consists__of_by_class : SET [1:?] OF class_of_spatio_temporal_extent FOR part__of_by_class;
+  ENTITY class_of_state;
+  ENTITY class_of_state_of_physical_object;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_spatio_temporal_extent;
+    member_of_            : OPTIONAL SET [1:?] OF class_of_class_of_spatio_temporal_extent;
+    part__of_by_class     : OPTIONAL SET [1:?] OF class_of_spatio_temporal_extent;
+  INVERSE
+    consists__of_by_class : SET [1:?] OF class_of_spatio_temporal_extent FOR part__of_by_class;
+  ENTITY class_of_state;
+  ENTITY class_of_state_of_intentionally_constructed_object;
+  ENTITY class_of_state_of_functional_object;
+  ENTITY thing;
+    member__of            : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY class;
+    member_of             : OPTIONAL SET [1:?] OF class_of_class;
+    has_superclass        : OPTIONAL SET [1:?] OF class;
+  ENTITY class_of_spatio_temporal_extent;
+    member_of_            : OPTIONAL SET [1:?] OF class_of_class_of_spatio_temporal_extent;
+    part__of_by_class     : OPTIONAL SET [1:?] OF class_of_spatio_temporal_extent;
+  INVERSE
+    consists__of_by_class : SET [1:?] OF class_of_spatio_temporal_extent FOR part__of_by_class;
+  ENTITY class_of_state;
+  ENTITY class_of_state_of_physical_object;
+  ENTITY class_of_state_of_ordinary_physical_object;
+  ENTITY class_of_state_of_ordinary_functional_object;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: class_of_state_of_functional_object
 [2]: class_of_state_of_ordinary_physical_object
 [3]: state_of_ordinary_functional_object
+[4]: class_of_ordinary_functional_object
+[5]: class_of_state_of_functional_system
+[6]: class_of_state_of_functional_system_component
+[7]: class_of_state_of_sales_product_instance

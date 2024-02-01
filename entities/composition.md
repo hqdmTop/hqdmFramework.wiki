@@ -2,6 +2,10 @@
 
 > An [`aggregation`][1] where the whole is an arrangement of the parts that results in emergent properties.
 
+## Subtypes
+
+- [`temporal_composition`][2]
+
 ## EXPRESS Specification
 
 ![Diagram 4](diagrams/diagram_04.png)
@@ -14,4 +18,28 @@ ENTITY composition
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY composition;
+  ENTITY thing;
+    member__of : OPTIONAL SET [1:?] OF class;
+  ENTITY abstract_object;
+  ENTITY relationship;
+    member_of  : OPTIONAL SET [1:?] OF class_of_relationship;
+  ENTITY aggregation;
+    whole      : spatio_temporal_extent;
+    part       : spatio_temporal_extent;
+  ENTITY composition;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: aggregation
+[2]: temporal_composition

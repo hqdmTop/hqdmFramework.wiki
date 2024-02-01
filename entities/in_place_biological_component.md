@@ -19,6 +19,119 @@ ENTITY in_place_biological_component
 END_ENTITY;
 ```
 
+<details>
+  <summary>
+    Inheritance Graph
+  </summary>
+  <p>
+
+```
+ENTITY in_place_biological_component;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_biological_object;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_system_component;
+    temporal_part_of       : OPTIONAL SET [1:?] OF system_component;
+    member_of              : OPTIONAL SET [1:?] OF class_of_state_of_system_component;
+  ENTITY state_of_biological_system_component;
+    temporal_part_of       : OPTIONAL SET [1:?] OF biological_system_component;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_ordinary_physical_object;
+    temporal_part_of       : OPTIONAL SET [1:?] OF ordinary_physical_object;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_system_component;
+    temporal_part_of       : OPTIONAL SET [1:?] OF system_component;
+    member_of              : OPTIONAL SET [1:?] OF class_of_state_of_system_component;
+  ENTITY installed_object;
+    member_of              : OPTIONAL SET [1:?] OF class_of_installed_object;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_biological_object;
+  ENTITY thing;
+    member__of             : OPTIONAL SET [1:?] OF class;
+  ENTITY spatio_temporal_extent;
+    part__of               : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    beginning              : OPTIONAL event;
+    ending                 : OPTIONAL event;
+    part_of_possible_world : SET [1:?] OF possible_world;
+    temporal__part_of      : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+    aggregated_into        : OPTIONAL SET [1:?] OF spatio_temporal_extent;
+  INVERSE
+    consists__of           : SET OF spatio_temporal_extent FOR part__of;
+  ENTITY state;
+  ENTITY state_of_physical_object;
+  ENTITY state_of_ordinary_physical_object;
+    temporal_part_of       : OPTIONAL SET [1:?] OF ordinary_physical_object;
+  ENTITY state_of_ordinary_biological_object;
+    temporal_part_of       : OPTIONAL SET [1:?] OF ordinary_biological_object;
+    member_of              : OPTIONAL SET [1:?] OF class_of_state_of_ordinary_biological_object;
+  ENTITY in_place_biological_component;
+    member_of              : OPTIONAL SET [1:?] OF class_of_in_place_biological_component;
+END_ENTITY;
+```
+
+  </p>
+</details>
+
 [1]: installed_object
 [2]: state_of_ordinary_biological_object
 [3]: state_of_system_component
