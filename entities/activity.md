@@ -11,7 +11,7 @@
 - `part_of`: A `part_of` relationship type where one `activity` may be a `part_of` one or more others.
 - `member_of_kind`: A `member_of_kind` relationship type where each `activity` is a `member_of` one or more [`kind_of_activity`][5].
 - `consists_of`: A `consists_of` relationship type where an `activity` may `consists_of` one or more other `activity`.
-- `consists_of_participant`: A `consists_of` relationship type where an `activity` `consists_of` one or more [`participant`s][6].
+- `consists_of_participant`: A `consists_of` relationship type where an `activity` `consists_of` one or more [`participant`][6]s.
 
 ## Subtypes
 

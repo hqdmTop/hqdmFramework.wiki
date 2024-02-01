@@ -93,7 +93,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_person
+[1]: class_of_state_of_system
 [2]: class_of_ordinary_physical_object
 [3]: system
 [4]: class_of_biological_system

@@ -25,7 +25,7 @@ END_ENTITY;
 
 ```
 ENTITY class_of_representation;
-  ENTITY class_of_representation;
+  SUBTYPE OF (class_of_association);
 END_ENTITY;
 ```
 

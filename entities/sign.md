@@ -5,7 +5,7 @@
 ## Attributes
 
 - `member_of`: A `member_of` relationship type where a `sign` may be a `member_of` one or more [`class_of_sign`][1].
-- `member_of_`: A `member_of` relationship type where a `sign` is a `member_of` one or more [`pattern`][3].
+- `member_of_`: A `member_of` relationship type where a `sign` is a `member_of` one or more [`pattern`][6].
 - `participant_in`: A `participant_in` relationship type where a `sign` is a `participant_in` one or more [`representation_by_sign`][5].
 
 ## EXPRESS Specification
@@ -123,3 +123,4 @@ END_ENTITY;
 [3]: participant
 [4]: thing
 [5]: representation_by_sign
+[6]: pattern

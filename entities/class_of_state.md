@@ -55,7 +55,7 @@ END_ENTITY;
 [2]: state
 [3]: class_of_individual
 [4]: class_of_period_of_time
-[5]: class_of_state_of_association
+[5]: class_of_state_of_activity
 [6]: class_of_state_of_association
 [7]: class_of_state_of_intentionally_constructed_object
 [8]: class_of_state_of_physical_object

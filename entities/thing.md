@@ -20,7 +20,7 @@
 
 ```
 ENTITY thing
- (ONEOF(spatio_temporal_extent, abstract_object));
+  SUPERTYPE OF (ONEOF(spatio_temporal_extent, abstract_object));
     member__of : OPTIONAL SET [1:?] OF class;
 END_ENTITY;
 ```

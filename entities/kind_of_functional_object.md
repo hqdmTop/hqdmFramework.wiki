@@ -1,4 +1,4 @@
-# Kind of Functional System
+# Kind of Functional Object
 
 > A [`class_of_functional_object`][1], that is also a [`kind_of_physical_object`][2], and a [`kind_of_intentionally_constructed_object`][3] where each `member_of` a [`kind_of_functional_object`][4] is of the same kind.
 

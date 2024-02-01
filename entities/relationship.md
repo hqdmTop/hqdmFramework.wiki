@@ -22,7 +22,8 @@
 
 ```
 ENTITY relationship
-  ABSTRACT SUPERTYPE OF (ONEOF(classification, aggregation, specialization, defined_relationship, function_))
+  ABSTRACT 
+  SUPERTYPE OF (ONEOF(classification, aggregation, specialization, defined_relationship, function_))
   SUBTYPE OF (abstract_object);
     member_of: OPTIONAL SET [1:?] OF class_of_relationship;
 END_ENTITY;

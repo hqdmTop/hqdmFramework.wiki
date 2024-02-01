@@ -11,7 +11,7 @@ Example: The color red is a `physical_property`.
 
 ## Subtypes
 
-- [`physical_quantity`][3]
+- [`physical_quantity`][4]
 
 ## EXPRESS Specification
 

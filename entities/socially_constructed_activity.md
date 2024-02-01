@@ -6,7 +6,7 @@
 
 - `member_of`: A `member_of` relationship type where a `socially_constructed_activity` may be a `member_of` one or more [`class_of_socially_constructed_activity`][3].
 - `part_of`: A `part_of` relationship type where a `socially_constructed_activity` may be a `part_of` one or more [`reaching_agreement`][4].
-- `part_of_`: A `part_of` relationship type where a [`socially_constructed_object`][1] may be a `part_of` one or more [`agreement_execution`][4].
+- `part_of_`: A `part_of` relationship type where a [`socially_constructed_object`][1] may be a `part_of` one or more [`agreement_execution`][6].
 
 ## Subtypes
 

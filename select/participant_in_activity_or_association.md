@@ -4,6 +4,10 @@
 
 ## EXPRESS Specification
 
+![Diagram 15](diagrams/diagram_15.png)
+
+### Schema
+
 ```
 TYPE participant_in_activity_or_association = SELECT
   ( activity,

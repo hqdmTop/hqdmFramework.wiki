@@ -391,5 +391,5 @@ END_ENTITY;
 [1]: class_of_biological_system
 [2]: class_of_state_of_person
 [3]: class_of_party
-[4]: party
+[4]: person
 [5]: kind_of_person

@@ -10,7 +10,7 @@
 ## Subtypes
 
 - [`amount_of_money`][3]
-- [`money_asset`][4]
+- [`money_asset`][5]
 
 ## EXPRESS Specification
 
@@ -76,3 +76,4 @@ END_ENTITY;
 [2]: state_of_physical_object
 [3]: amount_of_money
 [4]: class_of_state_of_amount_of_money
+[5]: money_asset

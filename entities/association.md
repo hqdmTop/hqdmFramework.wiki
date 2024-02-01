@@ -6,7 +6,7 @@
 
 - `member_of`: A `member_of` relationship type where an `association` may be a `member_of` one or more [`class_of_association`][3].
 - `member_of_kind`: A `member_of_kind` relationship type where each `association` is a `member_of` one or more [`kind_of_association`][4].
-- `consists_of_participant`: A `consists_of` relationship type where each `association` consists of two or more [`participant`s][5].
+- `consists_of_participant`: A `consists_of` relationship type where each `association` consists of two or more [`participant`][5]s.
   - Note: The cardinality constraint shows a minimum cardinality of one because this relationship will be retyped for particular participants in an association.
 
 ## Subtypes
