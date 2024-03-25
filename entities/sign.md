@@ -1,6 +1,6 @@
 # Sign
 
-> A [`state_of_sign`][1], that is also a [`socially_constructed_object`][2], and a [`participant`][3] that represents some [`thing`][4] for some community in one or more [`representations_by_sign`][5].
+> A [`state_of_sign`][1], that is also a [`socially_constructed_object`][2], and a [`participant`][3] that represents some [`thing`][4] for some community in one or more [`representation_by_sign`][5].
 
 ## Attributes
 

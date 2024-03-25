@@ -9,7 +9,7 @@
 - [`class_of_organization_component`][5]
 - [`class_of_sign`][6]
 - [`class_of_socially_constructed_activity`][7]
-- [`king_of_socially_constructed_object`][8]
+- [`kind_of_socially_constructed_object`][8]
 
 ## EXPRESS Specification
 

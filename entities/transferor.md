@@ -1,6 +1,6 @@
 # Transferor
 
-> A [`state_of_party`][1] that is also a [`participant`][2] that is a `temporal_part_of` an [`owner`][3] that is a `participant_in` one or more [`transfers_of_ownership`][4].
+> A [`state_of_party`][1] that is also a [`participant`][2] that is a `temporal_part_of` an [`owner`][3] that is a `participant_in` one or more [`transfer_of_ownership`][4].
 
 ## Attributes
 

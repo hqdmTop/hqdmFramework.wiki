@@ -4,7 +4,7 @@
 
 ## Subtypes
 
-- [`class_of_ordinary_functional_component`][5]
+- [`class_of_ordinary_functional_object`][5]
 - [`kind_of_functional_object`][6]
 
 ## EXPRESS Specification
