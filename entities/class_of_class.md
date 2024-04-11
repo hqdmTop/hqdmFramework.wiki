@@ -10,7 +10,7 @@ Note: More formally this means that any `member_of` the powerset of [`class`][1]
 
 ## EXPRESS Specification
 
-![Diagram 2](diagrams/diagram_02.png)
+![Diagram 2](../diagrams/diagram_02.png)
 
 ### Schema
 

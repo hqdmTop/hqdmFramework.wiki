@@ -6,7 +6,7 @@ Note: This is not restricted to natural languages, but also controlled languages
 
 ## EXPRESS Specification
 
-![Diagram 31](diagrams/diagram_31.png)
+![Diagram 31](../diagrams/diagram_31.png)
 
 ### Schema
 

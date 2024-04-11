@@ -15,7 +15,7 @@ Note: Only classes that necessarily apply to an [`individual`][2] for the whole 
 
 ## EXPRESS Specification
 
-![Diagram 6](diagrams/diagram_06.png)
+![Diagram 6](../diagrams/diagram_06.png)
 
 ### Schema
 

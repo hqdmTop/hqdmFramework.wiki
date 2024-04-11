@@ -17,7 +17,7 @@ Note: A `system_component` is existence dependent on the system it is a componen
 
 ## EXPRESS Specification
 
-![Diagram 18](diagrams/diagram_18.png)
+![Diagram 18](../diagrams/diagram_18.png)
 
 ### Schema
 

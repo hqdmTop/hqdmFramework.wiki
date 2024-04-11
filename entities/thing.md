@@ -14,7 +14,7 @@
 
 ## EXPRESS Specification
 
-![Diagram 1](diagrams/diagram_01.png)
+![Diagram 1](../diagrams/diagram_01.png)
 
 ### Schema
 

@@ -11,7 +11,7 @@ Note: Normally a position is held by one person at a time, but this does not hav
 
 ## EXPRESS Specification
 
-![Diagram 33](diagrams/diagram_33.png)
+![Diagram 33](../diagrams/diagram_33.png)
 
 ### Schema
 

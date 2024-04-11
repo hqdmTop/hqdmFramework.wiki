@@ -13,7 +13,7 @@ Example: the Celsius scale is a mapping from temperature to real number.
 
 ## EXPRESS Specification
 
-![Diagram 12](diagrams/diagram_12.png)
+![Diagram 12](../diagrams/diagram_12.png)
 
 ### Schema
 

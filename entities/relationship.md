@@ -16,13 +16,13 @@
 
 ## EXPRESS Specification
 
-![Diagram 3](diagrams/diagram_03.png)
+![Diagram 3](../diagrams/diagram_03.png)
 
 ### Schema
 
 ```
 ENTITY relationship
-  ABSTRACT 
+  ABSTRACT
   SUPERTYPE OF (ONEOF(classification, aggregation, specialization, defined_relationship, function_))
   SUBTYPE OF (abstract_object);
     member_of: OPTIONAL SET [1:?] OF class_of_relationship;
