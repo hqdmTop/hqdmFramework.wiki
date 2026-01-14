@@ -1,16 +1,16 @@
 # Party
 
-> A [`state_of_party`][1] that is also a [`system`][2] that is a [`person`][3] or an [`organization`][4].
+> A [`state_of_party`][state_of_party] that is also a [`system`][system] that is a [`person`][person] or an [`organization`][organization].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `party` may be a `member_of` one or more [`class_of_party`][5].
-- `member_of_kind`: A `member_of_kind` relationship type where each `party` may be a `member_of` one or more [`kind_of_party`][6].
+- `member_of`: A `member_of` relationship type where a `party` may be a `member_of` one or more [`class_of_party`][class_of_party].
+- `member_of_kind`: A `member_of_kind` relationship type where each `party` may be a `member_of` one or more [`kind_of_party`][kind_of_party].
 
 ## Subtypes
 
-- [`organization`][7]
-- [`person`][8]
+- [`organization`][organization]
+- [`person`][person]
 
 ## EXPRESS Specification
 
@@ -121,11 +121,11 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: system
-[3]: person
-[4]: organization
-[5]: class_of_party
-[6]: kind_of_party
-[7]: organization
-[8]: person
+[state_of_party]: state_of_party
+[system]: system
+[person]: person
+[organization]: organization
+[class_of_party]: class_of_party
+[kind_of_party]: kind_of_party
+[organization]: organization
+[person]: person

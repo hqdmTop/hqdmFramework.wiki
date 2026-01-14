@@ -1,11 +1,11 @@
 # Transferor
 
-> A [`state_of_party`][1] that is also a [`participant`][2] that is a `temporal_part_of` an [`owner`][3] that is a `participant_in` one or more [`transfer_of_ownership`][4].
+> A [`state_of_party`][state_of_party] that is also a [`participant`][participant] that is a `temporal_part_of` an [`owner`][owner] that is a `participant_in` one or more [`transfer_of_ownership`][transfer_of_ownership].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `transferor` is a `temporal_part_of` exactly one [`owner`][3].
-- `participant_in`: A `participant_in` relationship type where a `transferor` is `participant_in` one or more [`transfer_of_ownership`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `transferor` is a `temporal_part_of` exactly one [`owner`][owner].
+- `participant_in`: A `participant_in` relationship type where a `transferor` is `participant_in` one or more [`transfer_of_ownership`][transfer_of_ownership].
 
 ## EXPRESS Specification
 
@@ -71,7 +71,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: participant
-[3]: owner
-[4]: transfer_of_ownership
+[state_of_party]: state_of_party
+[participant]: participant
+[owner]: owner
+[transfer_of_ownership]: transfer_of_ownership

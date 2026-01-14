@@ -1,15 +1,15 @@
 # State of Functional System
 
-> Any [`state_of_ordinary_functional_object`][1] that is also a [`state_of_system`][2].
+> Any [`state_of_ordinary_functional_object`][state_of_ordinary_functional_object] that is also a [`state_of_system`][state_of_system].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_functional_system` may be a `temporal_part_of` one or more [`functional_system`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_functional_system` may be a `member_of` one or more [`class_of_state_of_functional_system`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_functional_system` may be a `temporal_part_of` one or more [`functional_system`][functional_system].
+- `member_of`: A `member_of` relationship type where a `state_of_functional_system` may be a `member_of` one or more [`class_of_state_of_functional_system`][class_of_state_of_functional_system].
 
 ## Subtypes
 
-- [`functional_system`][3]
+- [`functional_system`][functional_system]
 
 ## EXPRESS Specification
 
@@ -101,7 +101,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_ordinary_functional_object
-[2]: state_of_system
-[3]: functional_system
-[4]: class_of_state_of_functional_system
+[state_of_ordinary_functional_object]: state_of_ordinary_functional_object
+[state_of_system]: state_of_system
+[functional_system]: functional_system
+[class_of_state_of_functional_system]: class_of_state_of_functional_system

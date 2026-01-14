@@ -1,15 +1,15 @@
 # State of Sales Product Instance
 
-> A [`state_of_ordinary_functional_object`][1] that is a [`sales_product_instance`][2] or a `temporal_part_of` one.
+> A [`state_of_ordinary_functional_object`][state_of_ordinary_functional_object] that is a [`sales_product_instance`][sales_product_instance] or a `temporal_part_of` one.
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sales_product_instance` may be a `temporal_part_of` one or more [`sales_product_instance`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_sales_product_instance` may be a `member_of` one or more [`class_of_state_of_sales_product_instance`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sales_product_instance` may be a `temporal_part_of` one or more [`sales_product_instance`][sales_product_instance].
+- `member_of`: A `member_of` relationship type where a `state_of_sales_product_instance` may be a `member_of` one or more [`class_of_state_of_sales_product_instance`][class_of_state_of_sales_product_instance].
 
 ## Subtypes
 
-- [`sales_product_instance`][2]
+- [`sales_product_instance`][sales_product_instance]
 
 ## EXPRESS Specification
 
@@ -86,6 +86,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_ordinary_functional_object
-[2]: sales_product_instance
-[3]: class_of_state_of_sales_product_instance
+[state_of_ordinary_functional_object]: state_of_ordinary_functional_object
+[sales_product_instance]: sales_product_instance
+[class_of_state_of_sales_product_instance]: class_of_state_of_sales_product_instance

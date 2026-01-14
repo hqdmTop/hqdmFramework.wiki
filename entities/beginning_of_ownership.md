@@ -1,6 +1,6 @@
 # Beginning of Ownership
 
-> An [`event`][1] that is the beginning of an ownership association.
+> An [`event`][event] that is the beginning of an ownership association.
 
 ## EXPRESS Specification
 
@@ -42,4 +42,4 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: event
+[event]: event

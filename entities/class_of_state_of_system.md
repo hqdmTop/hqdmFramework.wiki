@@ -1,13 +1,13 @@
 # Class of State of System
 
-> A [`class_of_state_of_ordinary_physical_object`][1] that is [`state_of_system`][2] or any of its subsets.
+> A [`class_of_state_of_ordinary_physical_object`][class_of_state_of_ordinary_physical_object] that is [`state_of_system`][state_of_system] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_state_of_biological_system`][3]
-- [`class_of_state_of_functional_system`][4]
-- [`class_of_state_of_party`][5]
-- [`class_of_system`][6]
+- [`class_of_state_of_biological_system`][class_of_state_of_biological_system]
+- [`class_of_state_of_functional_system`][class_of_state_of_functional_system]
+- [`class_of_state_of_party`][class_of_state_of_party]
+- [`class_of_system`][class_of_system]
 
 ## EXPRESS Specification
 
@@ -50,9 +50,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_ordinary_physical_object
-[2]: state_of_system
-[3]: class_of_state_of_biological_system
-[4]: class_of_state_of_functional_system
-[5]: class_of_state_of_party
-[6]: class_of_system
+[class_of_state_of_ordinary_physical_object]: class_of_state_of_ordinary_physical_object
+[state_of_system]: state_of_system
+[class_of_state_of_biological_system]: class_of_state_of_biological_system
+[class_of_state_of_functional_system]: class_of_state_of_functional_system
+[class_of_state_of_party]: class_of_state_of_party
+[class_of_system]: class_of_system

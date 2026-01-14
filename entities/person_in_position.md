@@ -1,10 +1,10 @@
 # Person in Position
 
-> A [`state_of_position`][1], that is also a [`state_of_person`][2], and an [`installed_object`][3] that is a [`person`][4] while they are in a [`position`][5] and also the [`position`][5] while it is filled by the [`person`][4].
+> A [`state_of_position`][state_of_position], that is also a [`state_of_person`][state_of_person], and an [`installed_object`][installed_object] that is a [`person`][person] while they are in a [`position`][position] and also the [`position`][position] while it is filled by the [`person`][person].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `person_in_position` may be a `member_of` one or more [`class_of_person_in_position`][6].
+- `member_of`: A `member_of` relationship type where a `person_in_position` may be a `member_of` one or more [`class_of_person_in_position`][class_of_person_in_position].
 
 ## EXPRESS Specification
 
@@ -164,9 +164,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_position
-[2]: state_of_person
-[3]: installed_object
-[4]: person
-[5]: position
-[6]: class_of_person_in_position
+[state_of_position]: state_of_position
+[state_of_person]: state_of_person
+[installed_object]: installed_object
+[person]: person
+[position]: position
+[class_of_person_in_position]: class_of_person_in_position

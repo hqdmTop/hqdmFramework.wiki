@@ -1,10 +1,10 @@
 # Kind of Association
 
-> A [`class_of_association`][1] where all the members are of the same kind.
+> A [`class_of_association`][class_of_association] where all the members are of the same kind.
 
 ## Attributes
 
-- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` the `kind_of_association` has a `member_of` the [`role`][2] as a part.
+- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` the `kind_of_association` has a `member_of` the [`role`][role] as a part.
 
 ## EXPRESS Specification
 
@@ -64,5 +64,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_association
-[2]: role
+[class_of_association]: class_of_association
+[role]: role

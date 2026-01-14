@@ -1,10 +1,10 @@
 # Class of Participant
 
-> A [`class_of_state_of_physical_object`][1] that is [`participant`][2] or any of its subsets.
+> A [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`participant`][participant] or any of its subsets.
 
 ## Subtypes
 
-- [`role`][3]
+- [`role`][role]
 
 ## EXPRESS Specification
 
@@ -46,6 +46,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_physical_object
-[2]: participant
-[3]: role
+[class_of_state_of_physical_object]: class_of_state_of_physical_object
+[participant]: participant
+[role]: role

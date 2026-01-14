@@ -1,11 +1,11 @@
 # Class of State of Organization Component
 
-> A [`class_of_state_of_system_component`][1] that is also a [`class_of_state_of_socially_constructed_object`][2] that is [`state_of_organization_component`][3] or any of its subsets.
+> A [`class_of_state_of_system_component`][class_of_state_of_system_component] that is also a [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is [`state_of_organization_component`][state_of_organization_component] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_organization_component`][4]
-- [`class_of_state_of_position`][5]
+- [`class_of_organization_component`][class_of_organization_component]
+- [`class_of_state_of_position`][class_of_state_of_position]
 
 ## EXPRESS Specification
 
@@ -62,8 +62,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_system_component
-[2]: class_of_state_of_socially_constructed_object
-[3]: state_of_organization_component
-[4]: class_of_organization_component
-[5]: class_of_state_of_position
+[class_of_state_of_system_component]: class_of_state_of_system_component
+[class_of_state_of_socially_constructed_object]: class_of_state_of_socially_constructed_object
+[state_of_organization_component]: state_of_organization_component
+[class_of_organization_component]: class_of_organization_component
+[class_of_state_of_position]: class_of_state_of_position

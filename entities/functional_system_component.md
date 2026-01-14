@@ -1,12 +1,12 @@
 # Functional System Component
 
-> An [`intentionally_constructed_object`][1] that is a replaceable `component_of` a [`functional_system`][2].
+> An [`intentionally_constructed_object`][intentionally_constructed_object] that is a replaceable `component_of` a [`functional_system`][functional_system].
 
 ## Attributes
 
-- `component_of`: A `component_of` relationship type where each `functional_system_component` is a component of exactly one [`functional_system`][2].
-- `member_of`: A `member_of` relationship type where a `functional_system_component` may be a `member_of` one or more [`class_of_functional_system_component`][3].
-- `member_of_kind`: A `member_of_kind` relationship type where a `functional_system_component` is a `member_of` at least one [`kind_of_functional_system_component`][4].
+- `component_of`: A `component_of` relationship type where each `functional_system_component` is a component of exactly one [`functional_system`][functional_system].
+- `member_of`: A `member_of` relationship type where a `functional_system_component` may be a `member_of` one or more [`class_of_functional_system_component`][class_of_functional_system_component].
+- `member_of_kind`: A `member_of_kind` relationship type where a `functional_system_component` is a `member_of` at least one [`kind_of_functional_system_component`][kind_of_functional_system_component].
 
 ## EXPRESS Specification
 
@@ -217,7 +217,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: intentionally_constructed_object
-[2]: functional_system
-[3]: class_of_functional_system_component
-[4]: kind_of_functional_system_component
+[intentionally_constructed_object]: intentionally_constructed_object
+[functional_system]: functional_system
+[class_of_functional_system_component]: class_of_functional_system_component
+[kind_of_functional_system_component]: kind_of_functional_system_component

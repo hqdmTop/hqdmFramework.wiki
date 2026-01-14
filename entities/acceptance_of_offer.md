@@ -1,15 +1,15 @@
 # Acceptance of Offer
 
-> A [`socially_constructed_activity`][1] that is the acceptance of an [offer][3] as `part_of` an [`agree_contract`][2].
+> A [`socially_constructed_activity`][socially_constructed_activity] that is the acceptance of an [`offer`][offer] as `part_of` an [`agree_contract`][agree_contract].
 
 ## Attributes
 
-- `references`: A `references` relationship type where an `acceptance_of_offer` references exactly one [`offer`][3] that is accepted.
-- `part_of`: A `part_of` relationship type where an `acceptance_of_offer` is `part_of` just one [`agree_contract`][2].
+- `references`: A `references` relationship type where an `acceptance_of_offer` references exactly one [`offer`][offer] that is accepted.
+- `part_of`: A `part_of` relationship type where an `acceptance_of_offer` is `part_of` just one [`agree_contract`][agree_contract].
 
 ## Subtypes
 
-- [`acceptance_of_offer_for_goods`][4]
+- [`acceptance_of_offer_for_goods`][acceptance_of_offer_for_goods]
 
 ## EXPRESS Specification
 
@@ -126,7 +126,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: socially_constructed_activity
-[2]: agree_contract
-[3]: offer
-[4]: acceptance_of_offer_for_goods
+[socially_constructed_activity]: socially_constructed_activity
+[agree_contract]: agree_contract
+[offer]: offer
+[acceptance_of_offer_for_goods]: acceptance_of_offer_for_goods

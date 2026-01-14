@@ -1,10 +1,10 @@
 # Recognizing Language Community
 
-> A [`state_of_language_community`][1] that recognizes what a [`pattern`][2] is intended to represent.
+> A [`state_of_language_community`][state_of_language_community] that recognizes what a [`pattern`][pattern] is intended to represent.
 
 ## Attributes
 
-- `participant_in`: A `participant_in` relationship type where a `recognizing_language_community` is a `participant_in` one or more [`representation_by_sign`][3].
+- `participant_in`: A `participant_in` relationship type where a `recognizing_language_community` is a `participant_in` one or more [`representation_by_sign`][representation_by_sign].
 
 ## EXPRESS Specification
 
@@ -87,6 +87,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_language_community
-[2]: pattern
-[3]: representation_by_sign
+[state_of_language_community]: state_of_language_community
+[pattern]: pattern
+[representation_by_sign]: representation_by_sign

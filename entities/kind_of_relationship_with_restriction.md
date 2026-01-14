@@ -1,10 +1,10 @@
 # Kind of Relationship with Restriction
 
-> A [`kind_of_relationship_with_signature`][1] where one or more roles have fixed players.
+> A [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature] where one or more roles have fixed players.
 
 ## Attributes
 
-- `required_role_player`: A relationship type where the [`classification`][2] is of a required role player for the members of a `kind_of_relationship_with_restriction`.
+- `required_role_player`: A relationship type where the [`classification`][classification] is of a required role player for the members of a `kind_of_relationship_with_restriction`.
 
 ## EXPRESS Specification
 
@@ -45,5 +45,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: kind_of_relationship_with_signature
-[2]: classification
+[kind_of_relationship_with_signature]: kind_of_relationship_with_signature
+[classification]: classification

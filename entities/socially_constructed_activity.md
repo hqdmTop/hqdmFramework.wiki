@@ -1,21 +1,21 @@
 # Socially Constructed Activity
 
-> Any [`socially_constructed_object`][1] that is also an [`activity`][2].
+> Any [`socially_constructed_object`][socially_constructed_object] that is also an [`activity`][activity].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `socially_constructed_activity` may be a `member_of` one or more [`class_of_socially_constructed_activity`][3].
-- `part_of`: A `part_of` relationship type where a `socially_constructed_activity` may be a `part_of` one or more [`reaching_agreement`][4].
-- `part_of_`: A `part_of` relationship type where a `socially_constructed_activity` may be a `part_of` one or more [`agreement_execution`][6].
+- `member_of`: A `member_of` relationship type where a `socially_constructed_activity` may be a `member_of` one or more [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity].
+- `part_of`: A `part_of` relationship type where a `socially_constructed_activity` may be a `part_of` one or more [`reaching_agreement`][reaching_agreement].
+- `part_of_`: A `part_of` relationship type where a `socially_constructed_activity` may be a `part_of` one or more [`agreement_execution`][agreement_execution].
 
 ## Subtypes
 
-- [`acceptance_of_offer`][5]
-- [`agreement_execution`][6]
-- [`agreement_process`][7]
-- [`offer`][8]
-- [`reaching_agreement`][4]
-- [`transfer_of_ownership`][9]
+- [`acceptance_of_offer`][acceptance_of_offer]
+- [`agreement_execution`][agreement_execution]
+- [`agreement_process`][agreement_process]
+- [`offer`][offer]
+- [`reaching_agreement`][reaching_agreement]
+- [`transfer_of_ownership`][transfer_of_ownership]
 
 ## EXPRESS Specification
 
@@ -132,12 +132,12 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: socially_constructed_object
-[2]: activity
-[3]: class_of_socially_constructed_activity
-[4]: reaching_agreement
-[5]: acceptance_of_offer
-[6]: agreement_execution
-[7]: agreement_process
-[8]: offer
-[9]: transfer_of_ownership
+[socially_constructed_object]: socially_constructed_object
+[activity]: activity
+[class_of_socially_constructed_activity]: class_of_socially_constructed_activity
+[reaching_agreement]: reaching_agreement
+[acceptance_of_offer]: acceptance_of_offer
+[agreement_execution]: agreement_execution
+[agreement_process]: agreement_process
+[offer]: offer
+[transfer_of_ownership]: transfer_of_ownership

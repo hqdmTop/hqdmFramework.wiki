@@ -1,6 +1,6 @@
 # Kind of Relationship with Signature
 
-> A [`class_of_relationship`][1] that is a subset of [`defined_relationship`][2] type where the classifications involved in each [`defined_relationship`][2] have as classifiers the roles specified by the `kind_of_relationship_with_signature`.
+> A [`class_of_relationship`][class_of_relationship] that is a subset of [`defined_relationship`][defined_relationship] type where the classifications involved in each [`defined_relationship`][defined_relationship] have as classifiers the roles specified by the `kind_of_relationship_with_signature`.
 
 ## Attributes
 
@@ -8,7 +8,7 @@
 
 ## Subtypes
 
-- [`kind_of_relationship_with_restriction`][3]
+- [`kind_of_relationship_with_restriction`][kind_of_relationship_with_restriction]
 
 ## EXPRESS Specification
 
@@ -47,6 +47,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_relationship
-[2]: defined_relationship
-[3]: kind_of_relationship_with_restriction
+[class_of_relationship]: class_of_relationship
+[defined_relationship]: defined_relationship
+[kind_of_relationship_with_restriction]: kind_of_relationship_with_restriction

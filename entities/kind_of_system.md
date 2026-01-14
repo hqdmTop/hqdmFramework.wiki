@@ -1,16 +1,16 @@
 # Kind of System
 
-> A [`class_of_system`][1] that is also a [`kind_of_ordinary_physical_object`][2] where each `member_of` a `kind_of_system` is of the same kind.
+> A [`class_of_system`][class_of_system] that is also a [`kind_of_ordinary_physical_object`][kind_of_ordinary_physical_object] where each `member_of` a `kind_of_system` is of the same kind.
 
 ## Attributes
 
-- `has_component_by_class`: A `consists_of_by_class` relationship type where each `member_of` a `kind_of_system` has a `member_of` one or more [`kind_of_system_component`][3] as a component.
+- `has_component_by_class`: A `consists_of_by_class` relationship type where each `member_of` a `kind_of_system` has a `member_of` one or more [`kind_of_system_component`][kind_of_system_component] as a component.
 
 ## Subtypes
 
-- [`kind_of_biological_system`][4]
-- [`kind_of_functional_system`][5]
-- [`kind_of_party`][6]
+- [`kind_of_biological_system`][kind_of_biological_system]
+- [`kind_of_functional_system`][kind_of_functional_system]
+- [`kind_of_party`][kind_of_party]
 
 ## EXPRESS Specification
 
@@ -184,9 +184,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_system
-[2]: kind_of_ordinary_physical_object
-[3]: kind_of_system_component
-[4]: kind_of_biological_system
-[5]: kind_of_functional_system
-[6]: kind_of_party
+[class_of_system]: class_of_system
+[kind_of_ordinary_physical_object]: kind_of_ordinary_physical_object
+[kind_of_system_component]: kind_of_system_component
+[kind_of_biological_system]: kind_of_biological_system
+[kind_of_functional_system]: kind_of_functional_system
+[kind_of_party]: kind_of_party

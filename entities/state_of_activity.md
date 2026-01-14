@@ -1,16 +1,16 @@
 # State of Activity
 
-> A state that is an [`activity`][1] or a `temporal_part_of` an [`activity`][1].
+> A state that is an [`activity`][activity] or a `temporal_part_of` an [`activity`][activity].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_activity` may be a `temporal_part_of` one or more [`activity`][1].
-- `member_of`: A `member_of` relationship type where a `state_of_activity` may be a `member_of` one or more [`class_of_state_of_activity`][2].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_activity` may be a `temporal_part_of` one or more [`activity`][activity].
+- `member_of`: A `member_of` relationship type where a `state_of_activity` may be a `member_of` one or more [`class_of_state_of_activity`][class_of_state_of_activity].
 
 ## Subtypes
 
-- [`activity`][1]
-- [`state_of_socially_constructed_activity`][3]
+- [`activity`][activity]
+- [`state_of_socially_constructed_activity`][state_of_socially_constructed_activity]
 
 ## EXPRESS Specification
 
@@ -55,6 +55,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: activity
-[2]: class_of_state_of_activity
-[3]: state_of_socially_constructed_activity
+[activity]: activity
+[class_of_state_of_activity]: class_of_state_of_activity
+[state_of_socially_constructed_activity]: state_of_socially_constructed_activity

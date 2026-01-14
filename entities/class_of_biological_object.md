@@ -1,12 +1,12 @@
 # Class of Biological Object
 
-> A [`class_of_state_of_biological_object`][1] and [`class_of_physical_object`][2] that is [`biological_object`][3] or any of its subsets.
+> A [`class_of_state_of_biological_object`][class_of_state_of_biological_object] and [`class_of_physical_object`][class_of_physical_object] that is [`biological_object`][biological_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_biological_system_component`][4]
-- [`class_of_ordinary_biological_object`][5]
-- [`kind_of_biological_object`][6]
+- [`class_of_biological_system_component`][class_of_biological_system_component]
+- [`class_of_ordinary_biological_object`][class_of_ordinary_biological_object]
+- [`kind_of_biological_object`][kind_of_biological_object]
 
 ## EXPRESS Specification
 
@@ -76,9 +76,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_biological_object
-[2]: class_of_physical_object
-[3]: biological_object
-[4]: class_of_biological_system_component
-[5]: class_of_ordinary_biological_object
-[6]: kind_of_biological_object
+[class_of_state_of_biological_object]: class_of_state_of_biological_object
+[class_of_physical_object]: class_of_physical_object
+[biological_object]: biological_object
+[class_of_biological_system_component]: class_of_biological_system_component
+[class_of_ordinary_biological_object]: class_of_ordinary_biological_object
+[kind_of_biological_object]: kind_of_biological_object

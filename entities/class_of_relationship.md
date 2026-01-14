@@ -1,10 +1,10 @@
 # Class of Relationship
 
-> A [`class`][1] that is [`relationship`][2] or any of its subsets.
+> A [`class`][class] that is [`relationship`][relationship] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_relationship_with_signature`][3]
+- [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature]
 
 ## EXPRESS Specification
 
@@ -40,6 +40,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class
-[2]: relationship
-[3]: kind_of_relationship_with_signature
+[class]: class
+[relationship]: relationship
+[kind_of_relationship_with_signature]: kind_of_relationship_with_signature

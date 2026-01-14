@@ -1,15 +1,15 @@
 # State of Sign
 
-> A [`state_of_socially_constructed_object`][1] that is a [`sign`][2] or a `temporal_part_of` a [`sign`][2].
+> A [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is a [`sign`][sign] or a `temporal_part_of` a [`sign`][sign].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sign` may be a `temporal_part_of` one or more [`sign`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_sign` may be a `member_of` one or more [`class_of_state_of_sign`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sign` may be a `temporal_part_of` one or more [`sign`][sign].
+- `member_of`: A `member_of` relationship type where a `state_of_sign` may be a `member_of` one or more [`class_of_state_of_sign`][class_of_state_of_sign].
 
 ## Subtypes
 
-- [`sign`][2]
+- [`sign`][sign]
 
 ## EXPRESS Specification
 
@@ -56,6 +56,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_socially_constructed_object
-[2]: sign
-[3]: class_of_state_of_sign
+[state_of_socially_constructed_object]: state_of_socially_constructed_object
+[sign]: sign
+[class_of_state_of_sign]: class_of_state_of_sign

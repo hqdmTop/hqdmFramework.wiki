@@ -1,11 +1,11 @@
 # Specialization
 
-> A [`relationship`][1] where each `member__of` the subclass is a `member__of` the superclass.
+> A [`relationship`][relationship] where each `member__of` the subclass is a `member__of` the superclass.
 
 ## Attributes
 
-- `superclass`: A relationship type where each `specialization` has exactly one [`class`][2] as `superclass`.
-- `subclass`: A relationship type where each `specialization` has exactly one [`class`][2] as `subclass`.
+- `superclass`: A relationship type where each `specialization` has exactly one [`class`][class] as `superclass`.
+- `subclass`: A relationship type where each `specialization` has exactly one [`class`][class] as `subclass`.
 
 ## EXPRESS Specification
 
@@ -43,5 +43,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: relationship
-[2]: class
+[relationship]: relationship
+[class]: class

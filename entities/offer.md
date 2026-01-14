@@ -1,15 +1,15 @@
 # Offer
 
-> A [`socially_constructed_activity`][1] that proposes an exchange of some thing for some consideration.
+> A [`socially_constructed_activity`][socially_constructed_activity] that proposes an exchange of some thing for some consideration.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `offer` may be a `member_of` one or more [`class_of_offer`][2].
-- `part_of`: A `part_of` relationship type where an `offer` may be `part_of` at most one [`agree_contract`][3].
+- `member_of`: A `member_of` relationship type where an `offer` may be a `member_of` one or more [`class_of_offer`][class_of_offer].
+- `part_of`: A `part_of` relationship type where an `offer` may be `part_of` at most one [`agree_contract`][agree_contract].
 
 ## Subtypes
 
-- [`offer_for_goods`][4]
+- [`offer_for_goods`][offer_for_goods]
 
 ## EXPRESS Specification
 
@@ -126,7 +126,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: socially_constructed_activity
-[2]: class_of_offer
-[3]: agree_contract
-[4]: offer_for_goods
+[socially_constructed_activity]: socially_constructed_activity
+[class_of_offer]: class_of_offer
+[agree_contract]: agree_contract
+[offer_for_goods]: offer_for_goods

@@ -1,13 +1,13 @@
 # Acceptance of Offer for Goods
 
-> A [`reaching_agreement`][1] that consists of an [`offer`][2] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][3].
+> A [`reaching_agreement`][reaching_agreement] that consists of an [`offer`][offer] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][acceptance_of_offer].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an [`agree_contract`][4] may be a `member_of` one or more [`class_of_agree_contract`][6].
-- `part_of`: A `part_of` relationship type where an [`agree_contract`][4] is `part_of` exactly one [`contract_process`][5].
-- `consists_of_`: A `consists_of` relationship type where an [`agree_contract`][4] `consists_of` exactly one [`offer`][7].
-- `consists_of`: A `consists_of` relationship type where the [`agree_contract`][4] `consists_of` exactly one [`acceptance_of_offer`][3].
+- `member_of`: A `member_of` relationship type where an [`agree_contract`][agree_contract] may be a `member_of` one or more [`class_of_agree_contract`][class_of_agree_contract].
+- `part_of`: A `part_of` relationship type where an [`agree_contract`][agree_contract] is `part_of` exactly one [`contract_process`][contract_process].
+- `consists_of_`: A `consists_of` relationship type where an [`agree_contract`][agree_contract] `consists_of` exactly one [`offer`][offer].
+- `consists_of`: A `consists_of` relationship type where the [`agree_contract`][agree_contract] `consists_of` exactly one [`acceptance_of_offer`][acceptance_of_offer].
 
 ## EXPRESS Specification
 
@@ -128,10 +128,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: reaching_agreement
-[2]: offer
-[3]: acceptance_of_offer
-[4]: agree_contract
-[5]: contract_process
-[6]: class_of_agree_contract
-[7]: offer
+[reaching_agreement]: reaching_agreement
+[offer]: offer
+[acceptance_of_offer]: acceptance_of_offer
+[agree_contract]: agree_contract
+[contract_process]: contract_process
+[class_of_agree_contract]: class_of_agree_contract
+[offer]: offer

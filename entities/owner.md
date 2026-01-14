@@ -1,10 +1,10 @@
 # Owner
 
-> A [`state_of_party`][1] that is also a [`participant`][2] that is a `participant_in` an [`ownership`][3].
+> A [`state_of_party`][state_of_party] that is also a [`participant`][participant] that is a `participant_in` an [`ownership`][ownership].
 
 ## Attributes
 
-- `participant_in`: A `participant_in` relationship type where an `owner` is a `participant_in` exactly one [`ownership`][3].
+- `participant_in`: A `participant_in` relationship type where an `owner` is a `participant_in` exactly one [`ownership`][ownership].
 
 ## EXPRESS Specification
 
@@ -69,6 +69,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: participant
-[3]: ownership
+[state_of_party]: state_of_party
+[participant]: participant
+[ownership]: ownership

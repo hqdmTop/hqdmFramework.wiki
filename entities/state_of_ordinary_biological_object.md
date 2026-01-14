@@ -1,17 +1,17 @@
 # State of Ordinary Biological Object
 
-> A [`state_of_biological_object`][1] that is also a [`state_of_ordinary_physical_object`][2] that is an [`ordinary_biological_object`][3] or a `temporal_part_of` an [`ordinary_biological_object`][3].
+> A [`state_of_biological_object`][state_of_biological_object] that is also a [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object] that is an [`ordinary_biological_object`][ordinary_biological_object] or a `temporal_part_of` an [`ordinary_biological_object`][ordinary_biological_object].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_ordinary_biological_object` may be a `temporal_part_of` one or more [`ordinary_biological_object`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_ordinary_biological_object` may be a `member_of` one or more [`class_of_state_of_ordinary_biological_object`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_ordinary_biological_object` may be a `temporal_part_of` one or more [`ordinary_biological_object`][ordinary_biological_object].
+- `member_of`: A `member_of` relationship type where a `state_of_ordinary_biological_object` may be a `member_of` one or more [`class_of_state_of_ordinary_biological_object`][class_of_state_of_ordinary_biological_object].
 
 ## Subtypes
 
-- [`in_place_biological_component`][5]
-- [`ordinary_biological_object`][3]
-- [`state_of_biological_system`][6]
+- [`in_place_biological_component`][in_place_biological_component]
+- [`ordinary_biological_object`][ordinary_biological_object]
+- [`state_of_biological_system`][state_of_biological_system]
 
 ## EXPRESS Specification
 
@@ -74,9 +74,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_biological_object
-[2]: state_of_ordinary_physical_object
-[3]: ordinary_biological_object
-[4]: class_of_state_of_ordinary_biological_object
-[5]: in_place_biological_component
-[6]: state_of_biological_system
+[state_of_biological_object]: state_of_biological_object
+[state_of_ordinary_physical_object]: state_of_ordinary_physical_object
+[ordinary_biological_object]: ordinary_biological_object
+[class_of_state_of_ordinary_biological_object]: class_of_state_of_ordinary_biological_object
+[in_place_biological_component]: in_place_biological_component
+[state_of_biological_system]: state_of_biological_system

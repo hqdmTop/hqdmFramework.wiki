@@ -1,10 +1,10 @@
 # Employer
 
-> A [`state_of_party`][1] that is a `participant_in` an [`employment`][2].
+> A [`state_of_party`][state_of_party] that is a `participant_in` an [`employment`][employment].
 
 ## Attributes
 
-- `participant_in`: A `participant_in` relationship type where an `employer` is a `participant_in` exactly one [`employment`][2].
+- `participant_in`: A `participant_in` relationship type where an `employer` is a `participant_in` exactly one [`employment`][employment].
 
 ## EXPRESS Specification
 
@@ -69,5 +69,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: employment
+[state_of_party]: state_of_party
+[employment]: employment

@@ -1,10 +1,10 @@
 # Definition
 
-> A [`representation_by_pattern`][1] that defines a [`class`][2].
+> A [`representation_by_pattern`][representation_by_pattern] that defines a [`class`][class].
 
 ## Attributes
 
-- `represented`: A relationship type where exactly one [`class`][2] is defined by the `definition`.
+- `represented`: A relationship type where exactly one [`class`][class] is defined by the `definition`.
 
 ## EXPRESS Specification
 
@@ -39,5 +39,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: representation_by_pattern
-[2]: class
+[representation_by_pattern]: representation_by_pattern
+[class]: class

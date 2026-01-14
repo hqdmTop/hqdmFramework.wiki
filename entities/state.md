@@ -1,21 +1,21 @@
 # State
 
-> A [`spatio_temporal_extent`][1] that is an [`individual`][2] or a `temporal_part_of` some [`individual`][2].
+> A [`spatio_temporal_extent`][spatio_temporal_extent] that is an [`individual`][individual] or a `temporal_part_of` some [`individual`][individual].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a state may be a `temporal_part_of` one or more [`individual`][2].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a state may be a `temporal_part_of` one or more [`individual`][individual].
   - Note: The relationship is optional because an individual is not necessarily a `temporal_part_of` another `individual`, yet is a `member_of` `state` as well as `individual`. This applies to all subtypes of `temporal_part_of` that are between a `state_of_X` and `X`.
-- `member_of`: A `member_of` relationship type where a state may be a `member_of` one or more [`class_of_state`][3].
+- `member_of`: A `member_of` relationship type where a state may be a `member_of` one or more [`class_of_state`][class_of_state].
 
 ## Subtypes
 
-- [`individual`][2]
-- [`period_of_time`][4]
-- [`state_of_activity`][5]
-- [`state_of_association`][6]
-- [`state_of_intentionally_constructed_object`][7]
-- [`state_of_physical_object`][8]
+- [`individual`][individual]
+- [`period_of_time`][period_of_time]
+- [`state_of_activity`][state_of_activity]
+- [`state_of_association`][state_of_association]
+- [`state_of_intentionally_constructed_object`][state_of_intentionally_constructed_object]
+- [`state_of_physical_object`][state_of_physical_object]
 
 ## EXPRESS Specification
 
@@ -59,11 +59,11 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: spatio_temporal_extent
-[2]: individual
-[3]: class_of_state
-[4]: period_of_time
-[5]: state_of_activity
-[6]: state_of_association
-[7]: state_of_intentionally_constructed_object
-[8]: state_of_physical_object
+[spatio_temporal_extent]: spatio_temporal_extent
+[individual]: individual
+[class_of_state]: class_of_state
+[period_of_time]: period_of_time
+[state_of_activity]: state_of_activity
+[state_of_association]: state_of_association
+[state_of_intentionally_constructed_object]: state_of_intentionally_constructed_object
+[state_of_physical_object]: state_of_physical_object

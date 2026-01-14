@@ -1,6 +1,6 @@
 # Kind of Functional System Component
 
-> A [`class_of_functional_system_component`][1] that is also a [`kind_of_system_component`][2] where each `member_of` a [`kind_of_functional_system_component`][3] is of the same kind.
+> A [`class_of_functional_system_component`][class_of_functional_system_component] that is also a [`kind_of_system_component`][kind_of_system_component] where each `member_of` a [`kind_of_functional_system_component`][kind_of_functional_system_component] is of the same kind.
 
 ## EXPRESS Specification
 
@@ -214,6 +214,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_functional_system_component
-[2]: kind_of_system_component
-[3]: kind_of_functional_system_component
+[class_of_functional_system_component]: class_of_functional_system_component
+[kind_of_system_component]: kind_of_system_component
+[kind_of_functional_system_component]: kind_of_functional_system_component

@@ -1,10 +1,10 @@
 # Class of Physical Quantity
 
-> A [`class_of_physical_property`][1] that is [`physical_quantity`][2] or any of its subsets.
+> A [`class_of_physical_property`][class_of_physical_property] that is [`physical_quantity`][physical_quantity] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_physical_quantity`][3]
+- [`kind_of_physical_quantity`][kind_of_physical_quantity]
 
 ## EXPRESS Specification
 
@@ -43,6 +43,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_physical_property
-[2]: physical_quantity
-[3]: kind_of_physical_quantity
+[class_of_physical_property]: class_of_physical_property
+[physical_quantity]: physical_quantity
+[kind_of_physical_quantity]: kind_of_physical_quantity

@@ -1,6 +1,6 @@
 # Kind of Person
 
-> A [`class_of_person`][1] that is also a [`kind_of_party`][2] whose members are all of the same kind.
+> A [`class_of_person`][class_of_person] that is also a [`kind_of_party`][kind_of_party] whose members are all of the same kind.
 
 ## EXPRESS Specification
 
@@ -606,5 +606,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_person
-[2]: kind_of_party
+[class_of_person]: class_of_person
+[kind_of_party]: kind_of_party

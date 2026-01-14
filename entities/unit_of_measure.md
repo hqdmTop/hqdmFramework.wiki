@@ -1,6 +1,6 @@
 # Unit of Measure
 
-> A plus one [`function_`][1] for a [`scale`][2].
+> A plus one [`function_`][function_] for a [`scale`][scale].
 
 ## EXPRESS Specification
 
@@ -35,5 +35,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: function_
-[2]: scale
+[function_]: function_
+[scale]: scale

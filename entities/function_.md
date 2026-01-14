@@ -1,11 +1,11 @@
 # Function
 
-> A one-to-many [`relationship`][1].
+> A one-to-many [`relationship`][relationship].
 
 ## Subtypes
 
-- [`scale`][2]
-- [`unit_of_measure`][3]
+- [`scale`][scale]
+- [`unit_of_measure`][unit_of_measure]
 
 ## EXPRESS Specification
 
@@ -39,6 +39,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: relationship
-[2]: scale
-[3]: unit_of_measure
+[relationship]: relationship
+[scale]: scale
+[unit_of_measure]: unit_of_measure

@@ -1,10 +1,10 @@
 # Point in Time
 
-> An [`event`][1] that is the whole of space at an instant from some viewpoint.
+> An [`event`][event] that is the whole of space at an instant from some viewpoint.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `point_in_time` may be a `member_of` one or more [`class_of_point_in_time`][2].
+- `member_of`: A `member_of` relationship type where a `point_in_time` may be a `member_of` one or more [`class_of_point_in_time`][class_of_point_in_time].
 
 ## EXPRESS Specification
 
@@ -47,5 +47,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: event
-[2]: class_of_point_in_time
+[event]: event
+[class_of_point_in_time]: class_of_point_in_time

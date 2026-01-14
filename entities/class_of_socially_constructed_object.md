@@ -1,15 +1,15 @@
 # Class of Socially Constructed Object
 
-> A [`class_of_intentionally_constructed_object`][1] that is [`socially_constructed_object`][2] or any of its subsets.
+> A [`class_of_intentionally_constructed_object`][class_of_intentionally_constructed_object] that is [`socially_constructed_object`][socially_constructed_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_amount_of_money`][3]
-- [`class_of_organization`][4]
-- [`class_of_organization_component`][5]
-- [`class_of_sign`][6]
-- [`class_of_socially_constructed_activity`][7]
-- [`kind_of_socially_constructed_object`][8]
+- [`class_of_amount_of_money`][class_of_amount_of_money]
+- [`class_of_organization`][class_of_organization]
+- [`class_of_organization_component`][class_of_organization_component]
+- [`class_of_sign`][class_of_sign]
+- [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity]
+- [`kind_of_socially_constructed_object`][kind_of_socially_constructed_object]
 
 ## EXPRESS Specification
 
@@ -79,11 +79,11 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_intentionally_constructed_object
-[2]: socially_constructed_object
-[3]: class_of_amount_of_money
-[4]: class_of_organization
-[5]: class_of_organization_component
-[6]: class_of_sign
-[7]: class_of_socially_constructed_activity
-[8]: kind_of_socially_constructed_object
+[class_of_intentionally_constructed_object]: class_of_intentionally_constructed_object
+[socially_constructed_object]: socially_constructed_object
+[class_of_amount_of_money]: class_of_amount_of_money
+[class_of_organization]: class_of_organization
+[class_of_organization_component]: class_of_organization_component
+[class_of_sign]: class_of_sign
+[class_of_socially_constructed_activity]: class_of_socially_constructed_activity
+[kind_of_socially_constructed_object]: kind_of_socially_constructed_object

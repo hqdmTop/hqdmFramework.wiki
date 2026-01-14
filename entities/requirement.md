@@ -1,11 +1,11 @@
 # Requirement
 
-> A [`spatio_temporal_extent`][1] that is `part_of_plan` at least one [`plan`][2] and is `defined_by` exactly one [`requirement_specification`][3].
+> A [`spatio_temporal_extent`][spatio_temporal_extent] that is `part_of_plan` at least one [`plan`][plan] and is `defined_by` exactly one [`requirement_specification`][requirement_specification].
 
 ## Attributes
 
-- `defined_by`: A `member_of` relationship type where a `requirement` is `defined_by` exactly one [`requirement_specification`][3].
-- `part_of_plan`: A `part_of` relationship type where a `requirement` must be `part_of` one or more [`plan`][2].
+- `defined_by`: A `member_of` relationship type where a `requirement` is `defined_by` exactly one [`requirement_specification`][requirement_specification].
+- `part_of_plan`: A `part_of` relationship type where a `requirement` must be `part_of` one or more [`plan`][plan].
 
 ## EXPRESS Specification
 
@@ -50,6 +50,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: spatio_temporal_extent
-[2]: plan
-[3]: requirement_specification
+[spatio_temporal_extent]: spatio_temporal_extent
+[plan]: plan
+[requirement_specification]: requirement_specification

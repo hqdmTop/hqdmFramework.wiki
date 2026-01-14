@@ -1,6 +1,6 @@
 # Class of Point in Time
 
-> A [`class_of_event`][1] that is [`point_in_time`][2] or any of its subsets.
+> A [`class_of_event`][class_of_event] that is [`point_in_time`][point_in_time] or any of its subsets.
 
 ## EXPRESS Specification
 
@@ -41,5 +41,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_event
-[2]: point_in_time
+[class_of_event]: class_of_event
+[point_in_time]: point_in_time

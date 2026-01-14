@@ -1,16 +1,16 @@
 # Event
 
-> A [`spatio_temporal_extent`][1] that has zero temporal thickness and may bound some [`spatio_temporal_extent`][1].
+> A [`spatio_temporal_extent`][spatio_temporal_extent] that has zero temporal thickness and may bound some [`spatio_temporal_extent`][spatio_temporal_extent].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an event may be a `member_of` one or more [`class_of_event`][2].
+- `member_of`: A `member_of` relationship type where an event may be a `member_of` one or more [`class_of_event`][class_of_event].
 
 ## Subtypes
 
-- [`beginning_of_ownership`][3]
-- [`ending_of_ownership`][4]
-- [`point_in_time`][5]
+- [`beginning_of_ownership`][beginning_of_ownership]
+- [`ending_of_ownership`][ending_of_ownership]
+- [`point_in_time`][point_in_time]
 
 ## EXPRESS Specification
 
@@ -52,8 +52,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: spatio_temporal_extent
-[2]: class_of_event
-[3]: beginning_of_ownership
-[4]: ending_of_ownership
-[5]: point_in_time
+[spatio_temporal_extent]: spatio_temporal_extent
+[class_of_event]: class_of_event
+[beginning_of_ownership]: beginning_of_ownership
+[ending_of_ownership]: ending_of_ownership
+[point_in_time]: point_in_time

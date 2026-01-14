@@ -1,6 +1,6 @@
 # Classification
 
-> A [`relationship`][1] where a [`thing`][2] is a member of a [`class`][3].
+> A [`relationship`][relationship] where a [`thing`][thing] is a member of a [`class`][class].
 
 Note: This entity type is replicated as the `member__of` relationship.
 
@@ -45,6 +45,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: relationship
-[2]: thing
-[3]: class
+[relationship]: relationship
+[thing]: thing
+[class]: class

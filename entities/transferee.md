@@ -1,10 +1,10 @@
 # Transferee
 
-> A [`state_of_party`][1] and [`participant`][2] receiving ownership in a [`transfer_of_ownership`][3].
+> A [`state_of_party`][state_of_party] and [`participant`][participant] receiving ownership in a [`transfer_of_ownership`][transfer_of_ownership].
 
 ## Attributes
 
-- `participant_in`: A `participant_in` relationship type where a `transferee` is a `participant_in` one or more [`transfer_of_ownership`][3].
+- `participant_in`: A `participant_in` relationship type where a `transferee` is a `participant_in` one or more [`transfer_of_ownership`][transfer_of_ownership].
 
 ## EXPRESS Specification
 
@@ -69,6 +69,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: participant
-[3]: transfer_of_ownership
+[state_of_party]: state_of_party
+[participant]: participant
+[transfer_of_ownership]: transfer_of_ownership

@@ -1,10 +1,10 @@
 # Product Offering
 
-> An [`offering`][1] that is for a [`sales_product`][2].
+> An [`offering`][offering] that is for a [`sales_product`][sales_product].
 
 ## Attributes
 
-- `class_of_offered`: A `class_of_offered` relationship type where a `member_of` a [`sales_product`][2] is offered.
+- `class_of_offered`: A `class_of_offered` relationship type where a `member_of` a [`sales_product`][sales_product] is offered.
 
 ## EXPRESS Specification
 
@@ -112,5 +112,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: offering
-[2]: sales_product
+[offering]: offering
+[sales_product]: sales_product

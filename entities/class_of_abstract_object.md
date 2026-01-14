@@ -1,11 +1,11 @@
 # Class of Abstract Object
 
-> A [`class`][1] that is [`abstract_object`][2] or any its subsets.
+> A [`class`][class] that is [`abstract_object`][abstract_object] or any its subsets.
 
 ## Subtypes
 
-- [`class_of_class`][3]
-- [`class_of_relationship][4]
+- [`class_of_class`][class_of_class]
+- [`class_of_relationship`][class_of_relationship]
 
 ## EXPRESS Specification
 
@@ -41,7 +41,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class
-[2]: abstract_object
-[3]: class_of_class
-[4]: class_of_relationship
+[class]: class
+[abstract_object]: abstract_object
+[class_of_class]: class_of_class
+[class_of_relationship]: class_of_relationship

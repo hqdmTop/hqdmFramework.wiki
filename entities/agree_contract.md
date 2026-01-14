@@ -1,17 +1,17 @@
 # Agree Contract
 
-> A [`reaching_agreement`][1] that consists of an [`offer`][2] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][3].
+> A [`reaching_agreement`][reaching_agreement] that consists of an [`offer`][offer] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][acceptance_of_offer].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `agree_contract` may be a `member_of` one or more [`class_of_agree_contract`][4].
-- `part_of`: A `part_of` relationship type where an `agree_contract` is `part_of` exactly one [`contract_process`][5].
-- `consists_of_`: A `consists_of` relationship type where an `agree_contract` `consists_of` exactly one [offer][2].
-- `consists_of`: A `consists_of` relationship type where the `agree_contract` `consists_of` exactly one [`acceptance_of_offer`][3].
+- `member_of`: A `member_of` relationship type where an `agree_contract` may be a `member_of` one or more [`class_of_agree_contract`][class_of_agree_contract].
+- `part_of`: A `part_of` relationship type where an `agree_contract` is `part_of` exactly one [`contract_process`][contract_process].
+- `consists_of_`: A `consists_of` relationship type where an `agree_contract` `consists_of` exactly one [`offer`][offer].
+- `consists_of`: A `consists_of` relationship type where the `agree_contract` `consists_of` exactly one [`acceptance_of_offer`][acceptance_of_offer].
 
 ## Subtypes
 
-- [`offer_and_acceptance_for_goods`][6]
+- [`offer_and_acceptance_for_goods`][offer_and_acceptance_for_goods]
 
 ## EXPRESS Specification
 
@@ -134,9 +134,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: reaching_agreement
-[2]: offer
-[3]: acceptance_of_offer
-[4]: class_of_agree_contract
-[5]: contract_process
-[6]: offer_and_acceptance_for_goods
+[reaching_agreement]: reaching_agreement
+[offer]: offer
+[acceptance_of_offer]: acceptance_of_offer
+[class_of_agree_contract]: class_of_agree_contract
+[contract_process]: contract_process
+[offer_and_acceptance_for_goods]: offer_and_acceptance_for_goods

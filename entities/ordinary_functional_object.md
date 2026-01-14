@@ -1,16 +1,16 @@
 # Ordinary Functional Object
 
-> Any [`state_of_ordinary_functional_object`][1] and [`ordinary_physical_object`][2] that is a [`functional_object`][3].
+> Any [`state_of_ordinary_functional_object`][state_of_ordinary_functional_object] and [`ordinary_physical_object`][ordinary_physical_object] that is a [`functional_object`][functional_object].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `ordinary_functional_object` may be a `member_of` one or more [`class_of_ordinary_functional_object`][4].
-- `member_of_kind`: A `member_of` relationship type where an `ordinary_functional_object` may be a `member_of` one or more [`kind_of_ordinary_functional_object`][5].
+- `member_of`: A `member_of` relationship type where an `ordinary_functional_object` may be a `member_of` one or more [`class_of_ordinary_functional_object`][class_of_ordinary_functional_object].
+- `member_of_kind`: A `member_of` relationship type where an `ordinary_functional_object` may be a `member_of` one or more [`kind_of_ordinary_functional_object`][kind_of_ordinary_functional_object].
 
 ## Subtypes
 
-- [`functional_system`][6]
-- [`sales_product_instance`][7]
+- [`functional_system`][functional_system]
+- [`sales_product_instance`][sales_product_instance]
 
 ## EXPRESS Specification
 
@@ -218,10 +218,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_ordinary_functional_object
-[2]: ordinary_physical_object
-[3]: functional_object
-[4]: class_of_ordinary_functional_object
-[5]: kind_of_ordinary_functional_object
-[6]: functional_system
-[7]: sales_product_instance
+[state_of_ordinary_functional_object]: state_of_ordinary_functional_object
+[ordinary_physical_object]: ordinary_physical_object
+[functional_object]: functional_object
+[class_of_ordinary_functional_object]: class_of_ordinary_functional_object
+[kind_of_ordinary_functional_object]: kind_of_ordinary_functional_object
+[functional_system]: functional_system
+[sales_product_instance]: sales_product_instance

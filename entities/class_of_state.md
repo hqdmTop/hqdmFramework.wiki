@@ -1,17 +1,17 @@
 # Class of State
 
-> A [`class_of_spatio_temporal_extent`][1] that is [`state`][2] or any of its subsets.
+> A [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] that is [`state`][state] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_individual`][3]
-- [`class_of_period_of_time`][4]
-- [`class_of_state_of_activity`][5]
-- [`class_of_state_of_association`][6]
-- [`class_of_state_of_intentionally_constructed_object`][7]
-- [`class_of_state_of_physical_object`][8]
-- [`physical_property`][9]
-- [`physical_property_range`][10]
+- [`class_of_individual`][class_of_individual]
+- [`class_of_period_of_time`][class_of_period_of_time]
+- [`class_of_state_of_activity`][class_of_state_of_activity]
+- [`class_of_state_of_association`][class_of_state_of_association]
+- [`class_of_state_of_intentionally_constructed_object`][class_of_state_of_intentionally_constructed_object]
+- [`class_of_state_of_physical_object`][class_of_state_of_physical_object]
+- [`physical_property`][physical_property]
+- [`physical_property_range`][physical_property_range]
 
 ## EXPRESS Specification
 
@@ -51,13 +51,13 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_spatio_temporal_extent
-[2]: state
-[3]: class_of_individual
-[4]: class_of_period_of_time
-[5]: class_of_state_of_activity
-[6]: class_of_state_of_association
-[7]: class_of_state_of_intentionally_constructed_object
-[8]: class_of_state_of_physical_object
-[9]: physical_property
+[class_of_spatio_temporal_extent]: class_of_spatio_temporal_extent
+[state]: state
+[class_of_individual]: class_of_individual
+[class_of_period_of_time]: class_of_period_of_time
+[class_of_state_of_activity]: class_of_state_of_activity
+[class_of_state_of_association]: class_of_state_of_association
+[class_of_state_of_intentionally_constructed_object]: class_of_state_of_intentionally_constructed_object
+[class_of_state_of_physical_object]: class_of_state_of_physical_object
+[physical_property]: physical_property
 [10]: physical_property_range

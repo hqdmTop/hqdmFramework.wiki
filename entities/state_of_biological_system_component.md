@@ -1,16 +1,16 @@
 # State of Biological System Component
 
-> A [`state_of_biological_object`][5] and [`state_of_system_component`][1] that is a [`biological_system_component`][2] or a `temporal_part_of` a [`biological_system_component`][2].
+> A [`state_of_biological_object`][state_of_biological_object] and [`state_of_system_component`][state_of_system_component] that is a [`biological_system_component`][biological_system_component] or a `temporal_part_of` a [`biological_system_component`][biological_system_component].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_biological_system_component` may be a `temporal_part_of` one or more [`biological_system_component`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_biological_system_component` may be a `member_of` one or more [`class_of_state_of_biological_system_component`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_biological_system_component` may be a `temporal_part_of` one or more [`biological_system_component`][biological_system_component].
+- `member_of`: A `member_of` relationship type where a `state_of_biological_system_component` may be a `member_of` one or more [`class_of_state_of_biological_system_component`][class_of_state_of_biological_system_component].
 
 # Subtypes
 
-- [`biological_system_component`][2]
-- [`in_place_biological_component`][4]
+- [`biological_system_component`][biological_system_component]
+- [`in_place_biological_component`][in_place_biological_component]
 
 ## EXPRESS Specification
 
@@ -73,8 +73,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_system_component
-[2]: biological_system_component
-[3]: class_of_state_of_biological_system_component
-[4]: in_place_biological_component
-[5]: state_of_biological_object
+[state_of_system_component]: state_of_system_component
+[biological_system_component]: biological_system_component
+[class_of_state_of_biological_system_component]: class_of_state_of_biological_system_component
+[in_place_biological_component]: in_place_biological_component
+[state_of_biological_object]: state_of_biological_object

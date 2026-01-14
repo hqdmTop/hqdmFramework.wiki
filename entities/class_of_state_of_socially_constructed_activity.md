@@ -1,6 +1,6 @@
 # Class of State of Socially Constructed Activity
 
-> A [`class_of_state_of_socially_constructed_object`][1] that is [`state_of_socially_constructed_activity`][2] or any of its subsets.
+> A [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is [`state_of_socially_constructed_activity`][state_of_socially_constructed_activity] or any of its subsets.
 
 ## EXPRESS Specification
 
@@ -56,5 +56,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_socially_constructed_object
-[2]: state_of_socially_constructed_activity
+[class_of_state_of_socially_constructed_object]: class_of_state_of_socially_constructed_object
+[state_of_socially_constructed_activity]: state_of_socially_constructed_activity

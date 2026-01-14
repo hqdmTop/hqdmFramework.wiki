@@ -1,11 +1,11 @@
 # Functional System
 
-> Any [`state_of_functional_system`][1] that is also an [`ordinary_functional_object`][2] and a [`system`][3].
+> Any [`state_of_functional_system`][state_of_functional_system] that is also an [`ordinary_functional_object`][ordinary_functional_object] and a [`system`][system].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `functional_system` may be a `member_of` one or more [`class_of_functional_system`][4].
-- `member_of_kind`: A `member_of_kind` relationship type where a `functional_system` may be a `member_of` one or more [`kind_of_functional_system`][5].
+- `member_of`: A `member_of` relationship type where a `functional_system` may be a `member_of` one or more [`class_of_functional_system`][class_of_functional_system].
+- `member_of_kind`: A `member_of_kind` relationship type where a `functional_system` may be a `member_of` one or more [`kind_of_functional_system`][kind_of_functional_system].
 
 ## EXPRESS Specification
 
@@ -332,8 +332,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_functional_system
-[2]: ordinary_functional_object
-[3]: system
-[4]: class_of_functional_system
-[5]: kind_of_functional_system
+[state_of_functional_system]: state_of_functional_system
+[ordinary_functional_object]: ordinary_functional_object
+[system]: system
+[class_of_functional_system]: class_of_functional_system
+[kind_of_functional_system]: kind_of_functional_system

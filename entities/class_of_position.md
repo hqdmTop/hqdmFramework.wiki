@@ -1,10 +1,10 @@
 # Class of Position
 
-> A [`class_of_state_of_position`][1] that is also a [`class_of_organization_component`][2] that is [`position`][3] or any of its subsets.
+> A [`class_of_state_of_position`][class_of_state_of_position] that is also a [`class_of_organization_component`][class_of_organization_component] that is [`position`][position] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_position`][4]
+- [`kind_of_position`][kind_of_position]
 
 ## EXPRESS Specification
 
@@ -177,7 +177,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_position
-[2]: class_of_organization_component
-[3]: position
-[4]: kind_of_position
+[class_of_state_of_position]: class_of_state_of_position
+[class_of_organization_component]: class_of_organization_component
+[position]: position
+[kind_of_position]: kind_of_position

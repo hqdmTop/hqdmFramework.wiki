@@ -1,6 +1,6 @@
 # Pattern
 
-> A [`class_of_sign`][1] where all the signs are of the same `pattern`.
+> A [`class_of_sign`][class_of_sign] where all the signs are of the same `pattern`.
 
 ## EXPRESS Specification
 
@@ -87,4 +87,4 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_sign
+[class_of_sign]: class_of_sign

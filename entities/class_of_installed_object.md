@@ -1,12 +1,12 @@
 # Class of Installed Object
 
-> A [`class_of_state_of_system_component`][1] that is also a [`class_of_state_of_ordinary_physical_object`][2] that is [`installed_object`][3] or any of its subsets.
+> A [`class_of_state_of_system_component`][class_of_state_of_system_component] that is also a [`class_of_state_of_ordinary_physical_object`][class_of_state_of_ordinary_physical_object] that is [`installed_object`][installed_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_in_place_biological_component`][4]
-- [`class_of_installed_functional_system_component`][5]
-- [`class_of_person_in_position`][6]
+- [`class_of_in_place_biological_component`][class_of_in_place_biological_component]
+- [`class_of_installed_functional_system_component`][class_of_installed_functional_system_component]
+- [`class_of_person_in_position`][class_of_person_in_position]
 
 ## EXPRESS Specification
 
@@ -63,9 +63,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_system_component
-[2]: class_of_state_of_ordinary_physical_object
-[3]: installed_object
-[4]: class_of_in_place_biological_component
-[5]: class_of_installed_functional_system_component
-[6]: class_of_person_in_position
+[class_of_state_of_system_component]: class_of_state_of_system_component
+[class_of_state_of_ordinary_physical_object]: class_of_state_of_ordinary_physical_object
+[installed_object]: installed_object
+[class_of_in_place_biological_component]: class_of_in_place_biological_component
+[class_of_installed_functional_system_component]: class_of_installed_functional_system_component
+[class_of_person_in_position]: class_of_person_in_position

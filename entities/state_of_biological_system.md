@@ -1,16 +1,16 @@
 # State of Biological System
 
-> A `state_of_ordinary_biological_object` and [`state_of_system`][1] that is [`biological_system`][2] or a `temporal_part_of` a [`biological_system`][2].
+> A `state_of_ordinary_biological_object` and [`state_of_system`][state_of_system] that is [`biological_system`][biological_system] or a `temporal_part_of` a [`biological_system`][biological_system].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_biological_system` may be a `temporal_part_of` one or more [`biological_system`][2].
-- `member_of`: A `member_of_relationship` type where a `state_of_biological_system` may be a `member_of` one or more [`class_of_state_of_biological_system`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_biological_system` may be a `temporal_part_of` one or more [`biological_system`][biological_system].
+- `member_of`: A `member_of_relationship` type where a `state_of_biological_system` may be a `member_of` one or more [`class_of_state_of_biological_system`][class_of_state_of_biological_system].
 
 ## Subtypes
 
-- [`biological_system`][2]
-- [`state_of_person`][4]
+- [`biological_system`][biological_system]
+- [`state_of_person`][state_of_person]
 
 ## EXPRESS Specification
 
@@ -89,7 +89,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_system
-[2]: biological_system
-[3]: class_of_state_of_biological_system
-[4]: state_of_person
+[state_of_system]: state_of_system
+[biological_system]: biological_system
+[class_of_state_of_biological_system]: class_of_state_of_biological_system
+[state_of_person]: state_of_person

@@ -1,6 +1,6 @@
 # Class of Person in Position
 
-> A [`class_of_installed_object`][1] that is also a [`class_of_state_of_position`][2] that is [`person_in_position`][3] or any of its subsets.
+> A [`class_of_installed_object`][class_of_installed_object] that is also a [`class_of_state_of_position`][class_of_state_of_position] that is [`person_in_position`][person_in_position] or any of its subsets.
 
 ## EXPRESS Specification
 
@@ -88,6 +88,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_installed_object
-[2]: class_of_state_of_position
-[3]: person_in_position
+[class_of_installed_object]: class_of_installed_object
+[class_of_state_of_position]: class_of_state_of_position
+[person_in_position]: person_in_position

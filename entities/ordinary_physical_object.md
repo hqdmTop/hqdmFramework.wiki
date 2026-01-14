@@ -1,17 +1,17 @@
 # Ordinary Physical Object
 
-> A [`physical_object`][1] that does not survive changing all its parts at once.
+> A [`physical_object`][physical_object] that does not survive changing all its parts at once.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `ordinary_physical_object` may be a `member_of` one or more [`class_of_ordinary_physical_object`][2].
-- member_of_kind: A `member_of_kind` relationship type where an `ordinary_physical_object` may be a `member_of` one or more [`kind_of_ordinary_physical_object`][3].
+- `member_of`: A `member_of` relationship type where an `ordinary_physical_object` may be a `member_of` one or more [`class_of_ordinary_physical_object`][class_of_ordinary_physical_object].
+- member_of_kind: A `member_of_kind` relationship type where an `ordinary_physical_object` may be a `member_of` one or more [`kind_of_ordinary_physical_object`][kind_of_ordinary_physical_object].
 
 ## Subtypes
 
-- [`ordinary_biological_object`][4]
-- [`ordinary_functional_object`][5]
-- [`system`][6]
+- [`ordinary_biological_object`][ordinary_biological_object]
+- [`ordinary_functional_object`][ordinary_functional_object]
+- [`system`][system]
 
 ## EXPRESS Specification
 
@@ -87,9 +87,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: physical_object
-[2]: class_of_ordinary_physical_object
-[3]: kind_of_ordinary_physical_object
-[4]: ordinary_biological_object
-[5]: ordinary_functional_object
-[6]: system
+[physical_object]: physical_object
+[class_of_ordinary_physical_object]: class_of_ordinary_physical_object
+[kind_of_ordinary_physical_object]: kind_of_ordinary_physical_object
+[ordinary_biological_object]: ordinary_biological_object
+[ordinary_functional_object]: ordinary_functional_object
+[system]: system

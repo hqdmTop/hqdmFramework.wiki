@@ -1,6 +1,6 @@
 # Kind of Biological System Component
 
-> A [`class_of_biological_system_component`][1] that is also a [`kind_of_system_component`][2] where all the member components play the same role in some [`biological_system`][3].
+> A [`class_of_biological_system_component`][class_of_biological_system_component] that is also a [`kind_of_system_component`][kind_of_system_component] where all the member components play the same role in some [`biological_system`][biological_system].
 
 ## EXPRESS Specification
 
@@ -228,6 +228,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_biological_system_component
-[2]: kind_of_system_component
-[3]: biological_system
+[class_of_biological_system_component]: class_of_biological_system_component
+[kind_of_system_component]: kind_of_system_component
+[biological_system]: biological_system

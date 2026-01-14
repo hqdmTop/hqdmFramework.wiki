@@ -1,11 +1,11 @@
 # Class of Functional Object
 
-> A [`class_of_physical_object`][1], [`class_of_intentionally_constructed_object`][2], and [`class_of_state_of_functional_object`][3] that is [`functional_object`][4] or any of its subsets.
+> A [`class_of_physical_object`][class_of_physical_object], [`class_of_intentionally_constructed_object`][class_of_intentionally_constructed_object], and [`class_of_state_of_functional_object`][class_of_state_of_functional_object] that is [`functional_object`][functional_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_ordinary_functional_object`][5]
-- [`kind_of_functional_object`][6]
+- [`class_of_ordinary_functional_object`][class_of_ordinary_functional_object]
+- [`kind_of_functional_object`][kind_of_functional_object]
 
 ## EXPRESS Specification
 
@@ -115,9 +115,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_physical_object
-[2]: class_of_intentionally_constructed_object
-[3]: class_of_state_of_functional_object
-[4]: functional_object
-[5]: class_of_ordinary_functional_object
-[6]: kind_of_functional_object
+[class_of_physical_object]: class_of_physical_object
+[class_of_intentionally_constructed_object]: class_of_intentionally_constructed_object
+[class_of_state_of_functional_object]: class_of_state_of_functional_object
+[functional_object]: functional_object
+[class_of_ordinary_functional_object]: class_of_ordinary_functional_object
+[kind_of_functional_object]: kind_of_functional_object

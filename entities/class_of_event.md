@@ -1,10 +1,10 @@
 # Class of Event
 
-> A [`class_of_spatio_temporal_extent`][1] that is [`event`][2] or any of its possible subsets.
+> A [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] that is [`event`][event] or any of its possible subsets.
 
 ## Subtypes
 
-- [`class_of_point_in_time`][3]
+- [`class_of_point_in_time`][class_of_point_in_time]
 
 ## EXPRESS Specification
 
@@ -44,6 +44,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_spatio_temporal_extent
-[2]: event
-[3]: class_of_point_in_time
+[class_of_spatio_temporal_extent]: class_of_spatio_temporal_extent
+[event]: event
+[class_of_point_in_time]: class_of_point_in_time

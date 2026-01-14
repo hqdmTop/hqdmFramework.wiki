@@ -1,21 +1,21 @@
 # State of Party
 
-> A [`state_of_system`][1] that is a party or a `temporal_part_of` a [`party`][2].
+> A [`state_of_system`][state_of_system] that is a party or a `temporal_part_of` a [`party`][party].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_party` may be a `temporal_part_of` one or more [`party`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_party` may be a `member_of` one or more [`class_of_state_of_party`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_party` may be a `temporal_part_of` one or more [`party`][party].
+- `member_of`: A `member_of` relationship type where a `state_of_party` may be a `member_of` one or more [`class_of_state_of_party`][class_of_state_of_party].
 
 ## Subtypes
 
-- [`employer`][4]
-- [`owner`][5]
-- [`party`][2]
-- [`state_of_organization`][6]
-- [`state_of_person`][7]
-- [`transferee`][8]
-- [`transferor`][9]
+- [`employer`][employer]
+- [`owner`][owner]
+- [`party`][party]
+- [`state_of_organization`][state_of_organization]
+- [`state_of_person`][state_of_person]
+- [`transferee`][transferee]
+- [`transferor`][transferor]
 
 ## EXPRESS Specification
 
@@ -64,12 +64,12 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_system
-[2]: party
-[3]: class_of_state_of_party
-[4]: employer
-[5]: owner
-[6]: state_of_organization
-[7]: state_of_person
-[8]: transferee
-[9]: transferor
+[state_of_system]: state_of_system
+[party]: party
+[class_of_state_of_party]: class_of_state_of_party
+[employer]: employer
+[owner]: owner
+[state_of_organization]: state_of_organization
+[state_of_person]: state_of_person
+[transferee]: transferee
+[transferor]: transferor

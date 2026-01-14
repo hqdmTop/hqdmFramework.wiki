@@ -1,12 +1,12 @@
 # Sign
 
-> A [`state_of_sign`][1], that is also a [`socially_constructed_object`][2], and a [`participant`][3] that represents some [`thing`][4] for some community in one or more [`representation_by_sign`][5].
+> A [`state_of_sign`][state_of_sign], that is also a [`socially_constructed_object`][socially_constructed_object], and a [`participant`][participant] that represents some [`thing`][thing] for some community in one or more [`representation_by_sign`][representation_by_sign].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `sign` may be a `member_of` one or more [`class_of_sign`][1].
-- `member_of_`: A `member_of` relationship type where a `sign` is a `member_of` one or more [`pattern`][6].
-- `participant_in`: A `participant_in` relationship type where a `sign` is a `participant_in` one or more [`representation_by_sign`][5].
+- `member_of`: A `member_of` relationship type where a `sign` may be a `member_of` one or more [`class_of_sign`][class_of_sign].
+- `member_of_`: A `member_of` relationship type where a `sign` is a `member_of` one or more [`pattern`][pattern].
+- `participant_in`: A `participant_in` relationship type where a `sign` is a `participant_in` one or more [`representation_by_sign`][representation_by_sign].
 
 ## EXPRESS Specification
 
@@ -118,9 +118,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_sign
-[2]: socially_constructed_object
-[3]: participant
-[4]: thing
-[5]: representation_by_sign
-[6]: pattern
+[state_of_sign]: state_of_sign
+[socially_constructed_object]: socially_constructed_object
+[participant]: participant
+[thing]: thing
+[representation_by_sign]: representation_by_sign
+[pattern]: pattern

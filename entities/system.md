@@ -1,17 +1,17 @@
 # System
 
-> An [`ordinary_physical_object`][1] that is an organized or connected group of [`physical_object`][2].
+> An [`ordinary_physical_object`][ordinary_physical_object] that is an organized or connected group of [`physical_object`][physical_object].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `system` may be a `member_of` one or more [`class_of_system`][3].
-- `member_of_kind`: A `member_of_kind` relationship type where a `system` may be a `member_of` one or more [`kind_of_system`][4].
+- `member_of`: A `member_of` relationship type where a `system` may be a `member_of` one or more [`class_of_system`][class_of_system].
+- `member_of_kind`: A `member_of_kind` relationship type where a `system` may be a `member_of` one or more [`kind_of_system`][kind_of_system].
 
 ## Subtypes
 
-- [`biological_system`][5]
-- [`functional_system`][6]
-- [`party`][7]
+- [`biological_system`][biological_system]
+- [`functional_system`][functional_system]
+- [`party`][party]
 
 ## EXPRESS Specification
 
@@ -103,10 +103,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: ordinary_physical_object
-[2]: physical_object
-[3]: class_of_system
-[4]: kind_of_system
-[5]: biological_system
-[6]: functional_system
-[7]: party
+[ordinary_physical_object]: ordinary_physical_object
+[physical_object]: physical_object
+[class_of_system]: class_of_system
+[kind_of_system]: kind_of_system
+[biological_system]: biological_system
+[functional_system]: functional_system
+[party]: party

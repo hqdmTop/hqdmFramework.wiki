@@ -1,17 +1,17 @@
 # Class of Individual
 
-> A [`class_of_state`][1] that is [`individual`][2] or any of its subsets.
+> A [`class_of_state`][class_of_state] that is [`individual`][individual] or any of its subsets.
 
-Note: Only classes that necessarily apply to an [`individual`][2] for the whole of its life are valid members. Others are members of [`class_of_state`][1] and apply to the [`state`][3] that is the [`individual`][2] for the period of time that the class applies for.
+Note: Only classes that necessarily apply to an [`individual`][individual] for the whole of its life are valid members. Others are members of [`class_of_state`][class_of_state] and apply to the [`state`][state] that is the [`individual`][individual] for the period of time that the class applies for.
 
 ## Subtypes
 
-- [`class_of_activity`][4]
-- [`class_of_association`][5]
-- [`class_of_intentionally_constructed_object`][6]
-- [`class_of_physical_object`][7]
-- [`class_of_possible_world`][8]
-- [`kind_of_individual`][9]
+- [`class_of_activity`][class_of_activity]
+- [`class_of_association`][class_of_association]
+- [`class_of_intentionally_constructed_object`][class_of_intentionally_constructed_object]
+- [`class_of_physical_object`][class_of_physical_object]
+- [`class_of_possible_world`][class_of_possible_world]
+- [`kind_of_individual`][kind_of_individual]
 
 ## EXPRESS Specification
 
@@ -52,12 +52,12 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state
-[2]: individual
-[3]: state
-[4]: class_of_activity
-[5]: class_of_association
-[6]: class_of_intentionally_constructed_object
-[7]: class_of_physical_object
-[8]: class_of_possible_world
-[9]: kind_of_individual
+[class_of_state]: class_of_state
+[individual]: individual
+[state]: state
+[class_of_activity]: class_of_activity
+[class_of_association]: class_of_association
+[class_of_intentionally_constructed_object]: class_of_intentionally_constructed_object
+[class_of_physical_object]: class_of_physical_object
+[class_of_possible_world]: class_of_possible_world
+[kind_of_individual]: kind_of_individual

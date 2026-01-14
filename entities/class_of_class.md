@@ -1,12 +1,12 @@
 # Class of Class
 
-> A [`class`][1] that is [`class`][1] or any of its subsets.
+> A [`class`][class] that is [`class`][class] or any of its subsets.
 
-Note: More formally this means that any `member_of` the powerset of [`class`][1] is a valid `member_of` `class_of_class`.
+Note: More formally this means that any `member_of` the powerset of [`class`][class] is a valid `member_of` `class_of_class`.
 
 ## Subtypes
 
-- [`class_of_class_of_spatio_temporal_extent`][2]
+- [`class_of_class_of_spatio_temporal_extent`][class_of_class_of_spatio_temporal_extent]
 
 ## EXPRESS Specification
 
@@ -42,5 +42,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class
-[2]: class_of_class_of_spatio_temporal_extent
+[class]: class
+[class_of_class_of_spatio_temporal_extent]: class_of_class_of_spatio_temporal_extent

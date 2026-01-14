@@ -1,12 +1,12 @@
 # Class of Party
 
-> A [`class_of_system`][1] that is [`party`][2] or any of its subtypes.
+> A [`class_of_system`][class_of_system] that is [`party`][party] or any of its subtypes.
 
 ## Subtypes
 
-- [`class_of_organization`][3]
-- [`class_of_person`][4]
-- [`kind_of_party`][5]
+- [`class_of_organization`][class_of_organization]
+- [`class_of_person`][class_of_person]
+- [`kind_of_party`][kind_of_party]
 
 ## EXPRESS Specification
 
@@ -109,8 +109,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_system
-[2]: party
-[3]: class_of_organization
-[4]: class_of_person
-[5]: kind_of_party
+[class_of_system]: class_of_system
+[party]: party
+[class_of_organization]: class_of_organization
+[class_of_person]: class_of_person
+[kind_of_party]: kind_of_party

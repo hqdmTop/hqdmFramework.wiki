@@ -1,10 +1,10 @@
 # Class of Offer
 
-> A [`class_of_socially_constructed_activity`][1] that is [`offer`][2] or any of its subsets.
+> A [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity] that is [`offer`][offer] or any of its subsets.
 
 ## Subtypes
 
-- [`offering`][3]
+- [`offering`][offering]
 
 ## EXPRESS Specification
 
@@ -105,6 +105,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_socially_constructed_activity
-[2]: offer
-[3]: offering
+[class_of_socially_constructed_activity]: class_of_socially_constructed_activity
+[offer]: offer
+[offering]: offering

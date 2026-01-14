@@ -1,10 +1,10 @@
 # Class of Sign
 
-> A [`class_of_state_of_sign`][1] that is also a [`class_of_socially_constructed_object`][2] that is [`sign`][3] or any of its subsets.
+> A [`class_of_state_of_sign`][class_of_state_of_sign] that is also a [`class_of_socially_constructed_object`][class_of_socially_constructed_object] that is [`sign`][sign] or any of its subsets.
 
 ## Subtypes
 
-- [`pattern`][4]
+- [`pattern`][pattern]
 
 ## EXPRESS Specification
 
@@ -90,7 +90,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_sign
-[2]: class_of_socially_constructed_object
-[3]: sign
-[4]: pattern
+[class_of_state_of_sign]: class_of_state_of_sign
+[class_of_socially_constructed_object]: class_of_socially_constructed_object
+[sign]: sign
+[pattern]: pattern

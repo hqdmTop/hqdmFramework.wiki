@@ -1,17 +1,17 @@
 # Offering
 
-> A [`class_of_offer`][1] that is for a [`class_of_individual`][2], at a [`price`][3], by a [`party`][4], for a [`period_of_time`][5].
+> A [`class_of_offer`][class_of_offer] that is for a [`class_of_individual`][class_of_individual], at a [`price`][price], by a [`party`][party], for a [`period_of_time`][period_of_time].
 
 ## Attributes
 
-- `class_of_offered`: A relationship type where an `offering` has exactly one [`class_of_individual`][2] some `member_of` which is offered.
-- `consideration_by_class`: A relationship type where an `offering` has exactly one [`price`][3] at which the `offering` is made.
-- `offeror`: A relationship type where an `offering` has exactly one [`party`][4] who makes the `offering`.
-- `period_offered`: A relationship that is exactly one [`period_of_time`][5] for which the `offering` is valid.
+- `class_of_offered`: A relationship type where an `offering` has exactly one [`class_of_individual`][class_of_individual] some `member_of` which is offered.
+- `consideration_by_class`: A relationship type where an `offering` has exactly one [`price`][price] at which the `offering` is made.
+- `offeror`: A relationship type where an `offering` has exactly one [`party`][party] who makes the `offering`.
+- `period_offered`: A relationship that is exactly one [`period_of_time`][period_of_time] for which the `offering` is valid.
 
 ## Subtypes
 
-- [`product_offering`][6]
+- [`product_offering`][product_offering]
 
 ## EXPRESS Specification
 
@@ -121,9 +121,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_offer
-[2]: class_of_individual
-[3]: price
-[4]: party
-[5]: period_of_time
-[6]: product_offering
+[class_of_offer]: class_of_offer
+[class_of_individual]: class_of_individual
+[price]: price
+[party]: party
+[period_of_time]: period_of_time
+[product_offering]: product_offering

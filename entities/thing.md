@@ -4,13 +4,13 @@
 
 ## Attributes
 
-- `member__of`: A relationship type where a `thing` may be a member of one or more [`class`][1].
-  - Note: This relationship is the same as the entity type [classification][4].
+- `member__of`: A relationship type where a `thing` may be a member of one or more [`class`][class].
+  - Note: This relationship is the same as the entity type [`classification`][classification].
 
 ## Subtypes
 
-- [`abstract_object`][2]
-- [`spatio_temporal_extent`][3]
+- [`abstract_object`][abstract_object]
+- [`spatio_temporal_extent`][spatio_temporal_extent]
 
 ## EXPRESS Specification
 
@@ -41,7 +41,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class
-[2]: abstract_object
-[3]: spatio_temporal_extent
-[4]: classification
+[class]: class
+[abstract_object]: abstract_object
+[spatio_temporal_extent]: spatio_temporal_extent
+[classification]: classification

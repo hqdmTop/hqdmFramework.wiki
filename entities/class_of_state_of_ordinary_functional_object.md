@@ -1,13 +1,13 @@
 # Class of State of Ordinary Functional Object
 
-> A [`class_of_state_of_functional_object`][1] that is also a [`class_of_state_of_ordinary_physical_object`][2] that is [`state_of_ordinary_functional_object`][3] or any of its subsets.
+> A [`class_of_state_of_functional_object`][class_of_state_of_functional_object] that is also a [`class_of_state_of_ordinary_physical_object`][class_of_state_of_ordinary_physical_object] that is [`state_of_ordinary_functional_object`][state_of_ordinary_functional_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_ordinary_functional_object`][4]
-- [`class_of_state_of_functional_system`][5]
-- [`class_of_state_of_functional_system_component`][6]
-- [`class_of_state_of_sales_product_instance`][7]
+- [`class_of_ordinary_functional_object`][class_of_ordinary_functional_object]
+- [`class_of_state_of_functional_system`][class_of_state_of_functional_system]
+- [`class_of_state_of_functional_system_component`][class_of_state_of_functional_system_component]
+- [`class_of_state_of_sales_product_instance`][class_of_state_of_sales_product_instance]
 
 ## EXPRESS Specification
 
@@ -77,10 +77,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_functional_object
-[2]: class_of_state_of_ordinary_physical_object
-[3]: state_of_ordinary_functional_object
-[4]: class_of_ordinary_functional_object
-[5]: class_of_state_of_functional_system
-[6]: class_of_state_of_functional_system_component
-[7]: class_of_state_of_sales_product_instance
+[class_of_state_of_functional_object]: class_of_state_of_functional_object
+[class_of_state_of_ordinary_physical_object]: class_of_state_of_ordinary_physical_object
+[state_of_ordinary_functional_object]: state_of_ordinary_functional_object
+[class_of_ordinary_functional_object]: class_of_ordinary_functional_object
+[class_of_state_of_functional_system]: class_of_state_of_functional_system
+[class_of_state_of_functional_system_component]: class_of_state_of_functional_system_component
+[class_of_state_of_sales_product_instance]: class_of_state_of_sales_product_instance

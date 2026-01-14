@@ -1,10 +1,10 @@
 # Sales Product Version
 
-> A [`class_of_sales_product_instance`][1] that is the customer facing specification of a version of a [`sales_product`][2].
+> A [`class_of_sales_product_instance`][class_of_sales_product_instance] that is the customer facing specification of a version of a [`sales_product`][sales_product].
 
 ## Attributes
 
-- `sold_as`: A specialization where the `sales_product_version` may be sold as a [`sales_product`][2].
+- `sold_as`: A specialization where the `sales_product_version` may be sold as a [`sales_product`][sales_product].
 - `successor`: A relationship type where a `sales_product_version` may have exactly one `successor`.
 
 ## EXPRESS Specification
@@ -249,5 +249,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_sales_product_instance
-[2]: sales_product
+[class_of_sales_product_instance]: class_of_sales_product_instance
+[sales_product]: sales_product

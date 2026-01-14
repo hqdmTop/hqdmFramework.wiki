@@ -1,13 +1,13 @@
 # Exchange of Goods and Money
 
-> An [`agreement_execution`][1] that consists of a [`transfer_of_ownership`][2] of goods and a [`transfer_of_ownership_of_money`][3].
+> An [`agreement_execution`][agreement_execution] that consists of a [`transfer_of_ownership`][transfer_of_ownership] of goods and a [`transfer_of_ownership_of_money`][transfer_of_ownership_of_money].
 
 ## Attributes
 
-- `part_of`: A `part_of` relationship type where an `exchange_of_goods_and_money` is a `part_of` exactly one [`sale_of_goods`][4].
-- `consists_of_`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership_of_money`][3].
+- `part_of`: A `part_of` relationship type where an `exchange_of_goods_and_money` is a `part_of` exactly one [`sale_of_goods`][sale_of_goods].
+- `consists_of_`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership_of_money`][transfer_of_ownership_of_money].
   - Note: This entity type has another `consists_of` relationship. EXPRESS requires relationship names to be unique, so I have renamed this one.
-- `consists_of`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership`][2] as a part.
+- `consists_of`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership`][transfer_of_ownership] as a part.
 
 ## EXPRESS Specification
 
@@ -130,7 +130,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: agreement_execution
-[2]: transfer_of_ownership
-[3]: transfer_of_ownership_of_money
-[4]: sale_of_goods
+[agreement_execution]: agreement_execution
+[transfer_of_ownership]: transfer_of_ownership
+[transfer_of_ownership_of_money]: transfer_of_ownership_of_money
+[sale_of_goods]: sale_of_goods

@@ -1,6 +1,6 @@
 # Description
 
-> A [`representation_by_pattern`][1] that describes some [`thing`][2].
+> A [`representation_by_pattern`][representation_by_pattern] that describes some [`thing`][thing].
 
 ## EXPRESS Specification
 
@@ -34,5 +34,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: representation_by_pattern
-[2]: thing
+[representation_by_pattern]: representation_by_pattern
+[thing]: thing

@@ -1,6 +1,6 @@
 # Enumerated Class
 
-> A [`class`][1] where each `member__of` the [`class`][1] is known.
+> A [`class`][class] where each `member__of` the [`class`][class] is known.
 
 ## EXPRESS Specification
 
@@ -35,5 +35,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class
-[2]: file
+[class]: class
+[file]: file

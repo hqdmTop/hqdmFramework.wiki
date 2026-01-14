@@ -1,10 +1,10 @@
 # Class of Representation
 
-> A [`class_of_association`][1] that is [`representation_by_sign`][2] or any of its subsets
+> A [`class_of_association`][class_of_association] that is [`representation_by_sign`][representation_by_sign] or any of its subsets
 
 ## Subtypes
 
-- [`representation_by_pattern`][3]
+- [`representation_by_pattern`][representation_by_pattern]
 
 ## EXPRESS Specification
 
@@ -33,6 +33,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_association
-[2]: representation_by_sign
-[3]: representation_by_pattern
+[class_of_association]: class_of_association
+[representation_by_sign]: representation_by_sign
+[representation_by_pattern]: representation_by_pattern

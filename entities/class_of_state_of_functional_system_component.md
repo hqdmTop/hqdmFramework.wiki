@@ -1,11 +1,11 @@
 # Class of State of Functional System Component
 
-> A [`class_of_state_of_ordinary_functional_object`][1] that is also a [`class_of_state_of_system_component`][2] that is [`state_of_functional_system_component`][3] or any of its subsets.
+> A [`class_of_state_of_ordinary_functional_object`][class_of_state_of_ordinary_functional_object] that is also a [`class_of_state_of_system_component`][class_of_state_of_system_component] that is [`state_of_functional_system_component`][state_of_functional_system_component] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_functional_system_component`][4]
-- [`class_of_installed_functional_system_component`][5]
+- [`class_of_functional_system_component`][class_of_functional_system_component]
+- [`class_of_installed_functional_system_component`][class_of_installed_functional_system_component]
 
 ## EXPRESS Specification
 
@@ -90,8 +90,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_ordinary_functional_object
-[2]: class_of_state_of_system_component
-[3]: state_of_functional_system_component
-[4]: class_of_functional_system_component
-[5]: class_of_installed_functional_system_component
+[class_of_state_of_ordinary_functional_object]: class_of_state_of_ordinary_functional_object
+[class_of_state_of_system_component]: class_of_state_of_system_component
+[state_of_functional_system_component]: state_of_functional_system_component
+[class_of_functional_system_component]: class_of_functional_system_component
+[class_of_installed_functional_system_component]: class_of_installed_functional_system_component

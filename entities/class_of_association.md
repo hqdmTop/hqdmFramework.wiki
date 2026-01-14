@@ -1,11 +1,11 @@
 # Class of Association
 
-> A [`class_of_state_of_association`][1] that is also a [`class_of_individual`][2] that is [`association`][3] or any of its subsets.
+> A [`class_of_state_of_association`][class_of_state_of_association] that is also a [`class_of_individual`][class_of_individual] that is [`association`][association] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_association`][4]
-- [`class_of_representation`][5]
+- [`kind_of_association`][kind_of_association]
+- [`class_of_representation`][class_of_representation]
 
 ## EXPRESS Specification
 
@@ -60,8 +60,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_association
-[2]: class_of_individual
-[3]: association
-[4]: kind_of_association
-[5]: class_of_representation
+[class_of_state_of_association]: class_of_state_of_association
+[class_of_individual]: class_of_individual
+[association]: association
+[kind_of_association]: kind_of_association
+[class_of_representation]: class_of_representation

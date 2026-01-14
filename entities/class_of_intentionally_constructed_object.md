@@ -1,12 +1,12 @@
 # Class of Intentionally Constructed Object
 
-> A [`class_of_individual`][1] that is also a [`class_of_state_of_intentionally_constructed_object`][2] that is [`intentionally_constructed_object`][3] or any of its subsets.
+> A [`class_of_individual`][class_of_individual] that is also a [`class_of_state_of_intentionally_constructed_object`][class_of_state_of_intentionally_constructed_object] that is [`intentionally_constructed_object`][intentionally_constructed_object] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_functional_object`][4]
-- [`class_of_socially_constructed_object`][5]
-- [`kind_of_intentionally_constructed_object`][6]
+- [`class_of_functional_object`][class_of_functional_object]
+- [`class_of_socially_constructed_object`][class_of_socially_constructed_object]
+- [`kind_of_intentionally_constructed_object`][kind_of_intentionally_constructed_object]
 
 ## EXPRESS Specification
 
@@ -61,9 +61,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_individual
-[2]: class_of_state_of_intentionally_constructed_object
-[3]: intentionally_constructed_object
-[4]: class_of_functional_object
-[5]: class_of_socially_constructed_object
-[6]: kind_of_intentionally_constructed_object
+[class_of_individual]: class_of_individual
+[class_of_state_of_intentionally_constructed_object]: class_of_state_of_intentionally_constructed_object
+[intentionally_constructed_object]: intentionally_constructed_object
+[class_of_functional_object]: class_of_functional_object
+[class_of_socially_constructed_object]: class_of_socially_constructed_object
+[kind_of_intentionally_constructed_object]: kind_of_intentionally_constructed_object

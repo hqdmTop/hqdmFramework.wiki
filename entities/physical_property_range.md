@@ -1,16 +1,16 @@
 # Physical Property Range
 
-> A [`class_of_state`][1] where each member of the set is a member of a [`physical_property`][2] within the range.
+> A [`class_of_state`][class_of_state] where each member of the set is a member of a [`physical_property`][physical_property] within the range.
 
-Note: The `physical_property_range` is a supertype of each [`physical_property`][2] in the range.
+Note: The `physical_property_range` is a supertype of each [`physical_property`][physical_property] in the range.
 
 ## Attributes
 
-- `ranges_over`: A `supertype_of` relationship type where the members of each [`physical_property`][2] in the `physical_property_range` are members of the `physical_property_range`.
+- `ranges_over`: A `supertype_of` relationship type where the members of each [`physical_property`][physical_property] in the `physical_property_range` are members of the `physical_property_range`.
 
 ## Subtypes
 
-- [`physical_quantity_range`][3]
+- [`physical_quantity_range`][physical_quantity_range]
 
 ## EXPRESS Specification
 
@@ -53,6 +53,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state
-[2]: physical_property
-[3]: physical_quantity_range
+[class_of_state]: class_of_state
+[physical_property]: physical_property
+[physical_quantity_range]: physical_quantity_range

@@ -1,20 +1,20 @@
 # State of Socially Constructed Object
 
-> A [`state_of_intentionally_constructed_object`][1] that is a [`socially_constructed_object`][2] or a `temporal_part_of` a [`socially_constructed_object`][2].
+> A [`state_of_intentionally_constructed_object`][state_of_intentionally_constructed_object] that is a [`socially_constructed_object`][socially_constructed_object] or a `temporal_part_of` a [`socially_constructed_object`][socially_constructed_object].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `state_of_socially_constructed_object` may be a `member_of` one or more [`class_of_state_of_socially_constructed_object`][3].
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_socially_constructed_object` may be a `temporal_part_of` one or more [`socially_constructed_object`][2].
+- `member_of`: A `member_of` relationship type where a `state_of_socially_constructed_object` may be a `member_of` one or more [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_socially_constructed_object` may be a `temporal_part_of` one or more [`socially_constructed_object`][socially_constructed_object].
 
 ## Subtypes
 
-- [`socially_constructed_object`][2]
-- [`state_of_amount_of_money`][4]
-- [`state_of_organization`][5]
-- [`state_of_organization_component`][6]
-- [`state_of_sign`][7]
-- [`state_of_socially_constructed_activity`][8]
+- [`socially_constructed_object`][socially_constructed_object]
+- [`state_of_amount_of_money`][state_of_amount_of_money]
+- [`state_of_organization`][state_of_organization]
+- [`state_of_organization_component`][state_of_organization_component]
+- [`state_of_sign`][state_of_sign]
+- [`state_of_socially_constructed_activity`][state_of_socially_constructed_activity]
 
 ## EXPRESS Specification
 
@@ -60,11 +60,11 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_intentionally_constructed_object
-[2]: socially_constructed_object
-[3]: class_of_state_of_socially_constructed_object
-[4]: state_of_amount_of_money
-[5]: state_of_organization
-[6]: state_of_organization_component
-[7]: state_of_sign
-[8]: state_of_socially_constructed_activity
+[state_of_intentionally_constructed_object]: state_of_intentionally_constructed_object
+[socially_constructed_object]: socially_constructed_object
+[class_of_state_of_socially_constructed_object]: class_of_state_of_socially_constructed_object
+[state_of_amount_of_money]: state_of_amount_of_money
+[state_of_organization]: state_of_organization
+[state_of_organization_component]: state_of_organization_component
+[state_of_sign]: state_of_sign
+[state_of_socially_constructed_activity]: state_of_socially_constructed_activity

@@ -1,10 +1,10 @@
 # Class of Organization
 
-> A [`class_of_state_of_organization`][1], that is also a [`class_of_socially_constructed_object`][2], and a [`class_of_party`][3] that is [`organization`][4] or any of its subsets.
+> A [`class_of_state_of_organization`][class_of_state_of_organization], that is also a [`class_of_socially_constructed_object`][class_of_socially_constructed_object], and a [`class_of_party`][class_of_party] that is [`organization`][organization] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_organization`][5]
+- [`kind_of_organization`][kind_of_organization]
 
 ## EXPRESS Specification
 
@@ -181,8 +181,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_organization
-[2]: class_of_socially_constructed_object
-[3]: class_of_party
-[4]: organization
-[5]: kind_of_organization
+[class_of_state_of_organization]: class_of_state_of_organization
+[class_of_socially_constructed_object]: class_of_socially_constructed_object
+[class_of_party]: class_of_party
+[organization]: organization
+[kind_of_organization]: kind_of_organization

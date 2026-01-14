@@ -1,6 +1,6 @@
 # Temporal Composition
 
-> A [`composition`][1] where the part is the entire whole spatially, but part of the whole temporally.
+> A [`composition`][composition] where the part is the entire whole spatially, but part of the whole temporally.
 
 ## EXPRESS Specification
 
@@ -38,4 +38,4 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: composition
+[composition]: composition

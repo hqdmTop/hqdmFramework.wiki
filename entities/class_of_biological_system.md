@@ -1,10 +1,10 @@
 # Class of Biological System
 
-> A [`class_of_state_of_biological_system`][1], [`class_of_ordinary_biological_object`][2], and [`class_of_system`][3] that is [`biological_system`][4] or any of its subsets.
+> A [`class_of_state_of_biological_system`][class_of_state_of_biological_system], [`class_of_ordinary_biological_object`][class_of_ordinary_biological_object], and [`class_of_system`][class_of_system] that is [`biological_system`][biological_system] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_person`][5]
+- [`class_of_person`][class_of_person]
 
 ## EXPRESS Specification
 
@@ -250,8 +250,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_biological_system
-[2]: class_of_ordinary_biological_object
-[3]: class_of_system
-[4]: biological_system
-[5]: class_of_person
+[class_of_state_of_biological_system]: class_of_state_of_biological_system
+[class_of_ordinary_biological_object]: class_of_ordinary_biological_object
+[class_of_system]: class_of_system
+[biological_system]: biological_system
+[class_of_person]: class_of_person

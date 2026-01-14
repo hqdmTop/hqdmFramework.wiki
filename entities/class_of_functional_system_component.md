@@ -1,10 +1,10 @@
 # Class of Functional System Component
 
-> A [`class_of_state_of_functional_system_component`][1], and [`class_of_system_component`][2] that is [`functional_system_component`][3] and any of its subsets.
+> A [`class_of_state_of_functional_system_component`][class_of_state_of_functional_system_component], and [`class_of_system_component`][class_of_system_component] that is [`functional_system_component`][functional_system_component] and any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_functional_system_component`][4]
+- [`kind_of_functional_system_component`][kind_of_functional_system_component]
 
 ## EXPRESS Specification
 
@@ -132,7 +132,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_functional_system_component
-[2]: class_of_system_component
-[3]: functional_system_component
-[4]: kind_of_functional_system_component
+[class_of_state_of_functional_system_component]: class_of_state_of_functional_system_component
+[class_of_system_component]: class_of_system_component
+[functional_system_component]: functional_system_component
+[kind_of_functional_system_component]: kind_of_functional_system_component

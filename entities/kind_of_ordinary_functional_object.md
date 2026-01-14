@@ -1,10 +1,10 @@
 # Kind of Ordinary Functional Object
 
-> A [`class_of_ordinary_functional_object`][1], that is also a [`kind_of_ordinary_physical_object`][2], and a [`kind_of_functional_object`][3] where each `member_of` a `kind_of_ordinary_functional_object` is of the same kind.
+> A [`class_of_ordinary_functional_object`][class_of_ordinary_functional_object], that is also a [`kind_of_ordinary_physical_object`][kind_of_ordinary_physical_object], and a [`kind_of_functional_object`][kind_of_functional_object] where each `member_of` a `kind_of_ordinary_functional_object` is of the same kind.
 
 ## Subtypes
 
-- [`kind_of_functional_system`][4]
+- [`kind_of_functional_system`][kind_of_functional_system]
 
 ## EXPRESS Specification
 
@@ -453,7 +453,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_ordinary_biological_object
-[2]: kind_of_ordinary_physical_object
-[3]: kind_of_functional_object
-[4]: kind_of_functional_system
+[class_of_ordinary_biological_object]: class_of_ordinary_biological_object
+[kind_of_ordinary_physical_object]: kind_of_ordinary_physical_object
+[kind_of_functional_object]: kind_of_functional_object
+[kind_of_functional_system]: kind_of_functional_system

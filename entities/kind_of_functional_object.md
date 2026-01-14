@@ -1,15 +1,15 @@
 # Kind of Functional Object
 
-> A [`class_of_functional_object`][1], that is also a [`kind_of_physical_object`][2], and a [`kind_of_intentionally_constructed_object`][3] where each `member_of` a [`kind_of_functional_object`][4] is of the same kind.
+> A [`class_of_functional_object`][class_of_functional_object], that is also a [`kind_of_physical_object`][kind_of_physical_object], and a [`kind_of_intentionally_constructed_object`][kind_of_intentionally_constructed_object] where each `member_of` a [`kind_of_functional_object`][kind_of_functional_object] is of the same kind.
 
 ## Attributes
 
-- `intended_role_by_class`: A relationship type where each `member_of` a [`kind_of_functional_object`][4] is intended to play one or more [`role`][5](s).
+- `intended_role_by_class`: A relationship type where each `member_of` a [`kind_of_functional_object`][kind_of_functional_object] is intended to play one or more [`role`][role](s).
 
 ## Subtypes
 
-- [`kind_of_ordinary_functional_object`][6]
-- [`kind_of_functional_system_component`][7]
+- [`kind_of_ordinary_functional_object`][kind_of_ordinary_functional_object]
+- [`kind_of_functional_system_component`][kind_of_functional_system_component]
 
 ## EXPRESS Specification
 
@@ -206,10 +206,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_functional_object
-[2]: kind_of_physical_object
-[3]: kind_of_intentionally_constructed_object
-[4]: kind_of_functional_object
-[5]: role
-[6]: kind_of_ordinary_functional_object
-[7]: kind_of_functional_system_component
+[class_of_functional_object]: class_of_functional_object
+[kind_of_physical_object]: kind_of_physical_object
+[kind_of_intentionally_constructed_object]: kind_of_intentionally_constructed_object
+[kind_of_functional_object]: kind_of_functional_object
+[role]: role
+[kind_of_ordinary_functional_object]: kind_of_ordinary_functional_object
+[kind_of_functional_system_component]: kind_of_functional_system_component

@@ -1,13 +1,13 @@
 # Kind of Activity
 
-> A [`class_of_activity`][1] all of whose members are of the same kind.
+> A [`class_of_activity`][class_of_activity] all of whose members are of the same kind.
 
 ## Attributes
 
-- `determines_by_class`: A relationship type where a `member_of` the `kind_of_activity` `determines` a `member_of` the [`class`][2].
-- `references_by_class`: A relationship type where a `member_of` the `kind_of_activity` `references` a `member_of` the [`class`][2].
-- `causes_by_class`: A relationship type where a `member_of` the `kind_of_activity` causes a `member_of` the [`class_of_event`][3].
-- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` a `kind_of_activity` has a `member_of` a [`role`][4] as a [`participant`][5].
+- `determines_by_class`: A relationship type where a `member_of` the `kind_of_activity` `determines` a `member_of` the [`class`][class].
+- `references_by_class`: A relationship type where a `member_of` the `kind_of_activity` `references` a `member_of` the [`class`][class].
+- `causes_by_class`: A relationship type where a `member_of` the `kind_of_activity` causes a `member_of` the [`class_of_event`][class_of_event].
+- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` a `kind_of_activity` has a `member_of` a [`role`][role] as a [`participant`][participant].
 
 ## EXPRESS Specification
 
@@ -73,8 +73,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_activity
-[2]: class
-[3]: class_of_event
-[4]: role
-[5]: participant
+[class_of_activity]: class_of_activity
+[class]: class
+[class_of_event]: class_of_event
+[role]: role
+[participant]: participant

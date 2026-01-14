@@ -1,10 +1,10 @@
 # Sales Product Instance
 
-> An [`ordinary_functional_object`][1] that is produced in order to be sold.
+> An [`ordinary_functional_object`][ordinary_functional_object] that is produced in order to be sold.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `sales_product_instance` may be a `member_of` one or more [`class_of_sales_product_instance`][2].
+- `member_of`: A `member_of` relationship type where a `sales_product_instance` may be a `member_of` one or more [`class_of_sales_product_instance`][class_of_sales_product_instance].
 
 ## EXPRESS Specification
 
@@ -257,5 +257,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: ordinary_functional_object
-[2]: class_of_sales_product_instance
+[ordinary_functional_object]: ordinary_functional_object
+[class_of_sales_product_instance]: class_of_sales_product_instance

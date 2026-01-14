@@ -1,11 +1,11 @@
 # Physical Quantity Range
 
-> A [`physical_property_range`][1] that ranges over [`physical_quantity`][2] values.
+> A [`physical_property_range`][physical_property_range] that ranges over [`physical_quantity`][physical_quantity] values.
 
 ## Attributes
 
-- `upper_bound`: A `supertype_of` relationship type where each `physical_quantity_range` must have as `upper_bound` exactly one [`physical_quantity`][2].
-- `lower_bound`: A `supertype_of` relationship type where each `physical_quantity_range` must have as `lower_bound` exactly one [`physical_quantity`][2].
+- `upper_bound`: A `supertype_of` relationship type where each `physical_quantity_range` must have as `upper_bound` exactly one [`physical_quantity`][physical_quantity].
+- `lower_bound`: A `supertype_of` relationship type where each `physical_quantity_range` must have as `lower_bound` exactly one [`physical_quantity`][physical_quantity].
 
 ## EXPRESS Specification
 
@@ -52,5 +52,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: physical_property_range
-[2]: physical_quantity
+[physical_property_range]: physical_property_range
+[physical_quantity]: physical_quantity

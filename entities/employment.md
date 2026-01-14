@@ -1,11 +1,11 @@
 # Employment
 
-> An [`association`][1] that consists of an [`employer`][2] and an [`employee`][3] where the [`employer`][2] pays the [`employee`][3] to work for them.
+> An [`association`][association] that consists of an [`employer`][employer] and an [`employee`][employee] where the [`employer`][employer] pays the [`employee`][employee] to work for them.
 
 ## Attributes
 
-- `consists_of_participant`: A `consists_of_participant` relationship type where an employment consists of exactly one [`employer`][2].
-- `consists_of_participant_`: A `consists_of_participant` relationship type where an employment consists of exactly one [`employee`][3].
+- `consists_of_participant`: A `consists_of_participant` relationship type where an employment consists of exactly one [`employer`][employer].
+- `consists_of_participant_`: A `consists_of_participant` relationship type where an employment consists of exactly one [`employee`][employee].
 
 ## EXPRESS Specification
 
@@ -71,6 +71,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: association
-[2]: employer
-[3]: employee
+[association]: association
+[employer]: employer
+[employee]: employee

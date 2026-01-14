@@ -1,10 +1,10 @@
 # Class of Agreement Process
 
-> A [`class_of_socially_constructed_activity`][1] that is [`agreement_process`][2] or any of its subsets.
+> A [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity] that is [`agreement_process`][agreement_process] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_contract_process`][3]
+- [`class_of_contract_process`][class_of_contract_process]
 
 ## EXPRESS Specification
 
@@ -105,6 +105,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_socially_constructed_activity
-[2]: agreement_process
-[3]: class_of_contract_process
+[class_of_socially_constructed_activity]: class_of_socially_constructed_activity
+[agreement_process]: agreement_process
+[class_of_contract_process]: class_of_contract_process

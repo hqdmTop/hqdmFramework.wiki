@@ -1,11 +1,11 @@
 # Sales Product
 
-> A [`class_of_sales_product_instance`][1] that is a set of [`sales_product_instance`][2] sold under the same product name.
+> A [`class_of_sales_product_instance`][class_of_sales_product_instance] that is a set of [`sales_product_instance`][sales_product_instance] sold under the same product name.
 
 ## Attributes
 
-- `sold_under`: A specialization where the `sales_product` is sold under a [`product_brand`][3].
-- `meets_specification`: A `subclass_of` relationship type where when a `sales_product` `meets_specification` of a [`requirement_specification`][4], each `member_of` a `sales_product` is a `member_of` the [`requirement_specification`][4].
+- `sold_under`: A specialization where the `sales_product` is sold under a [`product_brand`][product_brand].
+- `meets_specification`: A `subclass_of` relationship type where when a `sales_product` `meets_specification` of a [`requirement_specification`][requirement_specification], each `member_of` a `sales_product` is a `member_of` the [`requirement_specification`][requirement_specification].
 
 ## EXPRESS Specification
 
@@ -249,7 +249,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_sales_product_instance
-[2]: sales_product_instance
-[3]: product_brand
-[4]: requirement_specification
+[class_of_sales_product_instance]: class_of_sales_product_instance
+[sales_product_instance]: sales_product_instance
+[product_brand]: product_brand
+[requirement_specification]: requirement_specification

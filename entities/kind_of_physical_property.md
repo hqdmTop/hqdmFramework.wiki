@@ -1,12 +1,12 @@
 # Kind of Physical Property
 
-> A [`class_of_physical_property`][1] where each `member_of` a [`kind_of_physical_property`][2] is of the same kind.
+> A [`class_of_physical_property`][class_of_physical_property] where each `member_of` a [`kind_of_physical_property`][kind_of_physical_property] is of the same kind.
 
 Example: Color, with members including red, green, and blue.
 
 ## Subtypes
 
-- [`kind_of_physical_quantity`][3]
+- [`kind_of_physical_quantity`][kind_of_physical_quantity]
 
 ## EXPRESS Specification
 
@@ -45,6 +45,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_physical_property
-[2]: kind_of_physical_property
-[3]: kind_of_physical_quantity
+[class_of_physical_property]: class_of_physical_property
+[kind_of_physical_property]: kind_of_physical_property
+[kind_of_physical_quantity]: kind_of_physical_quantity

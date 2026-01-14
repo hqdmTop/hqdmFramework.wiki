@@ -1,6 +1,6 @@
 # Class of In-Place Biological Component
 
-> A [`class_of_state_of_biological_system_component`][1], that is also a [`class_of_state_of_ordinary_biological_object`][2], and a [`class_of_installed_object`][3] that is [`in_place_biological_component`][4] or any of its subsets.
+> A [`class_of_state_of_biological_system_component`][class_of_state_of_biological_system_component], that is also a [`class_of_state_of_ordinary_biological_object`][class_of_state_of_ordinary_biological_object], and a [`class_of_installed_object`][class_of_installed_object] that is [`in_place_biological_component`][in_place_biological_component] or any of its subsets.
 
 ## EXPRESS Specification
 
@@ -116,7 +116,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_biological_system_component
-[2]: class_of_state_of_ordinary_biological_object
-[3]: class_of_installed_object
-[4]: in_place_biological_component
+[class_of_state_of_biological_system_component]: class_of_state_of_biological_system_component
+[class_of_state_of_ordinary_biological_object]: class_of_state_of_ordinary_biological_object
+[class_of_installed_object]: class_of_installed_object
+[in_place_biological_component]: in_place_biological_component

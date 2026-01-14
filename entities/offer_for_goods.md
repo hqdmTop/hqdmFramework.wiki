@@ -1,11 +1,11 @@
 # Offer for Goods
 
-> An [`offer`][1] of an [`exchange_of_goods_and_money`][2].
+> An [`offer`][offer] of an [`exchange_of_goods_and_money`][exchange_of_goods_and_money].
 
 ## Attributes
 
-- `references`: A `references` relationship type to exactly one [`exchange_of_goods_and_money`][2] offered.
-- `part_of`: A `part_of` relationship type where an `offer_for_goods` may be `part_of` no more than one [`offer_and_acceptance_for_goods`][3].
+- `references`: A `references` relationship type to exactly one [`exchange_of_goods_and_money`][exchange_of_goods_and_money] offered.
+- `part_of`: A `part_of` relationship type where an `offer_for_goods` may be `part_of` no more than one [`offer_and_acceptance_for_goods`][offer_and_acceptance_for_goods].
 
 ## EXPRESS Specification
 
@@ -123,6 +123,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: offer
-[2]: exchange_of_goods_and_money
-[3]: offer_and_acceptance_for_goods
+[offer]: offer
+[exchange_of_goods_and_money]: exchange_of_goods_and_money
+[offer_and_acceptance_for_goods]: offer_and_acceptance_for_goods

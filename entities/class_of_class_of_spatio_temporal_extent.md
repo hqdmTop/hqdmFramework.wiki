@@ -1,10 +1,10 @@
 # Class of Class of Spatio-Temporal Extent
 
-> A [`class_of_class`][1] that is [`class_of_spatio_temporal_extent`][2] or any of its subsets.
+> A [`class_of_class`][class_of_class] that is [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_physical_property`][3]
+- [`class_of_physical_property`][class_of_physical_property]
 
 ## EXPRESS Specification
 
@@ -41,6 +41,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_class
-[2]: class_of_spatio_temporal_extent
-[3]: class_of_physical_property
+[class_of_class]: class_of_class
+[class_of_spatio_temporal_extent]: class_of_spatio_temporal_extent
+[class_of_physical_property]: class_of_physical_property

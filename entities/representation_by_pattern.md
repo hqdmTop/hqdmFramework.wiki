@@ -1,18 +1,18 @@
 # Representation by Pattern
 
-> A [`class_of_representation`][1] where the [`sign`][2] in all the members are members of the [`pattern`][3] specified.
+> A [`class_of_representation`][class_of_representation] where the [`sign`][sign] in all the members are members of the [`pattern`][pattern] specified.
 
 ## Attributes
 
-- `represented`: A relationship type where the [`thing`][4] is represented by each `member_of` the `representation_by_pattern`.
-- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` the `representation_by_pattern` has a [`sign`][2] that is a `member_of` the [`pattern`][3].
-- `consists_of_in_members`: A relationship type where a [`recognizing_language_community`][4] is a `participant_in` each `member_of` one or more `representation_by_pattern`.
+- `represented`: A relationship type where the [`thing`][thing] is represented by each `member_of` the `representation_by_pattern`.
+- `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` the `representation_by_pattern` has a [`sign`][sign] that is a `member_of` the [`pattern`][pattern].
+- `consists_of_in_members`: A relationship type where a [`recognizing_language_community`][recognizing_language_community] is a `participant_in` each `member_of` one or more `representation_by_pattern`.
 
 ## Subtypes
 
-- [`definition`][5]
-- [`description`][6]
-- [`identification`][7]
+- [`definition`][definition]
+- [`description`][description]
+- [`identification`][identification]
 
 ## EXPRESS Specification
 
@@ -48,10 +48,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_representation
-[2]: sign
-[3]: pattern
-[4]: recognizing_language_community
-[5]: definition
-[6]: description
-[7]: identification
+[class_of_representation]: class_of_representation
+[sign]: sign
+[pattern]: pattern
+[recognizing_language_community]: recognizing_language_community
+[definition]: definition
+[description]: description
+[identification]: identification

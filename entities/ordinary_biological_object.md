@@ -1,15 +1,15 @@
 # Ordinary Biological Object
 
-> A [`state_of_ordinary_biological_object`][1], a [`biological_object`][2], and an [`ordinary_physical_object`][3] that is a [`biological_object`][2] that does not survive the replacement of all of its parts.
+> A [`state_of_ordinary_biological_object`][state_of_ordinary_biological_object], a [`biological_object`][biological_object], and an [`ordinary_physical_object`][ordinary_physical_object] that is a [`biological_object`][biological_object] that does not survive the replacement of all of its parts.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`class_of_ordinary_biological_object`][4].
-- `member_of_kind`: A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`kind_of_ordinary_biological_object`][5].
+- `member_of`: A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`class_of_ordinary_biological_object`][class_of_ordinary_biological_object].
+- `member_of_kind`: A `member_of` relationship type where an `ordinary_biological_object` may be a `member_of` one or more [`kind_of_ordinary_biological_object`][kind_of_ordinary_biological_object].
 
 ## Subtypes
 
-- [`biological_system`][6]
+- [`biological_system`][biological_system]
 
 ## EXPRESS Specification
 
@@ -163,9 +163,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_ordinary_biological_object
-[2]: biological_object
-[3]: ordinary_physical_object
-[4]: class_of_ordinary_biological_object
-[5]: kind_of_ordinary_biological_object
-[6]: biological_system
+[state_of_ordinary_biological_object]: state_of_ordinary_biological_object
+[biological_object]: biological_object
+[ordinary_physical_object]: ordinary_physical_object
+[class_of_ordinary_biological_object]: class_of_ordinary_biological_object
+[kind_of_ordinary_biological_object]: kind_of_ordinary_biological_object
+[biological_system]: biological_system

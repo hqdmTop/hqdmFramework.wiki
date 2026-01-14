@@ -1,14 +1,14 @@
 # Asset
 
-> A [`state_of_physical_object`][1] that is also a [`participant`][2] that is the `participant_in` an [`ownership`][3] that is owned.
+> A [`state_of_physical_object`][state_of_physical_object] that is also a [`participant`][participant] that is the `participant_in` an [`ownership`][ownership] that is owned.
 
 ## Attributes
 
-- `participant_in`: A `participant_in` relationship type where an `asset` is a `participant_in` exactly one [`ownership`][3].
+- `participant_in`: A `participant_in` relationship type where an `asset` is a `participant_in` exactly one [`ownership`][ownership].
 
 ## Subtypes
 
-- [`money_asset`][4]
+- [`money_asset`][money_asset]
 
 ## EXPRESS Specification
 
@@ -56,7 +56,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_physical_object
-[2]: participant
-[3]: ownership
-[4]: money_asset
+[state_of_physical_object]: state_of_physical_object
+[participant]: participant
+[ownership]: ownership
+[money_asset]: money_asset

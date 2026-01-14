@@ -1,15 +1,15 @@
 # Agreement Execution
 
-> A [`socially_constructed_activity`][1] where two or more parties carry out a course of action previously agreed upon.
+> A [`socially_constructed_activity`][socially_constructed_activity] where two or more parties carry out a course of action previously agreed upon.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `agreement_execution` may be a `member_of` one or more [`class_of_agreement_execution`][2].
-- `part_of`: A `part_of` relationship type where an `agreement_execution` is `part_of` exactly one [`agreement_process`][3].
+- `member_of`: A `member_of` relationship type where an `agreement_execution` may be a `member_of` one or more [`class_of_agreement_execution`][class_of_agreement_execution].
+- `part_of`: A `part_of` relationship type where an `agreement_execution` is `part_of` exactly one [`agreement_process`][agreement_process].
 
 ## Subtypes
 
-- [`contract_execution`][4]
+- [`contract_execution`][contract_execution]
 
 ## EXPRESS Specification
 
@@ -126,7 +126,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: socially_constructed_activity
-[2]: class_of_agreement_execution
-[3]: agreement_process
-[4]: contract_execution
+[socially_constructed_activity]: socially_constructed_activity
+[class_of_agreement_execution]: class_of_agreement_execution
+[agreement_process]: agreement_process
+[contract_execution]: contract_execution

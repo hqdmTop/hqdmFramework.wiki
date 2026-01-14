@@ -1,6 +1,6 @@
 # Money Asset
 
-> An [`asset`][1] that is a [`state_of_amount_of_money`][2].
+> An [`asset`][asset] that is a [`state_of_amount_of_money`][state_of_amount_of_money].
 
 ## EXPRESS Specification
 
@@ -79,5 +79,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: asset
-[2]: state_of_amount_of_money
+[asset]: asset
+[state_of_amount_of_money]: state_of_amount_of_money

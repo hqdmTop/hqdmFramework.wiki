@@ -1,15 +1,15 @@
 # Period of Time
 
-> A [`state`][1] that is a `temporal_part_of` some [`possible_world`][2].
+> A [`state`][state] that is a `temporal_part_of` some [`possible_world`][possible_world].
 
 ## Attributes
 
-- `temporal_part_of_`: A `temporal_part_of` relationship type where a `period_of_time` may be a `temporal_part_of` one or more [`possible_world`][2].
-- `member_of`: A `member_of` relationship type where a `period_of_time` may be a `member_of` one or more [`class_of_period_of_time`][3].
+- `temporal_part_of_`: A `temporal_part_of` relationship type where a `period_of_time` may be a `temporal_part_of` one or more [`possible_world`][possible_world].
+- `member_of`: A `member_of` relationship type where a `period_of_time` may be a `member_of` one or more [`class_of_period_of_time`][class_of_period_of_time].
 
 ## Subtypes
 
-- [`possible_world`][2]
+- [`possible_world`][possible_world]
 
 ## EXPRESS Specification
 
@@ -55,6 +55,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state
-[2]: possible_world
-[3]: class_of_period_of_time
+[state]: state
+[possible_world]: possible_world
+[class_of_period_of_time]: class_of_period_of_time

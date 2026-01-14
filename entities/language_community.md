@@ -1,6 +1,6 @@
 # Language Community
 
-> An [`organization`][1] that is a group of people who share a common understanding of a set of signs.
+> An [`organization`][organization] that is a group of people who share a common understanding of a set of signs.
 
 Note: This is not restricted to natural languages, but also controlled languages, taxonomies etc.
 
@@ -226,4 +226,4 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: organization
+[organization]: organization

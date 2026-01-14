@@ -1,6 +1,6 @@
 # Plan
 
-> A [`possible_world`][1] that some party would like to bring about.
+> A [`possible_world`][possible_world] that some party would like to bring about.
 
 ## EXPRESS Specification
 
@@ -62,4 +62,4 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: possible_world
+[possible_world]: possible_world

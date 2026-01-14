@@ -1,11 +1,11 @@
 # Transfer of Ownership of Money
 
-> A [`transfer_of_ownership`][1] where the [`asset`][2] is a [`money_asset`][3].
+> A [`transfer_of_ownership`][transfer_of_ownership] where the [`asset`][asset] is a [`money_asset`][money_asset].
 
 ## Attributes
 
-- `references`: A `references` relationship type where a `transfer_of_ownership_of_money` `references` exactly one [`money_asset`][3].
-- `part_of`: A `part_of` relationship type where a `transfer_of_ownership_of_money` may be a `part_of` at most one [`exchange_of_goods_and_money`][4].
+- `references`: A `references` relationship type where a `transfer_of_ownership_of_money` `references` exactly one [`money_asset`][money_asset].
+- `part_of`: A `part_of` relationship type where a `transfer_of_ownership_of_money` may be a `part_of` at most one [`exchange_of_goods_and_money`][exchange_of_goods_and_money].
 
 ## EXPRESS Specification
 
@@ -127,7 +127,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: transfer_of_ownership
-[2]: asset
-[3]: money_asset
-[4]: exchange_of_goods_and_money
+[transfer_of_ownership]: transfer_of_ownership
+[asset]: asset
+[money_asset]: money_asset
+[exchange_of_goods_and_money]: exchange_of_goods_and_money

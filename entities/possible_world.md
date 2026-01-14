@@ -1,14 +1,14 @@
 # Possible World
 
-> An [`individual`][1] that is a complete spatio-temporal history of some possible world.
+> An [`individual`][individual] that is a complete spatio-temporal history of some possible world.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `possible_world` may be a `member_of` one or more [`class_of_possible_world`][2].
+- `member_of`: A `member_of` relationship type where a `possible_world` may be a `member_of` one or more [`class_of_possible_world`][class_of_possible_world].
 
 ## Subtypes
 
-- [`plan`][3]
+- [`plan`][plan]
 
 ## EXPRESS Specification
 
@@ -70,6 +70,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: individual
-[2]: class_of_possible_world
-[3]: plan
+[individual]: individual
+[class_of_possible_world]: class_of_possible_world
+[plan]: plan

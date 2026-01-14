@@ -1,16 +1,16 @@
 # State of Position
 
-> A [`state_of_organization_component`][1] that is a [`position`][2] or a `temporal_part_of` a [`position`][2].
+> A [`state_of_organization_component`][state_of_organization_component] that is a [`position`][position] or a `temporal_part_of` a [`position`][position].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_position` may be a `temporal_part_of` one or more [`position`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_position` may be a `member_of` one or more [`class_of_state_of_position`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_position` may be a `temporal_part_of` one or more [`position`][position].
+- `member_of`: A `member_of` relationship type where a `state_of_position` may be a `member_of` one or more [`class_of_state_of_position`][class_of_state_of_position].
 
 ## Subtypes
 
-- [`person_in_position`][4]
-- [`position`][2]
+- [`person_in_position`][person_in_position]
+- [`position`][position]
 
 ## EXPRESS Specification
 
@@ -74,7 +74,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_organization_component
-[2]: position
-[3]: class_of_state_of_position
-[4]: person_in_position
+[state_of_organization_component]: state_of_organization_component
+[position]: position
+[class_of_state_of_position]: class_of_state_of_position
+[person_in_position]: person_in_position

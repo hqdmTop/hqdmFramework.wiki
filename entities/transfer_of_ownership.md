@@ -1,19 +1,19 @@
 # Transfer of Ownership
 
-> A [`socially_constructed_activity`][1] that ends one [`ownership`][2] and begins another for assets that are a `temporal_part_of` the same [`physical_object`][3].
+> A [`socially_constructed_activity`][socially_constructed_activity] that ends one [`ownership`][ownership] and begins another for assets that are a `temporal_part_of` the same [`physical_object`][physical_object].
 
 ## Attributes
 
-- `causes_beginning`: A `causes` relationship type where a `transfer_of_ownership` `causes` exactly one [`beginning_of_ownership`][4].
-- `causes_ending`: A `causes` relationship type where a `transfer_of_ownership` `causes` exactly one [`ending_of_ownership`][5].
-- `references`: A `references` relationship type where a `transfer_of_ownership` `references` exactly one [`asset`][6].
-- `part_of`: A `part_of` relationship type where a `transfer_of_ownership` may be `part_of` not more than one [`exchange_of_goods_and_money`][7].
-- `consists_of_participant_`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferee`][8].
-- `consists_of_participant`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferor`][9].
+- `causes_beginning`: A `causes` relationship type where a `transfer_of_ownership` `causes` exactly one [`beginning_of_ownership`][beginning_of_ownership].
+- `causes_ending`: A `causes` relationship type where a `transfer_of_ownership` `causes` exactly one [`ending_of_ownership`][ending_of_ownership].
+- `references`: A `references` relationship type where a `transfer_of_ownership` `references` exactly one [`asset`][asset].
+- `part_of`: A `part_of` relationship type where a `transfer_of_ownership` may be `part_of` not more than one [`exchange_of_goods_and_money`][exchange_of_goods_and_money].
+- `consists_of_participant_`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferee`][transferee].
+- `consists_of_participant`: A `consists_of_participant` relationship type where a `transfer_of_ownership` `consists_of_participant` exactly one [`transferor`][transferor].
 
 ## Subtypes
 
-- [`transfer_of_ownership_of_money`][10]
+- [`transfer_of_ownership_of_money`][transfer_of_ownership_of_money]
 
 ## EXPRESS Specification
 
@@ -139,13 +139,13 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: socially_constructed_activity
-[2]: ownership
-[3]: physical_object
-[4]: beginning_of_ownership
-[5]: ending_of_ownership
-[6]: asset
-[7]: exchange_of_goods_and_money
-[8]: transferee
-[9]: transferor
+[socially_constructed_activity]: socially_constructed_activity
+[ownership]: ownership
+[physical_object]: physical_object
+[beginning_of_ownership]: beginning_of_ownership
+[ending_of_ownership]: ending_of_ownership
+[asset]: asset
+[exchange_of_goods_and_money]: exchange_of_goods_and_money
+[transferee]: transferee
+[transferor]: transferor
 [10]: transfer_of_ownership_of_money

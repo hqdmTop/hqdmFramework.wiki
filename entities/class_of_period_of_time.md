@@ -1,10 +1,10 @@
 # Class of Period of Time
 
-> A [`class_of_state`][1] that is [`period_of_time`][2] or any of its subsets.
+> A [`class_of_state`][class_of_state] that is [`period_of_time`][period_of_time] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_possible_world`][3]
+- [`class_of_possible_world`][class_of_possible_world]
 
 ## EXPRESS Specification
 
@@ -45,6 +45,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state
-[2]: period_of_time
-[3]: class_of_possible_world
+[class_of_state]: class_of_state
+[period_of_time]: period_of_time
+[class_of_possible_world]: class_of_possible_world

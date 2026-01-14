@@ -1,11 +1,11 @@
 # Defined Relationship
 
-> A [`relationship`][1] that is defined by a [`kind_of_relationship_with_signature`][2].
+> A [`relationship`][relationship] that is defined by a [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature].
 
 ## Attributes
 
-- `member_of_kind`: A `member_of` relationship type where each `defined_relationship` is a `member_of` exactly one [`kind_of_relationship_with_signature`][2].
-- `involves`: A meta-relationship type where the [`classification`][3] of some thing in a role is involved in a relationship.
+- `member_of_kind`: A `member_of` relationship type where each `defined_relationship` is a `member_of` exactly one [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature].
+- `involves`: A meta-relationship type where the [`classification`][classification] of some thing in a role is involved in a relationship.
 
 ## EXPRESS Specification
 
@@ -43,6 +43,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: relationship
-[2]: kind_of_relationship_with_signature
-[3]: classification
+[relationship]: relationship
+[kind_of_relationship_with_signature]: kind_of_relationship_with_signature
+[classification]: classification

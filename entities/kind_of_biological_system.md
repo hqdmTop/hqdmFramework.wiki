@@ -1,11 +1,11 @@
 # Kind of Biological System
 
-> A [`class_of_biological_system`][1] that is also a [`kind_of_system`][2] all of whose members have a natural [`role`][3] that they play.
+> A [`class_of_biological_system`][class_of_biological_system] that is also a [`kind_of_system`][kind_of_system] all of whose members have a natural [`role`][role] that they play.
 
 ## Attributes
 
-- `natural_role_by_class`: A relationship type where each `member_of` the `kind_of_biological_system` naturally participates in the [`role`][3].
-- `has_component_by_class`: A `has_component_by_class` relationship type where each `member_of` a `kind_of_biological_system` has a `member_of` one or more [`kind_of_biological_system_component`][4] as a component.
+- `natural_role_by_class`: A relationship type where each `member_of` the `kind_of_biological_system` naturally participates in the [`role`][role].
+- `has_component_by_class`: A `has_component_by_class` relationship type where each `member_of` a `kind_of_biological_system` has a `member_of` one or more [`kind_of_biological_system_component`][kind_of_biological_system_component] as a component.
 
 ## EXPRESS Specification
 
@@ -400,7 +400,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_biological_system
-[2]: kind_of_system
-[3]: role
-[4]: kind_of_biological_system_component
+[class_of_biological_system]: class_of_biological_system
+[kind_of_system]: kind_of_system
+[role]: role
+[kind_of_biological_system_component]: kind_of_biological_system_component

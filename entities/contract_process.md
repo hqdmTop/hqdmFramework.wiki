@@ -1,16 +1,16 @@
 # Contract Process
 
-> An [`agreement_process`][1] that consists of an [`agree_contract`][2] and a [`contract_execution`][3].
+> An [`agreement_process`][agreement_process] that consists of an [`agree_contract`][agree_contract] and a [`contract_execution`][contract_execution].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `contract_process` may be a `member_of` one or more [`class_of_contract_process`][4].
-- `consists_of_`: A `consists_of_` relationship type where a `contract_process` `consists_of` exactly one [`contract_execution`][3].
-- `consists_of`: A `consists_of` relationship type where a `contract_process` `consists_of` exactly one [`agree_contract`][5].
+- `member_of`: A `member_of` relationship type where a `contract_process` may be a `member_of` one or more [`class_of_contract_process`][class_of_contract_process].
+- `consists_of_`: A `consists_of_` relationship type where a `contract_process` `consists_of` exactly one [`contract_execution`][contract_execution].
+- `consists_of`: A `consists_of` relationship type where a `contract_process` `consists_of` exactly one [`agree_contract`][agree_contract].
 
 ## Subtypes
 
-- [`sale_of_goods`][6]
+- [`sale_of_goods`][sale_of_goods]
 
 ## EXPRESS Specification
 
@@ -132,9 +132,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: agreement_process
-[2]: agree_contract
-[3]: contract_execution
-[4]: class_of_contract_process
-[5]: agree_contract
-[6]: sale_of_goods
+[agreement_process]: agreement_process
+[agree_contract]: agree_contract
+[contract_execution]: contract_execution
+[class_of_contract_process]: class_of_contract_process
+[agree_contract]: agree_contract
+[sale_of_goods]: sale_of_goods

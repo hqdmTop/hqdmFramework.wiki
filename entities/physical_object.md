@@ -1,19 +1,19 @@
 # Physical Object
 
-> An [`individual`][1] that consists of a distribution of matter and/or energy.
+> An [`individual`][individual] that consists of a distribution of matter and/or energy.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `physical_object` may be a `member_of` one or more [`class_of_physical_object`][2].
-- `member_of_kind`: A `member_of` relationship type where a `physical_object` may be a `member_of` one or more [`kind_of_physical_object`][3].
+- `member_of`: A `member_of` relationship type where a `physical_object` may be a `member_of` one or more [`class_of_physical_object`][class_of_physical_object].
+- `member_of_kind`: A `member_of` relationship type where a `physical_object` may be a `member_of` one or more [`kind_of_physical_object`][kind_of_physical_object].
 
 ## Subtypes
 
-- [`amount_of_money`][4]
-- [`biological_object`][5]
-- [`functional_object`][6]
-- [`ordinary_physical_object`][7]
-- [`system_component`][8]
+- [`amount_of_money`][amount_of_money]
+- [`biological_object`][biological_object]
+- [`functional_object`][functional_object]
+- [`ordinary_physical_object`][ordinary_physical_object]
+- [`system_component`][system_component]
 
 ## EXPRESS Specification
 
@@ -74,11 +74,11 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: individual
-[2]: class_of_physical_object
-[3]: kind_of_physical_object
-[4]: amount_of_money
-[5]: biological_object
-[6]: functional_object
-[7]: ordinary_physical_object
-[8]: system_component
+[individual]: individual
+[class_of_physical_object]: class_of_physical_object
+[kind_of_physical_object]: kind_of_physical_object
+[amount_of_money]: amount_of_money
+[biological_object]: biological_object
+[functional_object]: functional_object
+[ordinary_physical_object]: ordinary_physical_object
+[system_component]: system_component

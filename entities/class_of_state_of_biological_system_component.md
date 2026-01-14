@@ -1,11 +1,11 @@
 # Class of State of Biological System Component
 
-> A [`class_of_state_of_biological_object`][1] and [`class_of_state_of_system_component`][2] that is [`state_of_biological_system_component`][3] or any of its subsets.
+> A [`class_of_state_of_biological_object`][class_of_state_of_biological_object] and [`class_of_state_of_system_component`][class_of_state_of_system_component] that is [`state_of_biological_system_component`][state_of_biological_system_component] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_biological_system_component`][4]
-- [`class_of_in_place_biological_component`][5]
+- [`class_of_biological_system_component`][class_of_biological_system_component]
+- [`class_of_in_place_biological_component`][class_of_in_place_biological_component]
 
 ## EXPRESS Specification
 
@@ -62,8 +62,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_biological_object
-[2]: class_of_state_of_system_component
-[3]: state_of_biological_system_component
-[4]: class_of_biological_system_component
-[5]: class_of_in_place_biological_component
+[class_of_state_of_biological_object]: class_of_state_of_biological_object
+[class_of_state_of_system_component]: class_of_state_of_system_component
+[state_of_biological_system_component]: state_of_biological_system_component
+[class_of_biological_system_component]: class_of_biological_system_component
+[class_of_in_place_biological_component]: class_of_in_place_biological_component

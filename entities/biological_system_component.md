@@ -1,11 +1,11 @@
 # Biological System Component
 
-> A [`biological_object`][1], [`state_of_biological_system_component`][2] and [`system_component`][3] that is any [`biological_object`][1] that is also a [`system_component`][3].
+> A [`biological_object`][biological_object], [`state_of_biological_system_component`][state_of_biological_system_component] and [`system_component`][system_component] that is any [`biological_object`][biological_object] that is also a [`system_component`][system_component].
 
 ## Attributes
 
-- `component_of`: A `component_of` relationship type where a `biological_system_component` is a `component_of` exactly one [`biological_system`][4].
-- `member_of`: A `member_of` relationship type where a `biological_system_component` may be a `member_of` one or more [`class_of_biological_system_component`][5].
+- `component_of`: A `component_of` relationship type where a `biological_system_component` is a `component_of` exactly one [`biological_system`][biological_system].
+- `member_of`: A `member_of` relationship type where a `biological_system_component` may be a `member_of` one or more [`class_of_biological_system_component`][class_of_biological_system_component].
 
 ## EXPRESS Specification
 
@@ -159,8 +159,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: biological_object
-[2]: state_of_biological_system_component
-[3]: system_component
-[4]: biological_system
-[5]: class_of_biological_system_component
+[biological_object]: biological_object
+[state_of_biological_system_component]: state_of_biological_system_component
+[system_component]: system_component
+[biological_system]: biological_system
+[class_of_biological_system_component]: class_of_biological_system_component

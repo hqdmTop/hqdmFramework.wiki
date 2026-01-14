@@ -1,16 +1,16 @@
 # State of Organization
 
-> A [`state_of_party`][1] that is also a [`state_of_socially_constructed_object`][2] that is an [`organization`][3] or a `temporal_part_of` an [`organization`][3].
+> A [`state_of_party`][state_of_party] that is also a [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is an [`organization`][organization] or a `temporal_part_of` an [`organization`][organization].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_organization` may be a `temporal_part_of` one or more [`organization`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_organization` may be a `member_of` one or more [`class_of_state_of_organization`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_organization` may be a `temporal_part_of` one or more [`organization`][organization].
+- `member_of`: A `member_of` relationship type where a `state_of_organization` may be a `member_of` one or more [`class_of_state_of_organization`][class_of_state_of_organization].
 
 ## Subtypes
 
-- [`organization`][3]
-- [`state_of_language_community`][5]
+- [`organization`][organization]
+- [`state_of_language_community`][state_of_language_community]
 
 ## EXPRESS Specification
 
@@ -75,8 +75,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_party
-[2]: state_of_socially_constructed_object
-[3]: organization
-[4]: class_of_state_of_organization
-[5]: state_of_language_community
+[state_of_party]: state_of_party
+[state_of_socially_constructed_object]: state_of_socially_constructed_object
+[organization]: organization
+[class_of_state_of_organization]: class_of_state_of_organization
+[state_of_language_community]: state_of_language_community

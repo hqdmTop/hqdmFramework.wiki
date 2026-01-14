@@ -1,18 +1,18 @@
 # State of Ordinary Functional Object
 
-> Any [`state_of_functional_object`][1] that is also a [`state_of_ordinary_physical_object`][2].
+> Any [`state_of_functional_object`][state_of_functional_object] that is also a [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_ordinary_functional_object` may be a temporal part of one or more [`ordinary_functional_object`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_ordinary_functional_object` may be a `member_of` one or more [`class_of_state_of_ordinary_functional_object`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_ordinary_functional_object` may be a temporal part of one or more [`ordinary_functional_object`][ordinary_functional_object].
+- `member_of`: A `member_of` relationship type where a `state_of_ordinary_functional_object` may be a `member_of` one or more [`class_of_state_of_ordinary_functional_object`][class_of_state_of_ordinary_functional_object].
 
 ## Subtypes
 
-- [`installed_functional_system_component`][5]
-- [`ordinary_functional_object`][3]
-- [`state_of_functional_system`][6]
-- [`state_of_sales_product_instance`][7]
+- [`installed_functional_system_component`][installed_functional_system_component]
+- [`ordinary_functional_object`][ordinary_functional_object]
+- [`state_of_functional_system`][state_of_functional_system]
+- [`state_of_sales_product_instance`][state_of_sales_product_instance]
 
 ## EXPRESS Specification
 
@@ -88,10 +88,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_functional_object
-[2]: state_of_ordinary_physical_object
-[3]: ordinary_functional_object
-[4]: class_of_state_of_ordinary_functional_object
-[5]: installed_functional_system_component
-[6]: state_of_functional_system
-[7]: state_of_sales_product_instance
+[state_of_functional_object]: state_of_functional_object
+[state_of_ordinary_physical_object]: state_of_ordinary_physical_object
+[ordinary_functional_object]: ordinary_functional_object
+[class_of_state_of_ordinary_functional_object]: class_of_state_of_ordinary_functional_object
+[installed_functional_system_component]: installed_functional_system_component
+[state_of_functional_system]: state_of_functional_system
+[state_of_sales_product_instance]: state_of_sales_product_instance

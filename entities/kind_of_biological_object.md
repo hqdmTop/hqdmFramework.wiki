@@ -1,11 +1,11 @@
 # Kind of Biological Object
 
-> A [`class_of_biological_object`][1] and a [`kind_of_physical_object`][2] where each `member_of` a `kind_of_biological_object` is of the same kind.
+> A [`class_of_biological_object`][class_of_biological_object] and a [`kind_of_physical_object`][kind_of_physical_object] where each `member_of` a `kind_of_biological_object` is of the same kind.
 
 ## Subtypes
 
-- [`kind_of_ordinary_biological_object`][3]
-- [`kind_of_biological_system_component`][4]
+- [`kind_of_ordinary_biological_object`][kind_of_ordinary_biological_object]
+- [`kind_of_biological_system_component`][kind_of_biological_system_component]
 
 ## EXPRESS Specification
 
@@ -118,7 +118,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_biological_object
-[2]: kind_of_physical_object
-[3]: kind_of_ordinary_biological_object
-[4]: kind_of_biological_system_component
+[class_of_biological_object]: class_of_biological_object
+[kind_of_physical_object]: kind_of_physical_object
+[kind_of_ordinary_biological_object]: kind_of_ordinary_biological_object
+[kind_of_biological_system_component]: kind_of_biological_system_component

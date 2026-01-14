@@ -1,11 +1,11 @@
 # Sale of Goods
 
-> An [`agreement_process`][1] that consists of an [`offer_and_acceptance_for_goods`][2] and an [`exchange_of_goods_and_money`][3].
+> An [`agreement_process`][agreement_process] that consists of an [`offer_and_acceptance_for_goods`][offer_and_acceptance_for_goods] and an [`exchange_of_goods_and_money`][exchange_of_goods_and_money].
 
 ## Attributes
 
-- `consists_of_`: A `consists_of` relationship type where a `sale_of_goods` `consists_of` exactly one [`exchange_of_goods_and_money`][3].
-- `consists_of`: A `consists_of` relationship type where a `sale_of_goods` `consists_of` exactly one [`offer_and_acceptance_for_goods`][2].
+- `consists_of_`: A `consists_of` relationship type where a `sale_of_goods` `consists_of` exactly one [`exchange_of_goods_and_money`][exchange_of_goods_and_money].
+- `consists_of`: A `consists_of` relationship type where a `sale_of_goods` `consists_of` exactly one [`offer_and_acceptance_for_goods`][offer_and_acceptance_for_goods].
 
 ## EXPRESS Specification
 
@@ -127,6 +127,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: agreement_process
-[2]: offer_and_acceptance_for_goods
-[3]: exchange_of_goods_and_money
+[agreement_process]: agreement_process
+[offer_and_acceptance_for_goods]: offer_and_acceptance_for_goods
+[exchange_of_goods_and_money]: exchange_of_goods_and_money

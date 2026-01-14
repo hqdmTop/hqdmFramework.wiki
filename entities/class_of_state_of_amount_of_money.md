@@ -1,10 +1,10 @@
 # Class of State of Amount of Money
 
-> A [`class_of_state_of_socially_constructed_object`][1] that is also a [`class_of_state_of_physical_object`][2] that is [`state_of_amount_of_money`][3] or one of its subsets.
+> A [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is also a [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`state_of_amount_of_money`][state_of_amount_of_money] or one of its subsets.
 
 ## Subtypes
 
-- [`class_of_amount_of_money`][4]
+- [`class_of_amount_of_money`][class_of_amount_of_money]
 
 ## EXPRESS Specification
 
@@ -60,7 +60,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_socially_constructed_object
-[2]: class_of_state_of_physical_object
-[3]: state_of_amount_of_money
-[4]: class_of_amount_of_money
+[class_of_state_of_socially_constructed_object]: class_of_state_of_socially_constructed_object
+[class_of_state_of_physical_object]: class_of_state_of_physical_object
+[state_of_amount_of_money]: state_of_amount_of_money
+[class_of_amount_of_money]: class_of_amount_of_money

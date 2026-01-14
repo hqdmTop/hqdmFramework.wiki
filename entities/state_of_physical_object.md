@@ -1,21 +1,21 @@
 # State of Physical Object
 
-> A [`state`][1] that is a [`physical_object`][2] or a `temporal_part_of` a [`physical_object`][2].
+> A [`state`][state] that is a [`physical_object`][physical_object] or a `temporal_part_of` a [`physical_object`][physical_object].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_physical_object` may be a `temporal_part_of` one or more [`physical_object`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_physical_object` may be a `member_of` one or more [`class_of_state_of_physical_object`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_physical_object` may be a `temporal_part_of` one or more [`physical_object`][physical_object].
+- `member_of`: A `member_of` relationship type where a `state_of_physical_object` may be a `member_of` one or more [`class_of_state_of_physical_object`][class_of_state_of_physical_object].
 
 ## Subtypes
 
-- [`participant`][4]
-- [`physical_object`][2]
-- [`state_of_amount_of_money`][5]
-- [`state_of_biological_object`][6]
-- [`state_of_functional_object`][7]
-- [`state_of_ordinary_physical_object`][8]
-- [`state_of_system_component`][9]
+- [`participant`][participant]
+- [`physical_object`][physical_object]
+- [`state_of_amount_of_money`][state_of_amount_of_money]
+- [`state_of_biological_object`][state_of_biological_object]
+- [`state_of_functional_object`][state_of_functional_object]
+- [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object]
+- [`state_of_system_component`][state_of_system_component]
 
 ## EXPRESS Specification
 
@@ -60,12 +60,12 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state
-[2]: physical_object
-[3]: class_of_state_of_physical_object
-[4]: participant
-[5]: state_of_amount_of_money
-[6]: state_of_biological_object
-[7]: state_of_functional_object
-[8]: state_of_ordinary_physical_object
-[9]: state_of_system_component
+[state]: state
+[physical_object]: physical_object
+[class_of_state_of_physical_object]: class_of_state_of_physical_object
+[participant]: participant
+[state_of_amount_of_money]: state_of_amount_of_money
+[state_of_biological_object]: state_of_biological_object
+[state_of_functional_object]: state_of_functional_object
+[state_of_ordinary_physical_object]: state_of_ordinary_physical_object
+[state_of_system_component]: state_of_system_component

@@ -1,6 +1,6 @@
 # Ending of Ownership
 
-> An [`event`][1] that is the ending of an [`ownership`][2].
+> An [`event`][event] that is the ending of an [`ownership`][ownership].
 
 ## EXPRESS Specification
 
@@ -42,5 +42,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: event
-[2]: ownership
+[event]: event
+[ownership]: ownership

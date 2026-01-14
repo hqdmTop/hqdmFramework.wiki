@@ -1,10 +1,10 @@
 # Class of State of Functional System
 
-> A [`class_of_state_of_ordinary_functional_object`][1] that is also a [`class_of_state_of_system`][2] that is [`state_of_functional_system`][3] or any of its subsets.
+> A [`class_of_state_of_ordinary_functional_object`][class_of_state_of_ordinary_functional_object] that is also a [`class_of_state_of_system`][class_of_state_of_system] that is [`state_of_functional_system`][state_of_functional_system] or any of its subsets.
 
 ## Subtypes
 
-- [`class_of_functional_system`][4]
+- [`class_of_functional_system`][class_of_functional_system]
 
 ## EXPRESS Specification
 
@@ -90,7 +90,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_state_of_ordinary_functional_object
-[2]: class_of_state_of_system
-[3]: state_of_functional_system
-[4]: class_of_functional_system
+[class_of_state_of_ordinary_functional_object]: class_of_state_of_ordinary_functional_object
+[class_of_state_of_system]: class_of_state_of_system
+[state_of_functional_system]: state_of_functional_system
+[class_of_functional_system]: class_of_functional_system

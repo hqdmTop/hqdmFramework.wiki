@@ -1,10 +1,10 @@
 # Composition
 
-> An [`aggregation`][1] where the whole is an arrangement of the parts that results in emergent properties.
+> An [`aggregation`][aggregation] where the whole is an arrangement of the parts that results in emergent properties.
 
 ## Subtypes
 
-- [`temporal_composition`][2]
+- [`temporal_composition`][temporal_composition]
 
 ## EXPRESS Specification
 
@@ -41,5 +41,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: aggregation
-[2]: temporal_composition
+[aggregation]: aggregation
+[temporal_composition]: temporal_composition

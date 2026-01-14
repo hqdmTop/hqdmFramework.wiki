@@ -1,14 +1,14 @@
 # Representation by Sign
 
-> An [`association`][1] of a [`sign`][2] and a [`recognizing_language_community`][3] that recognizes the [`sign`][2] as representing some [`thing`][4].
+> An [`association`][association] of a [`sign`][sign] and a [`recognizing_language_community`][recognizing_language_community] that recognizes the [`sign`][sign] as representing some [`thing`][thing].
 
 ## Attributes
 
-- `represents`: A relationship type where a `representation_by_sign` `represents` one or more [`thing`][4].
-- `member_of`: A `member_of` relationship type where the `representation_by_sign` may be a `member_of` one or more [`class_of_representation`][5].
-- `member_of_`: A `member_of` relationship type where the `representation_by_sign` must be a `member_of` exactly one [`representation_by_pattern`][6].
-- `consists_of_`: A `consists_of` relationship type where a `representation_by_sign` consists of one or more [`recognizing_language_community`][3].
-- `consists_of`: A `consists_of` relationship type where one or more [`sign`][2] is used in the `representation_by_sign`.
+- `represents`: A relationship type where a `representation_by_sign` `represents` one or more [`thing`][thing].
+- `member_of`: A `member_of` relationship type where the `representation_by_sign` may be a `member_of` one or more [`class_of_representation`][class_of_representation].
+- `member_of_`: A `member_of` relationship type where the `representation_by_sign` must be a `member_of` exactly one [`representation_by_pattern`][representation_by_pattern].
+- `consists_of_`: A `consists_of` relationship type where a `representation_by_sign` consists of one or more [`recognizing_language_community`][recognizing_language_community].
+- `consists_of`: A `consists_of` relationship type where one or more [`sign`][sign] is used in the `representation_by_sign`.
 
 ## EXPRESS Specification
 
@@ -81,9 +81,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: association
-[2]: sign
-[3]: recognizing_language_community
-[4]: thing
-[5]: class_of_representation
-[6]: representation_by_pattern
+[association]: association
+[sign]: sign
+[recognizing_language_community]: recognizing_language_community
+[thing]: thing
+[class_of_representation]: class_of_representation
+[representation_by_pattern]: representation_by_pattern

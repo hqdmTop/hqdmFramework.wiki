@@ -1,11 +1,11 @@
 # Abstract Object
 
-> A [`thing`][1] that does not exist in space or time.
+> A [`thing`][thing] that does not exist in space or time.
 
 ## Subtypes
 
-- [`class`][2]
-- [`relationship`][3]
+- [`class`][class]
+- [`relationship`][relationship]
 
 ## EXPRESS Specification
 
@@ -37,6 +37,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: thing
-[2]: class
-[3]: relationship
+[thing]: thing
+[class]: class
+[relationship]: relationship

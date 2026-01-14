@@ -1,6 +1,6 @@
 # Participant in Activity or Association
 
-> A SELECT where a [`participant`][1] may be a `participant_in` an [`activity`][2] or an [`association`][3].
+> A SELECT where a [`participant`][participant] may be a `participant_in` an [`activity`][activity] or an [`association`][association].
 
 ## EXPRESS Specification
 
@@ -15,6 +15,6 @@ TYPE participant_in_activity_or_association = SELECT
 END_TYPE;
 ```
 
-[1]: participant
-[2]: activity
-[3]: association
+[participant]: participant
+[activity]: activity
+[association]: association

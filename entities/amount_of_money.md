@@ -1,11 +1,11 @@
 # Amount of Money
 
-> A [`state_of_amount_of_money`][1], that is also a [`socially_constructed_object`][2], and a [`physical_object`][3] that is intended and accepted for use as a means of exchange.
+> A [`state_of_amount_of_money`][state_of_amount_of_money], that is also a [`socially_constructed_object`][socially_constructed_object], and a [`physical_object`][physical_object] that is intended and accepted for use as a means of exchange.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an `amount_of_money` may be a `member_of` one or more [`class_of_amount_of_money`][4].
-- `member_of_currency`: A `member_of` relationship type where an `amount_of_money` may be a `member_of` exactly one [`currency`][5].
+- `member_of`: A `member_of` relationship type where an `amount_of_money` may be a `member_of` one or more [`class_of_amount_of_money`][class_of_amount_of_money].
+- `member_of_currency`: A `member_of` relationship type where an `amount_of_money` may be a `member_of` exactly one [`currency`][currency].
 
 ## EXPRESS Specification
 
@@ -144,8 +144,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_amount_of_money
-[2]: socially_constructed_object
-[3]: physical_object
-[4]: class_of_amount_of_money
-[5]: currency
+[state_of_amount_of_money]: state_of_amount_of_money
+[socially_constructed_object]: socially_constructed_object
+[physical_object]: physical_object
+[class_of_amount_of_money]: class_of_amount_of_money
+[currency]: currency

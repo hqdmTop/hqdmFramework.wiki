@@ -1,16 +1,16 @@
 # State of Functional System Component
 
-> A [`state_of_functional_object`][1] and [`state_of_system_component`][2] that is a [`functional_system_component`][3] or a `temporal_part_of` a [`functional_system_component`][3].
+> A [`state_of_functional_object`][state_of_functional_object] and [`state_of_system_component`][state_of_system_component] that is a [`functional_system_component`][functional_system_component] or a `temporal_part_of` a [`functional_system_component`][functional_system_component].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_functional_system_component` may be a `temporal_part_of` one or more [`functional_system_component`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_functional_system_component` may be a `member_of` one or more [`class_of_state_of_functional_system_component`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_functional_system_component` may be a `temporal_part_of` one or more [`functional_system_component`][functional_system_component].
+- `member_of`: A `member_of` relationship type where a `state_of_functional_system_component` may be a `member_of` one or more [`class_of_state_of_functional_system_component`][class_of_state_of_functional_system_component].
 
 ## Subtypes
 
-- [`functional_system_component`][3]
-- [`installed_functional_system_component`][5]
+- [`functional_system_component`][functional_system_component]
+- [`installed_functional_system_component`][installed_functional_system_component]
 
 ## EXPRESS Specification
 
@@ -86,8 +86,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_functional_object
-[2]: state_of_system_component
-[3]: functional_system_component
-[4]: class_of_state_of_functional_system_component
-[5]: installed_functional_system_component
+[state_of_functional_object]: state_of_functional_object
+[state_of_system_component]: state_of_system_component
+[functional_system_component]: functional_system_component
+[class_of_state_of_functional_system_component]: class_of_state_of_functional_system_component
+[installed_functional_system_component]: installed_functional_system_component

@@ -1,10 +1,10 @@
 # Class of Person
 
-> A [`class_of_biological_system`][1], [`class_of_state_of_person`][2] and [`class_of_party`][3] that is [`person`][4] or any of its subsets.
+> A [`class_of_biological_system`][class_of_biological_system], [`class_of_state_of_person`][class_of_state_of_person] and [`class_of_party`][class_of_party] that is [`person`][person] or any of its subsets.
 
 ## Subtypes
 
-- [`kind_of_person`][5]
+- [`kind_of_person`][kind_of_person]
 
 ## EXPRESS Specification
 
@@ -388,8 +388,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_biological_system
-[2]: class_of_state_of_person
-[3]: class_of_party
-[4]: person
-[5]: kind_of_person
+[class_of_biological_system]: class_of_biological_system
+[class_of_state_of_person]: class_of_state_of_person
+[class_of_party]: class_of_party
+[person]: person
+[kind_of_person]: kind_of_person

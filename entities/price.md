@@ -1,6 +1,6 @@
 # Price
 
-> A [`class_of_amount_of_money`][1] that is the `consideration_by_class` in an [`offering`][2].
+> A [`class_of_amount_of_money`][class_of_amount_of_money] that is the `consideration_by_class` in an [`offering`][offering].
 
 ## EXPRESS Specification
 
@@ -127,5 +127,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_amount_of_money
-[2]: offering
+[class_of_amount_of_money]: class_of_amount_of_money
+[offering]: offering

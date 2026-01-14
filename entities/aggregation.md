@@ -1,15 +1,15 @@
 # Aggregation
 
-> A [`relationship`][1] where the whole is at least the sum of the parts.
+> A [`relationship`][relationship] where the whole is at least the sum of the parts.
 
 ## Attributes
 
-- `whole`: A relationship type where an `aggregation` has exactly one [`spatio_temporal_extent`][2] as the whole.
-- `part`: A relationship type where an `aggregation` has exactly one [`spatio_temporal_extent`][2] as the part.
+- `whole`: A relationship type where an `aggregation` has exactly one [`spatio_temporal_extent`][spatio_temporal_extent] as the whole.
+- `part`: A relationship type where an `aggregation` has exactly one [`spatio_temporal_extent`][spatio_temporal_extent] as the part.
 
 ## Subtypes
 
-- [`composition`][3]
+- [`composition`][composition]
 
 ## EXPRESS Specification
 
@@ -47,6 +47,6 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: relationship
-[2]: spatio_temporal_extent
-[3]: composition
+[relationship]: relationship
+[spatio_temporal_extent]: spatio_temporal_extent
+[composition]: composition

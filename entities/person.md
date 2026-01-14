@@ -1,11 +1,11 @@
 # Person
 
-> A [`biological_system`][1] that is also, a [`state_of_person`][2], and a [`party`][3] that is a human being.
+> A [`biological_system`][biological_system] that is also, a [`state_of_person`][state_of_person], and a [`party`][party] that is a human being.
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `person` may be a `member_of` one or more [`class_of_person`][4].
-- `member_of_kind`: A `member_of_kind` relationship type where a person may be a `member_of` one or more [`kind_of_person`][5].
+- `member_of`: A `member_of` relationship type where a `person` may be a `member_of` one or more [`class_of_person`][class_of_person].
+- `member_of_kind`: A `member_of_kind` relationship type where a person may be a `member_of` one or more [`kind_of_person`][kind_of_person].
 
 ## EXPRESS Specification
 
@@ -406,8 +406,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: biological_system
-[2]: state_of_person
-[3]: party
-[4]: class_of_person
-[5]: kind_of_person
+[biological_system]: biological_system
+[state_of_person]: state_of_person
+[party]: party
+[class_of_person]: class_of_person
+[kind_of_person]: kind_of_person

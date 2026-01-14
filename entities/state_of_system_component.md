@@ -1,19 +1,19 @@
 # State of System Component
 
-> A [`state_of_physical_object`][1] that is a [`system_component`][2] or a `temporal_part_of` a [`system_component`][2].
+> A [`state_of_physical_object`][state_of_physical_object] that is a [`system_component`][system_component] or a `temporal_part_of` a [`system_component`][system_component].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_system_component` may be a `temporal_part_of` one or more [`system_component`][2].
-- `member_of`: A `member_of` relationship type where a `state_of_system_component` may be a `member_of` one or more [`class_of_state_of_system_component`][3].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_system_component` may be a `temporal_part_of` one or more [`system_component`][system_component].
+- `member_of`: A `member_of` relationship type where a `state_of_system_component` may be a `member_of` one or more [`class_of_state_of_system_component`][class_of_state_of_system_component].
 
 ## Subtypes
 
-- [`installed_object`][4]
-- [`state_of_biological_system_component`][5]
-- [`state_of_functional_system_component`][6]
-- [`state_of_organization_component`][7]
-- [`system_component`][2]
+- [`installed_object`][installed_object]
+- [`state_of_biological_system_component`][state_of_biological_system_component]
+- [`state_of_functional_system_component`][state_of_functional_system_component]
+- [`state_of_organization_component`][state_of_organization_component]
+- [`system_component`][system_component]
 
 ## EXPRESS Specification
 
@@ -59,10 +59,10 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_physical_object
-[2]: system_component
-[3]: class_of_state_of_system_component
-[4]: installed_object
-[5]: state_of_biological_system_component
-[6]: state_of_functional_system_component
-[7]: state_of_organization_component
+[state_of_physical_object]: state_of_physical_object
+[system_component]: system_component
+[class_of_state_of_system_component]: class_of_state_of_system_component
+[installed_object]: installed_object
+[state_of_biological_system_component]: state_of_biological_system_component
+[state_of_functional_system_component]: state_of_functional_system_component
+[state_of_organization_component]: state_of_organization_component

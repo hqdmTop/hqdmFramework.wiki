@@ -1,6 +1,6 @@
 # Currency
 
-> A [`class_of_amount_of_money`][1] that is the subset of [`amount_of_money`][2] that has as members all the money issued by an issuing authority.
+> A [`class_of_amount_of_money`][class_of_amount_of_money] that is the subset of [`amount_of_money`][amount_of_money] that has as members all the money issued by an issuing authority.
 
 ## EXPRESS Specification
 
@@ -127,5 +127,5 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_amount_of_money
-[2]: amount_of_money
+[class_of_amount_of_money]: class_of_amount_of_money
+[amount_of_money]: amount_of_money

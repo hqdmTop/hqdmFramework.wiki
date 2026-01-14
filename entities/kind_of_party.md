@@ -1,11 +1,11 @@
 # Kind of Party
 
-> A [`class_of_party`][1] that is also a [`kind_of_system`][2] where all the members are of the same kind.
+> A [`class_of_party`][class_of_party] that is also a [`kind_of_system`][kind_of_system] where all the members are of the same kind.
 
 ## Subtypes
 
-- [`kind_of_organization`][3]
-- [`kind_of_person`][4]
+- [`kind_of_organization`][kind_of_organization]
+- [`kind_of_person`][kind_of_person]
 
 ## EXPRESS Specification
 
@@ -254,7 +254,7 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: class_of_party
-[2]: kind_of_system
-[3]: kind_of_organization
-[4]: kind_of_person
+[class_of_party]: class_of_party
+[kind_of_system]: kind_of_system
+[kind_of_organization]: kind_of_organization
+[kind_of_person]: kind_of_person

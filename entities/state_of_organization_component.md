@@ -1,16 +1,16 @@
 # State of Organization Component
 
-> A [`state_of_system_component`][1] that is also a [`state_of_socially_constructed_object`][2] that is a `temporal_part_of` an [`organization_component`][3].
+> A [`state_of_system_component`][state_of_system_component] that is also a [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is a `temporal_part_of` an [`organization_component`][organization_component].
 
 ## Attributes
 
-- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_organization_component` may be a `temporal_part_of` one or more [`organization_component`][3].
-- `member_of`: A `member_of` relationship type where a `state_of_organization_component` may be a `member_of` one or more [`class_of_state_of_organization_component`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_organization_component` may be a `temporal_part_of` one or more [`organization_component`][organization_component].
+- `member_of`: A `member_of` relationship type where a `state_of_organization_component` may be a `member_of` one or more [`class_of_state_of_organization_component`][class_of_state_of_organization_component].
 
 ## Subtypes
 
-- [`organization_component`][3]
-- [`state_of_position`][5]
+- [`organization_component`][organization_component]
+- [`state_of_position`][state_of_position]
 
 ## EXPRESS Specification
 
@@ -73,8 +73,8 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: state_of_system_component
-[2]: state_of_socially_constructed_object
-[3]: organization_component
-[4]: class_of_state_of_organization_component
-[5]: state_of_position
+[state_of_system_component]: state_of_system_component
+[state_of_socially_constructed_object]: state_of_socially_constructed_object
+[organization_component]: organization_component
+[class_of_state_of_organization_component]: class_of_state_of_organization_component
+[state_of_position]: state_of_position

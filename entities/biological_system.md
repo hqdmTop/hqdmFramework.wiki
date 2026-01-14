@@ -1,17 +1,17 @@
 # Biological System
 
-> Any system that is also an [`ordinary_biological_object`][1] and a [`state_of_biological_system`][2].
+> Any system that is also an [`ordinary_biological_object`][ordinary_biological_object] and a [`state_of_biological_system`][state_of_biological_system].
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a `biological_system` may be a `member_of` one or more [`class_of_biological_system`][3].
-- `natural_role`: A `member_of` relationship type where a `biological_system` has a natural [`role`][4] that it plays.
+- `member_of`: A `member_of` relationship type where a `biological_system` may be a `member_of` one or more [`class_of_biological_system`][class_of_biological_system].
+- `natural_role`: A `member_of` relationship type where a `biological_system` has a natural [`role`][role] that it plays.
   - Example: My circulatory system has the natural role of circulating blood around the body.
-- `member_of_kind`: A `member_of_kind` relationship type where a `biological_system` may be a `member_of` one or more [`kind_of_biological_system`][5].
+- `member_of_kind`: A `member_of_kind` relationship type where a `biological_system` may be a `member_of` one or more [`kind_of_biological_system`][kind_of_biological_system].
 
 ## Subtypes
 
-- [`person`][6]
+- [`person`][person]
 
 ## EXPRESS Specification
 
@@ -272,9 +272,9 @@ END_ENTITY;
   </p>
 </details>
 
-[1]: ordinary_biological_object
-[2]: state_of_biological_system
-[3]: class_of_biological_system
-[4]: role
-[5]: kind_of_biological_system
-[6]: person
+[ordinary_biological_object]: ordinary_biological_object
+[state_of_biological_system]: state_of_biological_system
+[class_of_biological_system]: class_of_biological_system
+[role]: role
+[kind_of_biological_system]: kind_of_biological_system
+[person]: person
