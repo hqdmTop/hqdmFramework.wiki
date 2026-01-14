@@ -1,6 +1,6 @@
 # State of Biological System Component
 
-> A `state_of_biological_system_component` and [`state_of_system_component`][1] that is a [`biological_system_component`][2] or a `temporal_part_of` a [`biological_system_component`][2].
+> A [`state_of_biological_object`][5] and [`state_of_system_component`][1] that is a [`biological_system_component`][2] or a `temporal_part_of` a [`biological_system_component`][2].
 
 ## Attributes
 
@@ -77,3 +77,4 @@ END_ENTITY;
 [2]: biological_system_component
 [3]: class_of_state_of_biological_system_component
 [4]: in_place_biological_component
+[5]: state_of_biological_object

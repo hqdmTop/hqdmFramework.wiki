@@ -9,8 +9,7 @@
 
 ## Subtypes
 
-- [`functional_system_component`][5]
-- [`installed_functional_system_component`][6]
+- [`functional_system`][3]
 
 ## EXPRESS Specification
 
@@ -106,5 +105,3 @@ END_ENTITY;
 [2]: state_of_system
 [3]: functional_system
 [4]: class_of_state_of_functional_system
-[5]: functional_system_component
-[6]: installed_functional_system_component

@@ -10,6 +10,7 @@
 ## Subtypes
 
 - [`activity`][1]
+- [`state_of_socially_constructed_activity`][3]
 
 ## EXPRESS Specification
 
@@ -56,3 +57,4 @@ END_ENTITY;
 
 [1]: activity
 [2]: class_of_state_of_activity
+[3]: state_of_socially_constructed_activity

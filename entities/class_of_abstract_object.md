@@ -5,6 +5,7 @@
 ## Subtypes
 
 - [`class_of_class`][3]
+- [`class_of_relationship][4]
 
 ## EXPRESS Specification
 
@@ -43,3 +44,4 @@ END_ENTITY;
 [1]: class
 [2]: abstract_object
 [3]: class_of_class
+[4]: class_of_relationship

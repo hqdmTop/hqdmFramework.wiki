@@ -4,7 +4,8 @@
 
 ## Subtypes
 
-- [`class_of_functional_system`][4]
+- [`class_of_functional_system_component`][4]
+- [`class_of_installed_functional_system_component`][5]
 
 ## EXPRESS Specification
 
@@ -92,4 +93,5 @@ END_ENTITY;
 [1]: class_of_state_of_ordinary_functional_object
 [2]: class_of_state_of_system_component
 [3]: state_of_functional_system_component
-[4]: class_of_functional_system
+[4]: class_of_functional_system_component
+[5]: class_of_installed_functional_system_component

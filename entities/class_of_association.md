@@ -5,6 +5,7 @@
 ## Subtypes
 
 - [`kind_of_association`][4]
+- [`class_of_representation`][5]
 
 ## EXPRESS Specification
 
@@ -63,3 +64,4 @@ END_ENTITY;
 [2]: class_of_individual
 [3]: association
 [4]: kind_of_association
+[5]: class_of_representation

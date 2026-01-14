@@ -4,8 +4,8 @@
 
 ## Subtypes
 
-- [`class_of_biological_system`][4]
-- [`class_of_state_of_person`][5]
+- [`class_of_biological_system_component`][4]
+- [`class_of_in_place_biological_component`][5]
 
 ## EXPRESS Specification
 
@@ -65,5 +65,5 @@ END_ENTITY;
 [1]: class_of_state_of_biological_object
 [2]: class_of_state_of_system_component
 [3]: state_of_biological_system_component
-[4]: class_of_biological_system
-[5]: class_of_state_of_person
+[4]: class_of_biological_system_component
+[5]: class_of_in_place_biological_component
