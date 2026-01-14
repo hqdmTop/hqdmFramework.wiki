@@ -12,6 +12,7 @@ graph TD
     class_of_state_of_association["class_of_state_of_association"]
     class_of_association["class_of_association"]
     kind_of_association["kind_of_association"]
+    class_of_representation(["45,7 class_of_representation"])
 
     class_of_state_of_activity["class_of_state_of_activity"]
     class_of_state_of_socially_constructed_activity["class_of_state_of_socially_constructed_activity"]
@@ -36,6 +37,7 @@ graph TD
     class_of_participant ==>|supertype_of| role
     class_of_state_of_association ==>|supertype_of| class_of_association
     class_of_association ==>|supertype_of| kind_of_association
+    class_of_association ==>|supertype_of| class_of_representation
     class_of_state_of_activity ==>|supertype_of| class_of_activity
     class_of_state_of_socially_constructed_activity ==>|supertype_of| class_of_activity
     class_of_activity ==>|supertype_of| kind_of_activity

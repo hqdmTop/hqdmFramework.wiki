@@ -31,6 +31,7 @@ graph TD
     link45_4(["45,4 (15,31)"]):::linkNode
     link45_5(["45,5 (15,29)"]):::linkNode
     link45_6(["45,6 (29)"]):::linkNode
+    link45_7(["45,7 (16)"]):::linkNode
 
     state_of_sign ==>|supertype_of| sign
 
@@ -63,4 +64,5 @@ graph TD
     link45_4 --> recognizing_language_community
     link45_5 --> sign
     link45_6 --> state_of_sign
+    link45_7 --> class_of_representation
 ```
