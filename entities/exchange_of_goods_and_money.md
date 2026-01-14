@@ -4,10 +4,10 @@
 
 ## Attributes
 
-- `part_of`: A `part_of` relationship type where an `exchange_of_goods_and_money` is a part_of exactly one [`sale_of_goods`][4].
+- `part_of`: A `part_of` relationship type where an `exchange_of_goods_and_money` is a `part_of` exactly one [`sale_of_goods`][4].
 - `consists_of_`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership_of_money`][3].
   - Note: This entity type has another `consists_of` relationship. EXPRESS requires relationship names to be unique, so I have renamed this one.
-- `consists_of`: A consists_of relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership`][2] as a part.
+- `consists_of`: A `consists_of` relationship type where an `exchange_of_goods_and_money` consists of exactly one [`transfer_of_ownership`][2] as a part.
 
 ## EXPRESS Specification
 

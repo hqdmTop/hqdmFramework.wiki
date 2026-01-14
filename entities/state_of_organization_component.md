@@ -4,8 +4,8 @@
 
 ## Attributes
 
-- `temporal_part_of` : A `temporal_part_of` relationship type where a `state_of_organization_component` may be a `temporal_part_of` one or more [`organization_component`][3].
-- `member_of` : A `member_of` relationship type where a `state_of_organization_component` may be a `member_of` one or more [`class_of_state_of_organization_component`][4].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_organization_component` may be a `temporal_part_of` one or more [`organization_component`][3].
+- `member_of`: A `member_of` relationship type where a `state_of_organization_component` may be a `member_of` one or more [`class_of_state_of_organization_component`][4].
 
 ## Subtypes
 

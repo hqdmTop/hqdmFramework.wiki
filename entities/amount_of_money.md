@@ -148,4 +148,4 @@ END_ENTITY;
 [2]: socially_constructed_object
 [3]: physical_object
 [4]: class_of_amount_of_money
-[5]: currenty
+[5]: currency

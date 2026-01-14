@@ -6,7 +6,7 @@
 
 - `member_of`: A `member_of` relationship type where an `agree_contract` may be a `member_of` one or more [`class_of_agree_contract`][4].
 - `part_of`: A `part_of` relationship type where an `agree_contract` is `part_of` exactly one [`contract_process`][5].
-- `consists_of_`: A `consists_of` relationship type where an `agree_contract` `consists_of` exactly one offer.
+- `consists_of_`: A `consists_of` relationship type where an `agree_contract` `consists_of` exactly one [offer][2].
 - `consists_of`: A `consists_of` relationship type where the `agree_contract` `consists_of` exactly one [`acceptance_of_offer`][3].
 
 ## Subtypes

@@ -6,8 +6,8 @@ Example: The degree of hotness known as 20 Celsius is a `physical_quantity`.
 
 ## Attributes
 
-- `member_of` : A `member_of` relationship type where a `physical_quantity` may be a `member_of` one or more [`class_of_physical_quantity`][3].
-- `member_of_kind` : A `member_of` relationship type where a `physical_quantity` is a `member_of` exactly one [`kind_of_physical_quantity`][2].
+- `member_of`: A `member_of` relationship type where a `physical_quantity` may be a `member_of` one or more [`class_of_physical_quantity`][3].
+- `member_of_kind`: A `member_of` relationship type where a `physical_quantity` is a `member_of` exactly one [`kind_of_physical_quantity`][2].
 
 ## EXPRESS Specification
 

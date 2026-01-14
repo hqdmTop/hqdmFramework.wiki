@@ -5,7 +5,7 @@
 ## Attributes
 
 - `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_sign` may be a `temporal_part_of` one or more [`sign`][2].
-- `member_of` : A `member_of` relationship type where a `state_of_sign` may be a `member_of` one or more [`class_of_state_of_sign`][3].
+- `member_of`: A `member_of` relationship type where a `state_of_sign` may be a `member_of` one or more [`class_of_state_of_sign`][3].
 
 ## Subtypes
 

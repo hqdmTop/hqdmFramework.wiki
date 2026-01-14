@@ -1,6 +1,6 @@
 # Scale
 
-> A `scale` is a function from [`kind_of_physical_quantity`][1] to the real numbers.
+> A `scale` is a [function_][3] from [`kind_of_physical_quantity`][1] to the real numbers.
 
 Example: the Celsius scale is a mapping from temperature to real number.
 
@@ -50,3 +50,4 @@ END_ENTITY;
 
 [1]: kind_of_physical_quantity
 [2]: unit_of_measure
+[3]: function_

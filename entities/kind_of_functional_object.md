@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `intended_role_by_class`: A relationship type where each `member_of` a [`kind_of_functional_object`][4] is intended to play one or more [`role`(s)][5].
+- `intended_role_by_class`: A relationship type where each `member_of` a [`kind_of_functional_object`][4] is intended to play one or more [`role`][5](s).
 
 ## Subtypes
 

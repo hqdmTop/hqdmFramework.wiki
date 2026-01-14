@@ -4,14 +4,14 @@
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where a [`system`][3] may be a `member_of` one or more [`class_of_system`][4].
-- `member_of_kind`: A `member_of_kind` relationship type where a system may be a `member_of` one or more [`kind_of_system`][5].
+- `member_of`: A `member_of` relationship type where a `system` may be a `member_of` one or more [`class_of_system`][3].
+- `member_of_kind`: A `member_of_kind` relationship type where a `system` may be a `member_of` one or more [`kind_of_system`][4].
 
 ## Subtypes
 
-- [`biological_system`][6]
-- [`functional_system`][7]
-- [`party`][8]
+- [`biological_system`][5]
+- [`functional_system`][6]
+- [`party`][7]
 
 ## EXPRESS Specification
 
@@ -105,9 +105,8 @@ END_ENTITY;
 
 [1]: ordinary_physical_object
 [2]: physical_object
-[3]: system
-[4]: class_of_system
-[5]: kind_of_system
-[6]: biological_system
-[7]: functional_system
-[8]: party
+[3]: class_of_system
+[4]: kind_of_system
+[5]: biological_system
+[6]: functional_system
+[7]: party

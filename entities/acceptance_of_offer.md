@@ -1,6 +1,6 @@
 # Acceptance of Offer
 
-> A [`socially_constructed_activity`][1] that is the acceptance of an offer as `part_of` an [`agree_contract`][2].
+> A [`socially_constructed_activity`][1] that is the acceptance of an [offer][3] as `part_of` an [`agree_contract`][2].
 
 ## Attributes
 

@@ -6,7 +6,7 @@
 
 - `represented`: A relationship type where the [`thing`][4] is represented by each `member_of` the `representation_by_pattern`.
 - `consists_of_by_class`: A `consists_of_by_class` relationship type where a `member_of` the `representation_by_pattern` has a [`sign`][2] that is a `member_of` the [`pattern`][3].
-- `consists_of_in_members`: A relationship type where a [`recognizing_language_community`][4] is a `participant_in` each - `member_of` one or more `representation_by_pattern`.
+- `consists_of_in_members`: A relationship type where a [`recognizing_language_community`][4] is a `participant_in` each `member_of` one or more `representation_by_pattern`.
 
 ## Subtypes
 

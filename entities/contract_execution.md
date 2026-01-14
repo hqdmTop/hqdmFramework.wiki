@@ -4,8 +4,8 @@
 
 ## Attributes
 
-- `member_of` : A `member_of` relationship type where a `contract_execution` may be a `member_of` one or more [`class_of_contract_execution`][2].
-- `part_of` : A `part_of` relationship type where a `contract_execution` is `part_of` exactly one [`contract_process`][3].
+- `member_of`: A `member_of` relationship type where a `contract_execution` may be a `member_of` one or more [`class_of_contract_execution`][2].
+- `part_of`: A `part_of` relationship type where a `contract_execution` is `part_of` exactly one [`contract_process`][3].
 
 ## Subtypes
 

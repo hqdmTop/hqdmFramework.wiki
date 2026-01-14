@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `temporal_part_of` : A `temporal_part_of` relationship type where a `state_of_language_community` may be a `temporal_part_of` one or more [`language_community`][2].
+- `temporal_part_of`: A `temporal_part_of` relationship type where a `state_of_language_community` may be a `temporal_part_of` one or more [`language_community`][2].
 
 ## Subtypes
 

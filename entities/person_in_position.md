@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `member_of` : A `member_of` relationship type where a `person_in_position` may be a `member_of` one or more [`class_of_person_in_position`][6].
+- `member_of`: A `member_of` relationship type where a `person_in_position` may be a `member_of` one or more [`class_of_person_in_position`][6].
 
 ## EXPRESS Specification
 

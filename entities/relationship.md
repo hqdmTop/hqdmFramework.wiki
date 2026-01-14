@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `member_of` : A `member_of` relationship type where a `relationship` is a `member_of` a [`class_of_relationship`][2].
+- `member_of`: A `member_of` relationship type where a `relationship` is a `member_of` a [`class_of_relationship`][2].
 
 ## Subtypes
 
@@ -22,7 +22,7 @@
 
 ```
 ENTITY relationship
-  ABSTRACT 
+  ABSTRACT
   SUPERTYPE OF (ONEOF(classification, aggregation, specialization, defined_relationship, function_))
   SUBTYPE OF (abstract_object);
     member_of: OPTIONAL SET [1:?] OF class_of_relationship;

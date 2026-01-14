@@ -4,9 +4,9 @@
 
 ## Attributes
 
-- `member_of`: A `member_of` relationship type where an [`agree_contract`][4] may be a `member_of` one or more `class_of_agree_contract`.
+- `member_of`: A `member_of` relationship type where an [`agree_contract`][4] may be a `member_of` one or more [`class_of_agree_contract`][6].
 - `part_of`: A `part_of` relationship type where an [`agree_contract`][4] is `part_of` exactly one [`contract_process`][5].
-- `consists_of_`: A `consists_of` relationship type where an [`agree_contract`][4] `consists_of` exactly one `offer`.
+- `consists_of_`: A `consists_of` relationship type where an [`agree_contract`][4] `consists_of` exactly one [`offer`][7].
 - `consists_of`: A `consists_of` relationship type where the [`agree_contract`][4] `consists_of` exactly one [`acceptance_of_offer`][3].
 
 ## EXPRESS Specification
@@ -133,3 +133,5 @@ END_ENTITY;
 [3]: acceptance_of_offer
 [4]: agree_contract
 [5]: contract_process
+[6]: class_of_agree_contract
+[7]: offer

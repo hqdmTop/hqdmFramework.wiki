@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `participant_in` : A `participant_in` relationship type where a `recognizing_language_community` is a `participant_in` one or more [`representation_by_sign`][3].
+- `participant_in`: A `participant_in` relationship type where a `recognizing_language_community` is a `participant_in` one or more [`representation_by_sign`][3].
 
 ## EXPRESS Specification
 

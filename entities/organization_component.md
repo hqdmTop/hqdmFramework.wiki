@@ -4,9 +4,9 @@
 
 ## Attributes
 
-- `component_of` : A `component_of` relationship type where an `organization_component` is a replaceable component of exactly one [`organization`][4].
-- `member_of` : A `member_of` relationship type where an `organization_component` may be a `member_of` one or more [`class_of_organization_component`][5].
-- `member_of_kind` : A `member_of_kind` relationship type where an `organization_component` may be a `member_of` one or more [`kind_of_organization_component`][6].
+- `component_of`: A `component_of` relationship type where an `organization_component` is a replaceable component of exactly one [`organization`][4].
+- `member_of`: A `member_of` relationship type where an `organization_component` may be a `member_of` one or more [`class_of_organization_component`][5].
+- `member_of_kind`: A `member_of_kind` relationship type where an `organization_component` may be a `member_of` one or more [`kind_of_organization_component`][6].
 
 ## Subtypes
 
