@@ -15,7 +15,7 @@ Note: Only classes that necessarily apply to an [`individual`][individual] for t
 
 ## EXPRESS Specification
 
-![Diagram 6](diagrams/diagram_06.png)
+![Diagram 6](diagrams/mermaid/diagram_06.md)
 
 ### Schema
 

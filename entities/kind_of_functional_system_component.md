@@ -4,7 +4,7 @@
 
 ## EXPRESS Specification
 
-![Diagram 10](diagrams/diagram_10.png)
+![Diagram 10](diagrams/mermaid/diagram_10.md)
 
 ### Schema
 

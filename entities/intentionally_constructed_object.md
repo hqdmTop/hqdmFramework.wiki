@@ -16,7 +16,7 @@ Note: being intentionally constructed means that it is an act of will or agreeme
 
 ## EXPRESS Specification
 
-![Diagram 25](diagrams/diagram_25.png)
+![Diagram 25](diagrams/mermaid/diagram_25.md)
 
 ### Schema
 

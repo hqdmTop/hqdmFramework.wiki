@@ -6,7 +6,7 @@ Example: Temperature and pressure are members of `kind_of_physical_quantity`.
 
 ## EXPRESS Specification
 
-![Diagram 12](diagrams/diagram_12.png)
+![Diagram 12](diagrams/mermaid/diagram_12.md)
 
 ### Schema
 
