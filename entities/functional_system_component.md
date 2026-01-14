@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#functional_system_component
+name: functional_system_component
+description: An [[intentionally_constructed_object]] that is a replaceable `component_of` a [[functional_system]].
+supertypes:
+  - "[[intentionally_constructed_object]]"
+  - "[[state_of_functional_system_component]]"
+component_of: "[[functional_system]]"
+member_of: "[[class_of_functional_system_component]]"
+member_of_kind: "[[kind_of_functional_system_component]]"
+category: entity
+aliases:
+  - Functional System Component
+---
+
 # Functional System Component
 
 > An [`intentionally_constructed_object`][intentionally_constructed_object] that is a replaceable `component_of` a [`functional_system`][functional_system].

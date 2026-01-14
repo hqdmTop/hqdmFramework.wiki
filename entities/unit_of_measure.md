@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#unit_of_measure
+name: unit_of_measure
+description: A plus one [[function_]] for a [[scale]].
+supertypes:
+  - "[[function_]]"
+category: entity
+aliases:
+  - Unit of Measure
+---
+
 # Unit of Measure
 
 > A plus one [`function_`][function_] for a [`scale`][scale].

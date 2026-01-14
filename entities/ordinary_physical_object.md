@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#ordinary_physical_object
+name: ordinary_physical_object
+description: A [[physical_object]] that does not survive changing all its parts at once.
+supertypes:
+  - "[[physical_object]]"
+  - "[[state_of_ordinary_physical_object]]"
+subtypes:
+  - "[[ordinary_biological_object]]"
+  - "[[ordinary_functional_object]]"
+  - "[[system]]"
+member_of: "[[class_of_ordinary_physical_object]]"
+member_of_kind: "[[kind_of_ordinary_physical_object]]"
+category: entity
+aliases:
+  - Ordinary Physical Object
+---
+
 # Ordinary Physical Object
 
 > A [`physical_object`][physical_object] that does not survive changing all its parts at once.

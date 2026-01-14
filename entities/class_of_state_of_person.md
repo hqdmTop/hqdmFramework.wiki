@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_person
+name: class_of_state_of_person
+description: A [[class_of_state_of_biological_system]] and [[class_of_state_of_party]] that is [[state_of_person]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_biological_system]]"
+  - "[[class_of_state_of_party]]"
+subtypes:
+  - "[[class_of_person]]"
+category: class
+aliases:
+  - Class of State of Person
+tags:
+  - Class
+---
+
 # Class of State of Person
 
 > A [`class_of_state_of_biological_system`][class_of_state_of_biological_system] and [`class_of_state_of_party`][class_of_state_of_party] that is [`state_of_person`][state_of_person] or any of its subsets.

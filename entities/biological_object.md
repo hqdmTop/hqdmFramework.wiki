@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#biological_object
+name: biological_object
+description: A [[state_of_biological_object]] that is also a [[physical_object]] that sustains itself and reproduces.
+supertypes:
+  - "[[physical_object]]"
+  - "[[state_of_biological_object]]"
+subtypes:
+  - "[[biological_system_component]]"
+  - "[[ordinary_biological_object]]"
+member_of: "[[class_of_biological_object]]"
+member_of_kind: "[[kind_of_biological_object]]"
+category: entity
+aliases:
+  - Biological Object
+---
+
 # Biological Object
 
 > A [`state_of_biological_object`][state_of_biological_object] that is also a [`physical_object`][physical_object] that sustains itself and reproduces.

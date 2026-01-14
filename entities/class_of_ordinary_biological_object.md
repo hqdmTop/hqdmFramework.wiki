@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_ordinary_biological_object
+name: class_of_ordinary_biological_object
+description: A [[class_of_biological_object]], [[class_of_ordinary_physical_object]] and [[class_of_state_of_ordinary_biological_object]] that is [[ordinary_biological_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_biological_object]]"
+  - "[[class_of_ordinary_physical_object]]"
+  - "[[class_of_state_of_ordinary_biological_object]]"
+subtypes:
+  - "[[class_of_biological_system]]"
+  - "[[kind_of_ordinary_biological_object]]"
+category: class
+aliases:
+  - Class of Ordinary Biological Object
+tags:
+  - Class
+---
+
 # Class of Ordinary Biological Object
 
 > A [`class_of_biological_object`][class_of_biological_object], [`class_of_ordinary_physical_object`][class_of_ordinary_physical_object] and [`class_of_state_of_ordinary_biological_object`][class_of_state_of_ordinary_biological_object] that is [`ordinary_biological_object`][ordinary_biological_object] or any of its subsets.

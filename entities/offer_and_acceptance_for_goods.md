@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#offer_and_acceptance_for_goods
+name: offer_and_acceptance_for_goods
+description: A [[reaching_agreement]] that `consists_of` exactly one [[offer]] of a [[transfer_of_ownership_of_money]] for exactly one [[transfer_of_ownership]] that is accepted.
+supertypes:
+  - "[[reaching_agreement]]"
+part_of: "[[sale_of_goods]]"
+consists_of_: "[[offer_for_goods]]"
+consists_of: "[[offer_and_acceptance_for_goods]]"
+category: entity
+aliases:
+  - Offer and Acceptance for Goods
+---
+
 # Offer and Acceptance for Goods
 
 > A [`reaching_agreement`][reaching_agreement] that `consists_of` exactly one [`offer`][offer] of a [`transfer_of_ownership_of_money`][transfer_of_ownership_of_money] for exactly one [`transfer_of_ownership`][transfer_of_ownership] that is accepted.

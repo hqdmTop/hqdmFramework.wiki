@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#sign
+name: sign
+description: A [[state_of_sign]], that is also a [[socially_constructed_object]], and a [[participant]] that represents some [[thing]] for some community in one or more [[representation_by_sign]].
+supertypes:
+  - "[[participant]]"
+  - "[[socially_constructed_object]]"
+  - "[[state_of_sign]]"
+member_of: "[[class_of_sign]]"
+member_of_: "[[pattern]]"
+participant_in: "[[representation_by_sign]]"
+category: entity
+aliases:
+  - Sign
+---
+
 # Sign
 
 > A [`state_of_sign`][state_of_sign], that is also a [`socially_constructed_object`][socially_constructed_object], and a [`participant`][participant] that represents some [`thing`][thing] for some community in one or more [`representation_by_sign`][representation_by_sign].

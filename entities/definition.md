@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#definition
+name: definition
+description: A [[representation_by_pattern]] that defines a [[class]].
+supertypes:
+  - "[[representation_by_pattern]]"
+represented: "[[class]]"
+category: entity
+aliases:
+  - Definition
+---
+
 # Definition
 
 > A [`representation_by_pattern`][representation_by_pattern] that defines a [`class`][class].

@@ -1,3 +1,27 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#spatio_temporal_extent
+name: spatio_temporal_extent
+description: A [[thing]] that exists in time and space.
+supertypes:
+  - "[[thing]]"
+subtypes:
+  - "[[event]]"
+  - "[[requirement]]"
+  - "[[state]]"
+part__of: "[[spatio_temporal_extent]]"
+beginning: "[[event]]"
+ending: "[[event]]"
+part_of_possible_world: "[[possible_world]]"
+member_of: "[[class_of_spatio_temporal_extent]]"
+temporal__part_of: "[[spatio_temporal_extent]]"
+aggregated_into: "[[spatio_temporal_extent]]"
+consists__of: "[[spatio_temporal_extent]]"
+category: entity
+aliases:
+  - Spatio-Temporal Extent
+---
+
 # Spatio-Temporal Extent
 
 > A [`thing`][thing] that exists in time and space.

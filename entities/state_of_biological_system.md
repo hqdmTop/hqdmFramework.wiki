@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_biological_system
+name: state_of_biological_system
+description: A [[state_of_ordinary_biological_object]] and [[state_of_system]] that is [[biological_system]] or a `temporal_part_of` a [[biological_system]].
+supertypes:
+  - "[[state_of_ordinary_biological_object]]"
+  - "[[state_of_system]]"
+subtypes:
+  - "[[biological_system]]"
+  - "[[state_of_person]]"
+temporal_part_of: "[[biological_system]]"
+member_of: "[[class_of_state_of_biological_system]]"
+category: state
+aliases:
+  - State of Biological System
+tags:
+  - State
+---
+
 # State of Biological System
 
 > A `state_of_ordinary_biological_object` and [`state_of_system`][state_of_system] that is [`biological_system`][biological_system] or a `temporal_part_of` a [`biological_system`][biological_system].

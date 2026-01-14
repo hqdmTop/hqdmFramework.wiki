@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#defined_relationship
+name: defined_relationship
+description: A [[relationship]] that is defined by a [[kind_of_relationship_with_signature]].
+supertypes:
+  - "[[relationship]]"
+member_of_kind: "[[kind_of_relationship_with_signature]]"
+involves: "[[classification]]"
+category: entity
+aliases:
+  - Defined Relationship
+---
+
 # Defined Relationship
 
 > A [`relationship`][relationship] that is defined by a [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature].

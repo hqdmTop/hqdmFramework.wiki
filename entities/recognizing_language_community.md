@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#recognizing_language_community
+name: recognizing_language_community
+description: A [[state_of_language_community]] that recognizes what a [[pattern]] is intended to represent.
+supertypes:
+  - "[[participant]]"
+  - "[[state_of_language_community]]"
+participant_in: "[[representation_by_sign]]"
+category: entity
+aliases:
+  - Recognizing Language Community
+---
+
 # Recognizing Language Community
 
 > A [`state_of_language_community`][state_of_language_community] that recognizes what a [`pattern`][pattern] is intended to represent.

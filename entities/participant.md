@@ -1,3 +1,27 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#participant
+name: participant
+description: A [[state]] that is a `participant_in` an [[activity]] or [[association]].
+supertypes:
+  - "[[state_of_physical_object]]"
+  - "[[state]]"
+subtypes:
+  - "[[asset]]"
+  - "[[employee]]"
+  - "[[employer]]"
+  - "[[owner]]"
+  - "[[recognizing_language_community]]"
+  - "[[sign]]"
+  - "[[transferee]]"
+  - "[[transferor]]"
+member_of: "[[class_of_participant]]"
+member_of_kind: "[[role]]"
+category: entity
+aliases:
+  - Participant
+---
+
 # Participant
 
 > A [`state`][state] that is a `participant_in` an [`activity`][activity] or [`association`][association].

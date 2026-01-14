@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_amount_of_money
+name: state_of_amount_of_money
+description: A [[socially_constructed_object]] that is also a [[state_of_physical_object]] that is a `temporal_part_of` an [[amount_of_money]].
+supertypes:
+  - "[[state_of_physical_object]]"
+  - "[[state_of_socially_constructed_object]]"
+subtypes:
+  - "[[amount_of_money]]"
+  - "[[money_asset]]"
+temporal_part_of: "[[amount_of_money]]"
+member_of: "[[class_of_state_of_amount_of_money]]"
+category: state
+aliases:
+  - State of Amount of Money
+tags:
+  - State
+---
+
 # State of Amount of Money
 
 > A [`socially_constructed_object`][socially_constructed_object] that is also a [`state_of_physical_object`][state_of_physical_object] that is a `temporal_part_of` an [`amount_of_money`][amount_of_money]

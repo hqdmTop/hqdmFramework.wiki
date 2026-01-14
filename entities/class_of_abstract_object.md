@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_abstract_object
+name: class_of_abstract_object
+description: A [[class]] that is [[abstract_object]] or any its subsets.
+supertypes:
+  - "[[class]]"
+subtypes:
+  - "[[class_of_class]]"
+category: class
+aliases:
+  - Class of Abstract Object
+tags:
+  - Class
+---
+
 # Class of Abstract Object
 
 > A [`class`][class] that is [`abstract_object`][abstract_object] or any its subsets.

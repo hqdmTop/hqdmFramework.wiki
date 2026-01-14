@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_ordinary_physical_object
+name: class_of_state_of_ordinary_physical_object
+description: A [[class_of_state_of_physical_object]] that is [[state_of_ordinary_physical_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_physical_object]]"
+subtypes:
+  - "[[class_of_installed_object]]"
+  - "[[class_of_ordinary_physical_object]]"
+  - "[[class_of_state_of_ordinary_biological_object]]"
+  - "[[class_of_state_of_ordinary_functional_object]]"
+  - "[[class_of_state_of_system]]"
+category: class
+aliases:
+  - Class of State of Ordinary Physical Object
+tags:
+  - Class
+---
+
 # Class of State of Ordinary Physical Object
 
 > A [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object] or any of its subsets.

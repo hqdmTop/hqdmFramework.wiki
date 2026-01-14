@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_physical_property
+name: class_of_physical_property
+description: A [[class_of_class_of_spatio_temporal_extent]] that is [[physical_property]] or any of its subsets.
+supertypes:
+  - "[[class_of_class_of_spatio_temporal_extent]]"
+subtypes:
+  - "[[class_of_physical_quantity]]"
+  - "[[kind_of_physical_property]]"
+category: class
+aliases:
+  - Class of Physical Property
+tags:
+  - Class
+---
+
 # Class of Physical Property
 
 > A [`class_of_class_of_spatio_temporal_extent`][class_of_class_of_spatio_temporal_extent] that is [`physical_property`][physical_property] or any of its subsets.

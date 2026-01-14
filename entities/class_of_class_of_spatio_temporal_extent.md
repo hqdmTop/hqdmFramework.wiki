@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_class_of_spatio_temporal_extent
+name: Class_of_Class_of_Spatio-Temporal Extent
+description: A [[class_of_class]] that is [[class_of_spatio_temporal_extent]] or any of its subsets.
+supertypes:
+  - "[[class_of_class]]"
+subtypes:
+  - "[[class_of_physical_property]]"
+category: class
+aliases:
+  - Class of Class of Spatio-Temporal Extent
+tags:
+  - Class
+---
+
 # Class of Class of Spatio-Temporal Extent
 
 > A [`class_of_class`][class_of_class] that is [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] or any of its subsets.

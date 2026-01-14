@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#classification
+name: classification
+description: A [[relationship]] where a [[thing]] is a member of a [[class]].
+supertypes:
+  - "[[relationship]]"
+classifier: "[[class]]"
+member: "[[thing]]"
+category: entity
+aliases:
+  - Classification
+---
+
 # Classification
 
 > A [`relationship`][relationship] where a [`thing`][thing] is a member of a [`class`][class].

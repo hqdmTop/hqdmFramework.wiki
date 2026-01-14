@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_organization_component
+name: class_of_organization_component
+description: A [[class_of_state_of_organization_component]], that is also a [[class_of_system_component]], and a [[class_of_socially_constructed_object]] that is [[organization_component]] or any of its subsets.
+supertypes:
+  - "[[class_of_socially_constructed_object]]"
+  - "[[class_of_state_of_organization_component]]"
+  - "[[class_of_system_component]]"
+subtypes:
+  - "[[class_of_position]]"
+  - "[[kind_of_organization_component]]"
+category: class
+aliases:
+  - Class of Organization Component
+tags:
+  - Class
+---
+
 # Class of Organization Component
 
 > A [`class_of_state_of_organization_component`][class_of_state_of_organization_component], that is also a [`class_of_system_component`][class_of_system_component], and a [`class_of_socially_constructed_object`][class_of_socially_constructed_object] that is [`organization_component`][organization_component] or any of its subsets.

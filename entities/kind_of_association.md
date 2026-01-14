@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_association
+name: kind_of_association
+description: A [[class_of_association]] where all the members are of the same kind.
+supertypes:
+  - "[[class_of_association]]"
+consists_of_by_class: "[[role]]"
+category: kind
+aliases:
+  - Kind of Association
+tags:
+  - Kind
+---
+
 # Kind of Association
 
 > A [`class_of_association`][class_of_association] where all the members are of the same kind.

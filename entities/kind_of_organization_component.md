@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_organization_component
+name: kind_of_organization_component
+description: A [[class_of_organization_component]] that is also a [[kind_of_system_component]] whose members are all of the same kind.
+supertypes:
+  - "[[class_of_organization_component]]"
+  - "[[kind_of_socially_constructed_object]]"
+  - "[[kind_of_system_component]]"
+subtypes:
+  - "[[kind_of_position]]"
+category: kind
+aliases:
+  - Kind of Organization Component
+tags:
+  - Kind
+---
+
 # Kind of Organization Component
 
 > A [`class_of_organization_component`][class_of_organization_component] that is also a [`kind_of_system_component`][kind_of_system_component] whose members are all of the same kind.

@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_intentionally_constructed_object
+name: kind_of_intentionally_constructed_object
+description: A [[class_of_intentionally_constructed_object]] that is also a [[kind_of_individual]] where each `member_of` a `kind_of_intentionally_constructed_object` is of the same kind.
+supertypes:
+  - "[[class_of_intentionally_constructed_object]]"
+  - "[[kind_of_individual]]"
+subtypes:
+  - "[[kind_of_functional_object]]"
+  - "[[kind_of_socially_constructed_object]]"
+category: kind
+aliases:
+  - Kind of Intentionally Constructed Object
+tags:
+  - Kind
+---
+
 # Kind of Intentionally Constructed Object
 
 > A [`class_of_intentionally_constructed_object`][class_of_intentionally_constructed_object] that is also a [`kind_of_individual`][kind_of_individual] where each `member_of` a `kind_of_intentionally_constructed_object` is of the same kind.

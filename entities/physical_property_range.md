@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#physical_property_range
+name: physical_property_range
+description: A [[class_of_state]] where each member of the set is a member of a [[physical_property]] within the range.
+supertypes:
+  - "[[class_of_state]]"
+subtypes:
+  - "[[physical_quantity_range]]"
+ranges_over: "[[physical_property]]"
+category: entity
+aliases:
+  - Physical Property Range
+---
+
 # Physical Property Range
 
 > A [`class_of_state`][class_of_state] where each member of the set is a member of a [`physical_property`][physical_property] within the range.

@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#requirement
+name: requirement
+description: A [[spatio_temporal_extent]] that is `part_of_plan` at least one [[plan]] and is `defined_by` exactly one [[requirement_specification]].
+supertypes:
+  - "[[spatio_temporal_extent]]"
+defined_by: "[[requirement_specification]]"
+part_of_plan: "[[plan]]"
+category: entity
+aliases:
+  - Requirement
+---
+
 # Requirement
 
 > A [`spatio_temporal_extent`][spatio_temporal_extent] that is `part_of_plan` at least one [`plan`][plan] and is `defined_by` exactly one [`requirement_specification`][requirement_specification].

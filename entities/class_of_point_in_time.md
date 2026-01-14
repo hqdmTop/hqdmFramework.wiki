@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_point_in_time
+name: class_of_point_in_time
+description: A [[class_of_event]] that is [[point_in_time]] or any of its subsets.
+supertypes:
+  - "[[class_of_event]]"
+category: class
+aliases:
+  - Class of Point in Time
+tags:
+  - Class
+---
+
 # Class of Point in Time
 
 > A [`class_of_event`][class_of_event] that is [`point_in_time`][point_in_time] or any of its subsets.

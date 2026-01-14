@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#acceptance_of_offer
+name: acceptance_of_offer
+description: A [[socially_constructed_activity]] that is the acceptance of an [[offer]] as `part_of` an [[agree_contract]].
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[acceptance_of_offer_for_goods]]"
+references: "[[offer]]"
+part_of: "[[agree_contract]]"
+category: entity
+aliases:
+  - Acceptance of Offer
+---
+
 # Acceptance of Offer
 
 > A [`socially_constructed_activity`][socially_constructed_activity] that is the acceptance of an [`offer`][offer] as `part_of` an [`agree_contract`][agree_contract].

@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_sign
+name: class_of_state_of_sign
+description: A [[class_of_state_of_socially_constructed_object]] that is [[state_of_sign]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_socially_constructed_object]]"
+subtypes:
+  - "[[class_of_sign]]"
+category: class
+aliases:
+  - Class of State of Sign
+tags:
+  - Class
+---
+
 # Class of State of Sign
 
 > A [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is [`state_of_sign`][state_of_sign] or any of its subsets.

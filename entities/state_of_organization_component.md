@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_organization_component
+name: state_of_organization_component
+description: A [[state_of_system_component]] that is also a [[state_of_socially_constructed_object]] that is a `temporal_part_of` an [[organization_component]].
+supertypes:
+  - "[[state_of_socially_constructed_object]]"
+  - "[[state_of_system_component]]"
+subtypes:
+  - "[[organization_component]]"
+  - "[[state_of_position]]"
+temporal_part_of: "[[organization_component]]"
+member_of: "[[class_of_state_of_organization_component]]"
+category: state
+aliases:
+  - State of Organization Component
+tags:
+  - State
+---
+
 # State of Organization Component
 
 > A [`state_of_system_component`][state_of_system_component] that is also a [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is a `temporal_part_of` an [`organization_component`][organization_component].

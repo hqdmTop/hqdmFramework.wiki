@@ -1,3 +1,26 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#activity
+name: activity
+description: An [[individual]] that consists of its participants and causes some [[event]].
+supertypes:
+  - "[[individual]]"
+  - "[[state_of_activity]]"
+subtypes:
+  - "[[socially_constructed_activity]]"
+references: "[[thing]]"
+determines: "[[thing]]"
+causes: "[[event]]"
+member_of: "[[class_of_activity]]"
+part_of: "[[activity]]"
+member_of_kind: "[[kind_of_activity]]"
+consists_of: "[[activity]]"
+consists_of_participant: "[[participant]]"
+category: entity
+aliases:
+  - Activity
+---
+
 # Activity
 
 > An [`individual`][individual] that consists of its participants and causes some [`event`][event].

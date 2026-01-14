@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_position
+name: state_of_position
+description: A [[state_of_organization_component]] that is a [[position]] or a `temporal_part_of` a [[position]].
+supertypes:
+  - "[[state_of_organization_component]]"
+subtypes:
+  - "[[person_in_position]]"
+  - "[[position]]"
+temporal_part_of: "[[position]]"
+member_of: "[[class_of_state_of_position]]"
+category: state
+aliases:
+  - State of Position
+tags:
+  - State
+---
+
 # State of Position
 
 > A [`state_of_organization_component`][state_of_organization_component] that is a [`position`][position] or a `temporal_part_of` a [`position`][position].

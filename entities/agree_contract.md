@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#agree_contract
+name: agree_contract
+description: A [[reaching_agreement]] that consists of an [[offer]] of some thing in exchange for some consideration, and an [[acceptance_of_offer]].
+supertypes:
+  - "[[reaching_agreement]]"
+subtypes:
+  - "[[offer_and_acceptance_for_goods]]"
+member_of: "[[class_of_agree_contract]]"
+part_of: "[[contract_process]]"
+consists_of_: "[[offer]]"
+consists_of: "[[acceptance_of_offer]]"
+category: entity
+aliases:
+  - Agree Contract
+---
+
 # Agree Contract
 
 > A [`reaching_agreement`][reaching_agreement] that consists of an [`offer`][offer] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][acceptance_of_offer].

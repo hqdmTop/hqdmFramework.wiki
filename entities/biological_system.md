@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#biological_system
+name: biological_system
+description: Any system that is also an [[ordinary_biological_object]] and a [[state_of_biological_system]].
+supertypes:
+  - "[[ordinary_biological_object]]"
+  - "[[state_of_biological_system]]"
+subtypes:
+  - "[[person]]"
+member_of: "[[class_of_biological_system]]"
+natural_role: "[[role]]"
+member_of_kind: "[[kind_of_biological_system]]"
+category: entity
+aliases:
+  - Biological System
+---
+
 # Biological System
 
 > Any system that is also an [`ordinary_biological_object`][ordinary_biological_object] and a [`state_of_biological_system`][state_of_biological_system].

@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_intentionally_constructed_object
+name: state_of_intentionally_constructed_object
+description: A [[state]] that is an [[intentionally_constructed_object]] or a `temporal_part_of` an [[intentionally_constructed_object]].
+supertypes:
+  - "[[state]]"
+subtypes:
+  - "[[intentionally_constructed_object]]"
+  - "[[state_of_functional_object]]"
+  - "[[state_of_socially_constructed_object]]"
+temporal_part_of: "[[intentionally_constructed_object]]"
+member_of: "[[class_of_state_of_intentionally_constructed_object]]"
+category: state
+aliases:
+  - State of Intentionally Constructed Object
+tags:
+  - State
+---
+
 # State of Intentionally Constructed Object
 
 > A [`state`][state] that is an [`intentionally_constructed_object`][intentionally_constructed_object] or a `temporal_part_of` an [`intentionally_constructed_object`][intentionally_constructed_object].

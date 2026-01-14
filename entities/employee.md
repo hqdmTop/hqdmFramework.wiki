@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#employee
+name: employee
+description: A [[state_of_person]] that is a `participant_in` an [[employment]].
+supertypes:
+  - "[[state_of_person]]"
+participant_in: "[[employment]]"
+category: entity
+aliases:
+  - Employee
+---
+
 # Employee
 
 > A [`state_of_person`][state_of_person] that is a `participant_in` an [`employment`][employment].

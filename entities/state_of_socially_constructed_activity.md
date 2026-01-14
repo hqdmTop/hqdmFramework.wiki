@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_socially_constructed_activity
+name: state_of_socially_constructed_activity
+description: Any [[state_of_socially_constructed_object]] that is also a [[state_of_activity]].
+supertypes:
+  - "[[state_of_activity]]"
+  - "[[state_of_socially_constructed_object]]"
+category: state
+aliases:
+  - State of Socially Constructed Activity
+tags:
+  - State
+---
+
 # State of Socially Constructed Activity
 
 > Any [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is also a [`state_of_activity`][state_of_activity].

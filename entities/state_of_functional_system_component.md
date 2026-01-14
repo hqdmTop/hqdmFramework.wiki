@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_functional_system_component
+name: state_of_functional_system_component
+description: A [[state_of_functional_object]] that is a [[system_component]] or a `temporal_part_of` a [[system_component]].
+supertypes:
+  - "[[state_of_functional_object]]"
+  - "[[state_of_system_component]]"
+subtypes:
+  - "[[functional_system_component]]"
+  - "[[installed_functional_system_component]]"
+temporal_part_of: "[[functional_system_component]]"
+member_of: "[[class_of_state_of_functional_system_component]]"
+category: state
+aliases:
+  - State of Functional System Component
+tags:
+  - State
+---
+
 # State of Functional System Component
 
 > A [`state_of_functional_object`][state_of_functional_object] and [`state_of_system_component`][state_of_system_component] that is a [`functional_system_component`][functional_system_component] or a `temporal_part_of` a [`functional_system_component`][functional_system_component].

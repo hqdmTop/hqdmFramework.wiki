@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#event
+name: event
+description: A [[spatio_temporal_extent]] that has zero temporal thickness and may bound some [[spatio_temporal_extent]].
+supertypes:
+  - "[[spatio_temporal_extent]]"
+subtypes:
+  - "[[beginning_of_ownership]]"
+  - "[[ending_of_ownership]]"
+  - "[[point_in_time]]"
+member_of: "[[class_of_event]]"
+category: entity
+aliases:
+  - Event
+---
+
 # Event
 
 > A [`spatio_temporal_extent`][spatio_temporal_extent] that has zero temporal thickness and may bound some [`spatio_temporal_extent`][spatio_temporal_extent].

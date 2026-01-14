@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#contract_execution
+name: contract_execution
+description: An [[agreement_execution]] that is the provision of some thing in exchange for some consideration.
+supertypes:
+  - "[[agreement_execution]]"
+subtypes:
+  - "[[exchange_of_goods_and_money]]"
+member_of: "[[class_of_contract_execution]]"
+part_of: "[[contract_process]]"
+category: entity
+aliases:
+  - Contract Execution
+---
+
 # Contract Execution
 
 > An [`agreement_execution`][agreement_execution] that is the provision of some thing in exchange for some consideration.

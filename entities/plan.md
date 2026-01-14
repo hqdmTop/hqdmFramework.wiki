@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#plan
+name: plan
+description: A [[possible_world]] that some party would like to bring about.
+supertypes:
+  - "[[possible_world]]"
+category: entity
+aliases:
+  - Plan
+---
+
 # Plan
 
 > A [`possible_world`][possible_world] that some party would like to bring about.

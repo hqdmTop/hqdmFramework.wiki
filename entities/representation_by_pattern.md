@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#representation_by_pattern
+name: representation_by_pattern
+description: A [[class_of_representation]] where the [[sign]] in all the members are members of the [[pattern]] specified.
+supertypes:
+  - "[[class_of_representation]]"
+subtypes:
+  - "[[definition]]"
+  - "[[description]]"
+  - "[[identification]]"
+represented: "[[thing]]"
+consists_of_by_class: "[[pattern]]"
+consists_of_in_members: "[[recognizing_language_community]]"
+category: entity
+aliases:
+  - Representation by Pattern
+---
+
 # Representation by Pattern
 
 > A [`class_of_representation`][class_of_representation] where the [`sign`][sign] in all the members are members of the [`pattern`][pattern] specified.

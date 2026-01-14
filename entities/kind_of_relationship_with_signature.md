@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_relationship_with_signature
+name: kind_of_relationship_with_signature
+description: A [[class_of_relationship]] that is a subset of [[defined_relationship]] type where the classifications involved in each [[defined_relationship]] have as classifiers the roles specified by the `kind_of_relationship_with_signature`.
+supertypes:
+  - "[[class_of_relationship]]"
+subtypes:
+  - "[[kind_of_relationship_with_restriction]]"
+roles: "[[class]]"
+category: kind
+aliases:
+  - Kind of Relationship with Signature
+tags:
+  - Kind
+---
+
 # Kind of Relationship with Signature
 
 > A [`class_of_relationship`][class_of_relationship] that is a subset of [`defined_relationship`][defined_relationship] type where the classifications involved in each [`defined_relationship`][defined_relationship] have as classifiers the roles specified by the `kind_of_relationship_with_signature`.

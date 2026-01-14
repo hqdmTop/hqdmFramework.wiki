@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#transferor
+name: transferor
+description: A [[state_of_party]] that is also a [[participant]] that is a `temporal_part_of` an [[owner]] that is a `participant_in` one or more [[transfer_of_ownership]].
+supertypes:
+  - "[[participant]]"
+  - "[[state_of_party]]"
+temporal_part_of: "[[owner]]"
+participant_in: "[[transfer_of_ownership]]"
+category: entity
+aliases:
+  - Transferor
+---
+
 # Transferor
 
 > A [`state_of_party`][state_of_party] that is also a [`participant`][participant] that is a `temporal_part_of` an [`owner`][owner] that is a `participant_in` one or more [`transfer_of_ownership`][transfer_of_ownership].

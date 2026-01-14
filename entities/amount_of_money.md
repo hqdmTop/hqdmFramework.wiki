@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#amount_of_money
+name: amount_of_money
+description: A [[state_of_amount_of_money]], that is also a [[socially_constructed_object]], and a [[physical_object]] that is intended and accepted for use as a means of exchange.
+supertypes:
+  - "[[physical_object]]"
+  - "[[socially_constructed_object]]"
+  - "[[state_of_amount_of_money]]"
+member_of: "[[class_of_amount_of_money]]"
+member_of_currency: "[[currency]]"
+category: entity
+aliases:
+  - Amount of Money
+---
+
 # Amount of Money
 
 > A [`state_of_amount_of_money`][state_of_amount_of_money], that is also a [`socially_constructed_object`][socially_constructed_object], and a [`physical_object`][physical_object] that is intended and accepted for use as a means of exchange.

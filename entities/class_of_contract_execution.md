@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_contract_execution
+name: class_of_contract_execution
+description: A [[class_of_agreement_execution]] that is [[contract_execution]] or any of its subsets.
+supertypes:
+  - "[[class_of_agreement_execution]]"
+part_of_by_class: "[[class_of_contract_process]]"
+category: class
+aliases:
+  - Class of Contract Execution
+tags:
+  - Class
+---
+
 # Class of Contract Execution
 
 > A [`class_of_agreement_execution`][class_of_agreement_execution] that is [`contract_execution`][contract_execution] or any of its subsets.

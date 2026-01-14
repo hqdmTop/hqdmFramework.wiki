@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_system
+name: class_of_system
+description: A [[class_of_state_of_system]] that is also a [[class_of_ordinary_physical_object]] that is [[system]] or any of its subsets.
+supertypes:
+  - "[[class_of_ordinary_physical_object]]"
+  - "[[class_of_state_of_system]]"
+subtypes:
+  - "[[class_of_biological_system]]"
+  - "[[class_of_functional_system]]"
+  - "[[class_of_party]]"
+  - "[[kind_of_system]]"
+category: class
+aliases:
+  - Class of System
+tags:
+  - Class
+---
+
 # Class of System
 
 > A [`class_of_state_of_system`][class_of_state_of_system] that is also a [`class_of_ordinary_physical_object`][class_of_ordinary_physical_object] that is [`system`][system] or any of its subsets.

@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_functional_object
+name: kind_of_functional_object
+description: A [[class_of_functional_object]], that is also a [[kind_of_physical_object]], and a [[kind_of_intentionally_constructed_object]] where each `member_of` a [[kind_of_functional_object]] is of the same kind.
+supertypes:
+  - "[[class_of_functional_object]]"
+  - "[[kind_of_intentionally_constructed_object]]"
+  - "[[kind_of_physical_object]]"
+subtypes:
+  - "[[kind_of_ordinary_functional_object]]"
+intended_role_by_class: "[[role]]"
+category: kind
+aliases:
+  - Kind of Functional Object
+tags:
+  - Kind
+---
+
 # Kind of Functional Object
 
 > A [`class_of_functional_object`][class_of_functional_object], that is also a [`kind_of_physical_object`][kind_of_physical_object], and a [`kind_of_intentionally_constructed_object`][kind_of_intentionally_constructed_object] where each `member_of` a [`kind_of_functional_object`][kind_of_functional_object] is of the same kind.

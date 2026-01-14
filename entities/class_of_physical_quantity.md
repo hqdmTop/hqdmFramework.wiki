@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_physical_quantity
+name: class_of_physical_quantity
+description: A [[class_of_physical_property]] that is [[physical_quantity]] or any of its subsets.
+supertypes:
+  - "[[class_of_physical_property]]"
+subtypes:
+  - "[[kind_of_physical_quantity]]"
+category: class
+aliases:
+  - Class of Physical Quantity
+tags:
+  - Class
+---
+
 # Class of Physical Quantity
 
 > A [`class_of_physical_property`][class_of_physical_property] that is [`physical_quantity`][physical_quantity] or any of its subsets.

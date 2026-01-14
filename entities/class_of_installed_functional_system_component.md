@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_installed_functional_system_component
+name: class_of_installed_functional_system_component
+description: A [[class_of_state_of_functional_system_component]] that is also a [[class_of_installed_object]] that is [[installed_functional_system_component]] and any of its subsets.
+supertypes:
+  - "[[class_of_installed_object]]"
+  - "[[class_of_state_of_functional_system_component]]"
+category: class
+aliases:
+  - Class of Installed Functional System Component
+tags:
+  - Class
+---
+
 # Class of Installed Functional System Component
 
 > A [`class_of_state_of_functional_system_component`][class_of_state_of_functional_system_component] that is also a [`class_of_installed_object`][class_of_installed_object] that is [`installed_functional_system_component`][installed_functional_system_component] and any of its subsets.

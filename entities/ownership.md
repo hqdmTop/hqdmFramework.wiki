@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#ownership
+name: ownership
+description: An [[association]] that consists_of an [[owner]] and an [[asset]] where the [[owner]] owns the [[asset]].
+supertypes:
+  - "[[association]]"
+ending: "[[ending_of_ownership]]"
+beginning: "[[beginning_of_ownership]]"
+consists_of_participant: "[[owner]]"
+consists_of_participant_: "[[asset]]"
+category: entity
+aliases:
+  - Ownership
+---
+
 # Ownership
 
 > An [`association`][association] that `consists_of` an [`owner`][owner] and an [`asset`][asset] where the [`owner`][owner] owns the [`asset`][asset].

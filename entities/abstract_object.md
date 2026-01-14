@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#abstract_object
+name: abstract_object
+description: A [[thing]] that does not exist in space or time.
+supertypes:
+  - "[[thing]]"
+subtypes:
+  - "[[class]]"
+  - "[[relationship]]"
+category: entity
+aliases:
+  - Abstract Object
+---
+
 # Abstract Object
 
 > A [`thing`][thing] that does not exist in space or time.

@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_individual
+name: class_of_individual
+description: A [[class_of_state]] that is [[individual]] or any of its subsets.
+supertypes:
+  - "[[class_of_state]]"
+subtypes:
+  - "[[class_of_activity]]"
+  - "[[class_of_association]]"
+  - "[[class_of_intentionally_constructed_object]]"
+  - "[[class_of_physical_object]]"
+  - "[[class_of_possible_world]]"
+  - "[[kind_of_individual]]"
+category: class
+aliases:
+  - Class of Individual
+tags:
+  - Class
+---
+
 # Class of Individual
 
 > A [`class_of_state`][class_of_state] that is [`individual`][individual] or any of its subsets.

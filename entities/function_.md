@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#function_
+name: function_
+description: A one-to-many [[relationship]].
+supertypes:
+  - "[[relationship]]"
+subtypes:
+  - "[[scale]]"
+  - "[[unit_of_measure]]"
+category: entity
+aliases:
+  - Function
+---
+
 # Function
 
 > A one-to-many [`relationship`][relationship].

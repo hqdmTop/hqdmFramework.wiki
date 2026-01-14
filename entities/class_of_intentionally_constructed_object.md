@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_intentionally_constructed_object
+name: class_of_intentionally_constructed_object
+description: A [[class_of_individual]] that is also a [[class_of_state_of_intentionally_constructed_object]] that is [[intentionally_constructed_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_individual]]"
+  - "[[class_of_state_of_intentionally_constructed_object]]"
+subtypes:
+  - "[[class_of_functional_object]]"
+  - "[[class_of_socially_constructed_object]]"
+  - "[[kind_of_intentionally_constructed_object]]"
+category: class
+aliases:
+  - Class of Intentionally Constructed Object
+tags:
+  - Class
+---
+
 # Class of Intentionally Constructed Object
 
 > A [`class_of_individual`][class_of_individual] that is also a [`class_of_state_of_intentionally_constructed_object`][class_of_state_of_intentionally_constructed_object] that is [`intentionally_constructed_object`][intentionally_constructed_object] or any of its subsets.

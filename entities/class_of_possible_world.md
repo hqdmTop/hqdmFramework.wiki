@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_possible_world
+name: class_of_possible_world
+description: A [[class_of_individual]] that is also a [[class_of_period_of_time]] that is [[possible_world]] or any of its subsets.
+supertypes:
+  - "[[class_of_individual]]"
+  - "[[class_of_period_of_time]]"
+category: class
+aliases:
+  - Class of Possible World
+tags:
+  - Class
+---
+
 # Class of Possible World
 
 > A [`class_of_individual`][class_of_individual] that is also a [`class_of_period_of_time`][class_of_period_of_time] that is [`possible_world`][possible_world] or any of its subsets.

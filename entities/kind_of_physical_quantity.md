@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_physical_quantity
+name: kind_of_physical_quantity
+description: A [[class_of_physical_quantity]] that is also a [[kind_of_physical_property]] such that each `member_of` the same `kind_of_physical_quantity` is comparable to the others.
+supertypes:
+  - "[[class_of_physical_quantity]]"
+  - "[[kind_of_physical_property]]"
+category: kind
+aliases:
+  - Kind of Physical Quantity
+tags:
+  - Kind
+---
+
 # Kind of Physical Quantity
 
 > A [`class_of_physical_quantity`][class_of_physical_quantity] that is also a [`kind_of_physical_property`][kind_of_physical_property] such that each `member_of` the same `kind_of_physical_quantity` is comparable to the others.

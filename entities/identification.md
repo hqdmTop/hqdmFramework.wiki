@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#identification
+name: identification
+description: A [[representation_by_pattern]] that is a surrogate for the [[thing]] represented.
+supertypes:
+  - "[[representation_by_pattern]]"
+subtypes:
+  - "[[identification_of_physical_quantity]]"
+category: entity
+aliases:
+  - Identification
+---
+
 # Identification
 
 > A [`representation_by_pattern`][representation_by_pattern] that is a surrogate for the [`thing`][thing] represented.

@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_representation
+name: class_of_representation
+description: A [[class_of_association]] that is [[representation_by_sign]] or any of its subsets.
+supertypes:
+  - "[[class_of_association]]"
+subtypes:
+  - "[[representation_by_pattern]]"
+category: class
+aliases:
+  - Class of Representation
+tags:
+  - Class
+---
+
 # Class of Representation
 
 > A [`class_of_association`][class_of_association] that is [`representation_by_sign`][representation_by_sign] or any of its subsets

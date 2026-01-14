@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_organization
+name: kind_of_organization
+description: A [[class_of_organization]], that is also a [[kind_of_party]], and a [[kind_of_socially_constructed_object]] whose members are all of the same kind.
+supertypes:
+  - "[[class_of_organization]]"
+  - "[[kind_of_party]]"
+  - "[[kind_of_socially_constructed_object]]"
+category: kind
+aliases:
+  - Kind of Organization
+tags:
+  - Kind
+---
+
 # Kind of Organization
 
 > A [`class_of_organization`][class_of_organization], that is also a [`kind_of_party`][kind_of_party], and a [`kind_of_socially_constructed_object`][kind_of_socially_constructed_object] whose members are all of the same kind.

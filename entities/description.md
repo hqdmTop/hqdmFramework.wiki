@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#description
+name: description
+description: A [[representation_by_pattern]] that describes some [[thing]].
+supertypes:
+  - "[[representation_by_pattern]]"
+category: entity
+aliases:
+  - Description
+---
+
 # Description
 
 > A [`representation_by_pattern`][representation_by_pattern] that describes some [`thing`][thing].

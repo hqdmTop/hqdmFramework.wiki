@@ -1,3 +1,25 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_physical_object
+name: class_of_state_of_physical_object
+description: A [[class_of_state]] that is [[state_of_physical_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_state]]"
+subtypes:
+  - "[[class_of_participant]]"
+  - "[[class_of_physical_object]]"
+  - "[[class_of_state_of_amount_of_money]]"
+  - "[[class_of_state_of_biological_object]]"
+  - "[[class_of_state_of_functional_object]]"
+  - "[[class_of_state_of_ordinary_physical_object]]"
+  - "[[class_of_state_of_system_component]]"
+category: class
+aliases:
+  - Class of State of Physical Object
+tags:
+  - Class
+---
+
 # Class of State of Physical Object
 
 > A [`class_of_state`][class_of_state] that is [`state_of_physical_object`][state_of_physical_object] or any of its subsets.

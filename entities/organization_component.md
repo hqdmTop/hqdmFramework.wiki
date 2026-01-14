@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#organization_component
+name: organization_component
+description: A [[state_of_organization_component]], [[system_component]], and [[socially_constructed_object]] that is a `component_of` an [[organization]] that can be completely replaced without losing its identity.
+supertypes:
+  - "[[socially_constructed_object]]"
+  - "[[state_of_organization_component]]"
+  - "[[system_component]]"
+subtypes:
+  - "[[position]]"
+component_of: "[[organization]]"
+member_of: "[[class_of_organization_component]]"
+member_of_kind: "[[kind_of_organization_component]]"
+category: entity
+aliases:
+  - Organization Component
+---
+
 # Organization Component
 
 > A [`state_of_organization_component`][state_of_organization_component], [`system_component`][system_component], and [`socially_constructed_object`][socially_constructed_object] that is a `component_of` an [`organization`][organization] that can be completely replaced without losing its identity.

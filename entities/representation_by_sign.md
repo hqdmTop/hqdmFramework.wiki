@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#representation_by_sign
+name: representation_by_sign
+description: An [[association]] of a [[sign]] and a [[recognizing_language_community]] that recognizes the [[sign]] as representing some [[thing]].
+supertypes:
+  - "[[association]]"
+represented: "[[thing]]"
+member_of: "[[class_of_representation]]"
+member_of_: "[[representation_by_pattern]]"
+consists_of_: "[[recognizing_language_community]]"
+consists_of: "[[sign]]"
+category: entity
+aliases:
+  - Representation by Sign
+---
+
 # Representation by Sign
 
 > An [`association`][association] of a [`sign`][sign] and a [`recognizing_language_community`][recognizing_language_community] that recognizes the [`sign`][sign] as representing some [`thing`][thing].

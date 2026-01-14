@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_system_component
+name: class_of_state_of_system_component
+description: A [[class_of_state_of_physical_object]] that is [[state_of_system_component]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_physical_object]]"
+subtypes:
+  - "[[class_of_installed_functional_system_component]]"
+  - "[[class_of_installed_object]]"
+  - "[[class_of_state_of_biological_system_component]]"
+  - "[[class_of_state_of_organization_component]]"
+  - "[[class_of_system_component]]"
+category: class
+aliases:
+  - Class of State of System Component
+tags:
+  - Class
+---
+
 # Class of State of System Component
 
 > A [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`state_of_system_component`][state_of_system_component] or any of its subsets.

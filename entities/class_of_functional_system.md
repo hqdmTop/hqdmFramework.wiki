@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_functional_system
+name: class_of_functional_system
+description: A [[class_of_state_of_functional_system]], that is also a [[class_of_ordinary_functional_object]], and a [[class_of_system]] that is [[functional_system]] or any of its subsets.
+supertypes:
+  - "[[class_of_ordinary_functional_object]]"
+  - "[[class_of_state_of_functional_system]]"
+  - "[[class_of_system]]"
+subtypes:
+  - "[[kind_of_functional_system]]"
+category: class
+aliases:
+  - Class of Functional System
+tags:
+  - Class
+---
+
 # Class of Functional System
 
 > A [`class_of_state_of_functional_system`][class_of_state_of_functional_system], that is also a [`class_of_ordinary_functional_object`][class_of_ordinary_functional_object], and a [`class_of_system`][class_of_system] that is [`functional_system`][functional_system] or any of its subsets.

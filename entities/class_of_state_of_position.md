@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_position
+name: class_of_state_of_position
+description: A [[class_of_state_of_organization_component]] that is [[state_of_position]] and any of its subsets.
+supertypes:
+  - "[[class_of_state_of_organization_component]]"
+subtypes:
+  - "[[class_of_person_in_position]]"
+  - "[[class_of_position]]"
+category: class
+aliases:
+  - Class of State of Position
+tags:
+  - Class
+---
+
 # Class of State of Position
 
 > A [`class_of_state_of_organization_component`][class_of_state_of_organization_component] that is [`state_of_position`][state_of_position] and any of its subsets.

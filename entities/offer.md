@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#offer
+name: offer
+description: A [[socially_constructed_activity]] that proposes an exchange of some thing for some consideration.
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[offer_for_goods]]"
+member_of: "[[class_of_offer]]"
+part_of: "[[agree_contract]]"
+category: entity
+aliases:
+  - Offer
+---
+
 # Offer
 
 > A [`socially_constructed_activity`][socially_constructed_activity] that proposes an exchange of some thing for some consideration.

@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#transfer_of_ownership_of_money
+name: transfer_of_ownership_of_money
+description: A [[transfer_of_ownership]] where the [[asset]] is a [[money_asset]].
+supertypes:
+  - "[[transfer_of_ownership]]"
+references: "[[money_asset]]"
+part_of: "[[exchange_of_goods_and_money]]"
+category: entity
+aliases:
+  - Transfer of Ownership of Money
+---
+
 # Transfer of Ownership of Money
 
 > A [`transfer_of_ownership`][transfer_of_ownership] where the [`asset`][asset] is a [`money_asset`][money_asset].

@@ -1,3 +1,28 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_party
+name: state_of_party
+description: A [[state_of_system]] that is a party or a `temporal_part_of` a [[party]].
+supertypes:
+  - "[[state_of_system]]"
+subtypes:
+  - "[[employer]]"
+  - "[[owner]]"
+  - "[[party]]"
+  - "[[state_of_organization]]"
+  - "[[state_of_person]]"
+  - "[[transferee]]"
+  - "[[transferor]]"
+temporal_part_of: "[[party]]"
+member_of: "[[class_of_state_of_party]]"
+category: state
+aliases:
+  - State of Party
+tags:
+  - Abstract
+  - State
+---
+
 # State of Party
 
 > A [`state_of_system`][state_of_system] that is a party or a `temporal_part_of` a [`party`][party].

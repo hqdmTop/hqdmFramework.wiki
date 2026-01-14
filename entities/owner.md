@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#owner
+name: owner
+description: A [[state_of_party]] that is also a [[participant]] that is a `participant_in` an [[ownership]].
+supertypes:
+  - "[[participant]]"
+  - "[[state_of_party]]"
+participant_in: "[[ownership]]"
+category: entity
+aliases:
+  - Owner
+---
+
 # Owner
 
 > A [`state_of_party`][state_of_party] that is also a [`participant`][participant] that is a `participant_in` an [`ownership`][ownership].

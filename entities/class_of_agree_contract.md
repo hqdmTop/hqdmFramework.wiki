@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_agree_contract
+name: class_of_agree_contract
+description: A [[class_of_reaching_agreement]] that is [[agree_contract]] or any of its subsets.
+supertypes:
+  - "[[class_of_reaching_agreement]]"
+part_of_by_class: "[[class_of_contract_process]]"
+category: class
+aliases:
+  - Class of Agree Contract
+tags:
+  - Class
+---
+
 # Class of Agree Contract
 
 > A [`class_of_reaching_agreement`][class_of_reaching_agreement] that is [`agree_contract`][agree_contract] or any of its subsets.

@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#employment
+name: employment
+description: An [[association]] that consists of an [[employer]] and an [[employee]] where the [[employer]] pays the [[employee]] to work for them.
+supertypes:
+  - "[[association]]"
+consists_of_participant: "[[employer]]"
+consists_of_participant_: "[[employee]]"
+category: entity
+aliases:
+  - Employment
+---
+
 # Employment
 
 > An [`association`][association] that consists of an [`employer`][employer] and an [`employee`][employee] where the [`employer`][employer] pays the [`employee`][employee] to work for them.

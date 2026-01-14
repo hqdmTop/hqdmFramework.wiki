@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#requirement_specification
+name: requirement_specification
+description: A [[class_of_spatio_temporal_extent]] that is the intersection_of one or more [[class_of_state]].
+supertypes:
+  - "[[class_of_spatio_temporal_extent]]"
+intersection_of: "[[class_of_state]]"
+category: entity
+aliases:
+  - Requirement Specification
+---
+
 # Requirement Specification
 
 > A [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] that is the `intersection_of` one or more [`class_of_state`][class_of_state].

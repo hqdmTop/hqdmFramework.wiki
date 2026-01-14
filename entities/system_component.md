@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#system_component
+name: system_component
+description: A [[physical_object]] that is a `component_of` a [[system]] and that can be completely replaced without losing identity.
+supertypes:
+  - "[[physical_object]]"
+  - "[[state_of_system_component]]"
+subtypes:
+  - "[[biological_system_component]]"
+  - "[[functional_system_component]]"
+  - "[[organization_component]]"
+component_of: "[[system]]"
+member_of: "[[class_of_system_component]]"
+category: entity
+aliases:
+  - System Component
+---
+
 # System Component
 
 > A [`physical_object`][physical_object] that is a `component_of` a [`system`][system] and that can be completely replaced without losing identity.

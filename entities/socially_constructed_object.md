@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#socially_constructed_object
+name: socially_constructed_object
+description: An [[intentionally_constructed_object]] that is necessarily constructed by agreement or at least acquiescence of many people.
+supertypes:
+  - "[[intentionally_constructed_object]]"
+  - "[[state_of_socially_constructed_object]]"
+subtypes:
+  - "[[amount_of_money]]"
+  - "[[organization_component]]"
+  - "[[organization]]"
+  - "[[sign]]"
+  - "[[socially_constructed_activity]]"
+member_of: "[[class_of_socially_constructed_object]]"
+member_of_kind: "[[kind_of_socially_constructed_object]]"
+category: entity
+aliases:
+  - Socially Constructed Object
+---
+
 # Socially Constructed Object
 
 > An [`intentionally_constructed_object`][intentionally_constructed_object] that is necessarily constructed by agreement or at least acquiescence of many people.

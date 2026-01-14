@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_functional_system_component
+name: class_of_functional_system_component
+description: A [[class_of_state_of_functional_system_component]], and [[class_of_system_component]] that is [[functional_system_component]] and any of its subsets.
+supertypes:
+  - "[[class_of_state_of_functional_system_component]]"
+  - "[[class_of_system_component]]"
+subtypes:
+  - "[[kind_of_functional_system_component]]"
+category: class
+aliases:
+  - Class of Functional System Component
+tags:
+  - Class
+---
+
 # Class of Functional System Component
 
 > A [`class_of_state_of_functional_system_component`][class_of_state_of_functional_system_component], and [`class_of_system_component`][class_of_system_component] that is [`functional_system_component`][functional_system_component] and any of its subsets.

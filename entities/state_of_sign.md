@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_sign
+name: state_of_sign
+description: A [[state_of_socially_constructed_object]] that is a [[sign]] or a `temporal_part_of` a [[sign]].
+supertypes:
+  - "[[state_of_socially_constructed_object]]"
+subtypes:
+  - "[[sign]]"
+temporal_part_of: "[[sign]]"
+member_of: "[[class_of_state_of_sign]]"
+category: state
+aliases:
+  - State of Sign
+tags:
+  - State
+---
+
 # State of Sign
 
 > A [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is a [`sign`][sign] or a `temporal_part_of` a [`sign`][sign].

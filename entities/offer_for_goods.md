@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#offer_for_goods
+name: offer_for_goods
+description: An [[offer]] of an [[exchange_of_goods_and_money]].
+supertypes:
+  - "[[offer]]"
+references: "[[exchange_of_goods_and_money]]"
+part_of: "[[offer_and_acceptance_for_goods]]"
+category: entity
+aliases:
+  - Offer for Goods
+---
+
 # Offer for Goods
 
 > An [`offer`][offer] of an [`exchange_of_goods_and_money`][exchange_of_goods_and_money].

@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_association
+name: state_of_association
+description: A [[state]] that is an [[association]] or a `temporal_part_of` an [[association]].
+supertypes:
+  - "[[state]]"
+subtypes:
+  - "[[association]]"
+temporal_part_of: "[[association]]"
+member_of: "[[class_of_state_of_association]]"
+category: state
+aliases:
+  - State of Association
+tags:
+  - State
+---
+
 # State of Association
 
 > A [`state`][state] that is an [`association`][association] or a `temporal_part_of` an [`association`][association].

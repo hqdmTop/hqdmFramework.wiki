@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#physical_object
+name: physical_object
+description: An [[individual]] that consists of a distribution of matter and/or energy.
+supertypes:
+  - "[[individual]]"
+  - "[[state_of_physical_object]]"
+subtypes:
+  - "[[amount_of_money]]"
+  - "[[biological_object]]"
+  - "[[functional_object]]"
+  - "[[ordinary_physical_object]]"
+  - "[[system_component]]"
+member_of: "[[class_of_physical_object]]"
+member_of_kind: "[[kind_of_physical_object]]"
+category: entity
+aliases:
+  - Physical Object
+---
+
 # Physical Object
 
 > An [`individual`][individual] that consists of a distribution of matter and/or energy.

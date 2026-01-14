@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#language_community
+name: language_community
+description: An [[organization]] that is a group of people who share a common understanding of a set of signs.
+supertypes:
+  - "[[organization]]"
+  - "[[state_of_language_community]]"
+  - "[[state_of_organization]]"
+category: entity
+aliases:
+  - Language Community
+---
+
 # Language Community
 
 > An [`organization`][organization] that is a group of people who share a common understanding of a set of signs.

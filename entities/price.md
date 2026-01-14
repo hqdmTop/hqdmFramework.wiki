@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#price
+name: price
+description: A [[class_of_amount_of_money]] that is the `consideration_by_class` in an [[offering]].
+supertypes:
+  - "[[class_of_amount_of_money]]"
+category: entity
+aliases:
+  - Price
+---
+
 # Price
 
 > A [`class_of_amount_of_money`][class_of_amount_of_money] that is the `consideration_by_class` in an [`offering`][offering].

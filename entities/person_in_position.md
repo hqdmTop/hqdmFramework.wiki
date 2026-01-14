@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#person_in_position
+name: person_in_position
+description: A [[state_of_position]], that is also a [[state_of_person]], and an [[installed_object]] that is a [[person]] while they are in a [[position]] and also the [[position]] while it is filled by the [[person]].
+supertypes:
+  - "[[installed_object]]"
+  - "[[state_of_person]]"
+  - "[[state_of_position]]"
+member_of: "[[class_of_person_in_position]]"
+category: entity
+aliases:
+  - Person in Position
+tags:
+  - State
+---
+
 # Person in Position
 
 > A [`state_of_position`][state_of_position], that is also a [`state_of_person`][state_of_person], and an [`installed_object`][installed_object] that is a [`person`][person] while they are in a [`position`][position] and also the [`position`][position] while it is filled by the [`person`][person].

@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_event
+name: class_of_event
+description: A [[class_of_spatio_temporal_extent]] that is [[event]] or any of its possible subsets.
+supertypes:
+  - "[[class_of_spatio_temporal_extent]]"
+subtypes:
+  - "[[class_of_point_in_time]]"
+category: class
+aliases:
+  - Class of Event
+tags:
+  - Class
+---
+
 # Class of Event
 
 > A [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] that is [`event`][event] or any of its possible subsets.

@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_biological_system_component
+name: kind_of_biological_system_component
+description: A [[class_of_biological_system_component]] that is also a [[kind_of_system_component]] where all the member components play the same role in some [[biological_system]].
+supertypes:
+  - "[[class_of_biological_system_component]]"
+  - "[[kind_of_system_component]]"
+category: kind
+aliases:
+  - Kind of Biological System Component
+tags:
+  - Kind
+---
+
 # Kind of Biological System Component
 
 > A [`class_of_biological_system_component`][class_of_biological_system_component] that is also a [`kind_of_system_component`][kind_of_system_component] where all the member components play the same role in some [`biological_system`][biological_system].

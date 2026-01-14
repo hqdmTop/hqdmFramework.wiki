@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_party
+name: class_of_party
+description: A [[class_of_system]] that is [[party]] or any of its subtypes.
+supertypes:
+  - "[[class_of_state_of_party]]"
+  - "[[class_of_system]]"
+subtypes:
+  - "[[class_of_organization]]"
+  - "[[class_of_person]]"
+  - "[[kind_of_party]]"
+category: class
+aliases:
+  - Class of Party
+tags:
+  - Class
+---
+
 # Class of Party
 
 > A [`class_of_system`][class_of_system] that is [`party`][party] or any of its subtypes.

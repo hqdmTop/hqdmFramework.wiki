@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#in_place_biological_component
+name: In-Place Biological Component
+description: An [[installed_object]] that is also a [[state_of_ordinary_biological_object]] and a [[state_of_system_component]].
+supertypes:
+  - "[[installed_object]]"
+  - "[[state_of_biological_system_component]]"
+  - "[[state_of_ordinary_biological_object]]"
+  - "[[state_of_system_component]]"
+member_of: "[[class_of_in_place_biological_component]]"
+category: entity
+aliases:
+  - In-Place Biological Component
+---
+
 # In-Place Biological Component
 
 > An [`installed_object`][installed_object] that is also a [`state_of_ordinary_biological_object`][state_of_ordinary_biological_object] and a [`state_of_system_component`][state_of_system_component].

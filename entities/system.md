@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#system
+name: system
+description: An [[ordinary_physical_object]] that is an organized or connected group of [[physical_object]].
+supertypes:
+  - "[[ordinary_physical_object]]"
+  - "[[state_of_system]]"
+subtypes:
+  - "[[biological_system]]"
+  - "[[functional_system]]"
+  - "[[party]]"
+member_of: "[[class_of_system]]"
+member_of_kind: "[[kind_of_system]]"
+category: entity
+aliases:
+  - System
+---
+
 # System
 
 > An [`ordinary_physical_object`][ordinary_physical_object] that is an organized or connected group of [`physical_object`][physical_object].

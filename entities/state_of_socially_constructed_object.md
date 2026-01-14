@@ -1,3 +1,26 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_socially_constructed_object
+name: state_of_socially_constructed_object
+description: A [[state_of_intentionally_constructed_object]] that is a [[socially_constructed_object]] or a `temporal_part_of` a [[socially_constructed_object]].
+supertypes:
+  - "[[state_of_intentionally_constructed_object]]"
+subtypes:
+  - "[[socially_constructed_object]]"
+  - "[[state_of_amount_of_money]]"
+  - "[[state_of_organization_component]]"
+  - "[[state_of_organization]]"
+  - "[[state_of_sign]]"
+  - "[[state_of_socially_constructed_activity]]"
+temporal_part_of: "[[socially_constructed_object]]"
+member_of: "[[class_of_state_of_socially_constructed_object]]"
+category: state
+aliases:
+  - State of Socially Constructed Object
+tags:
+  - State
+---
+
 # State of Socially Constructed Object
 
 > A [`state_of_intentionally_constructed_object`][state_of_intentionally_constructed_object] that is a [`socially_constructed_object`][socially_constructed_object] or a `temporal_part_of` a [`socially_constructed_object`][socially_constructed_object].

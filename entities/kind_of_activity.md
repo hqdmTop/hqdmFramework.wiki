@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_activity
+name: kind_of_activity
+description: A [[class_of_activity]] all of whose members are of the same kind.
+supertypes:
+  - "[[class_of_activity]]"
+determines_by_class: "[[class]]"
+references_by_class: "[[class]]"
+causes_by_class: "[[class_of_event]]"
+consists_of_by_class: "[[role]]"
+category: kind
+aliases:
+  - Kind of Activity
+tags:
+  - Kind
+---
+
 # Kind of Activity
 
 > A [`class_of_activity`][class_of_activity] all of whose members are of the same kind.

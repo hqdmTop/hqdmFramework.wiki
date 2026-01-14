@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#ending_of_ownership
+name: ending_of_ownership
+description: An [[event]] that is the ending of an [[ownership]].
+supertypes:
+  - "[[event]]"
+category: entity
+aliases:
+  - Ending of Ownership
+---
+
 # Ending of Ownership
 
 > An [`event`][event] that is the ending of an [`ownership`][ownership].

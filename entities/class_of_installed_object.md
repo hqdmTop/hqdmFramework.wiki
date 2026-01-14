@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_installed_object
+name: class_of_installed_object
+description: A [[class_of_state_of_system_component]] that is also a [[class_of_state_of_ordinary_physical_object]] that is [[installed_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_ordinary_physical_object]]"
+  - "[[class_of_state_of_system_component]]"
+subtypes:
+  - "[[class_of_in_place_biological_component]]"
+  - "[[class_of_installed_functional_system_component]]"
+  - "[[class_of_person_in_position]]"
+category: class
+aliases:
+  - Class of Installed Object
+tags:
+  - Class
+---
+
 # Class of Installed Object
 
 > A [`class_of_state_of_system_component`][class_of_state_of_system_component] that is also a [`class_of_state_of_ordinary_physical_object`][class_of_state_of_ordinary_physical_object] that is [`installed_object`][installed_object] or any of its subsets.

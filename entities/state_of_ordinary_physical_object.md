@@ -1,3 +1,25 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_ordinary_physical_object
+name: state_of_ordinary_physical_object
+description: A [[state_of_physical_object]] that is an [[ordinary_physical_object]] or a `temporal_part_of` one.
+supertypes:
+  - "[[state_of_physical_object]]"
+subtypes:
+  - "[[installed_object]]"
+  - "[[ordinary_physical_object]]"
+  - "[[state_of_ordinary_biological_object]]"
+  - "[[state_of_ordinary_functional_object]]"
+  - "[[state_of_system]]"
+temporal_part_of: "[[ordinary_physical_object]]"
+member_of: "[[class_of_state_of_ordinary_physical_object]]"
+category: state
+aliases:
+  - State of Ordinary Physical Object
+tags:
+  - State
+---
+
 # State of Ordinary Physical Object
 
 > A [`state_of_physical_object`][state_of_physical_object] that is an [`ordinary_physical_object`][ordinary_physical_object] or a `temporal_part_of` one.

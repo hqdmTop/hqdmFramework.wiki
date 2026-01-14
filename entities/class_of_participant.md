@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_participant
+name: class_of_participant
+description: A [[class_of_state_of_physical_object]] that is [[participant]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_physical_object]]"
+subtypes:
+  - "[[role]]"
+category: class
+aliases:
+  - Class of Participant
+tags:
+  - Class
+---
+
 # Class of Participant
 
 > A [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`participant`][participant] or any of its subsets.

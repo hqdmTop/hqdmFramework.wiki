@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_reaching_agreement
+name: class_of_reaching_agreement
+description: A [[class_of_socially_constructed_activity]] that is [[reaching_agreement]] or any of its subsets.
+supertypes:
+  - "[[class_of_socially_constructed_activity]]"
+subtypes:
+  - "[[class_of_agree_contract]]"
+part_of_by_class: "[[class_of_agreement_process]]"
+category: class
+aliases:
+  - Class of Reaching Agreement
+tags:
+  - Class
+---
+
 # Class of Reaching Agreement
 
 > A [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity] that is [`reaching_agreement`][reaching_agreement] or any of its subsets.

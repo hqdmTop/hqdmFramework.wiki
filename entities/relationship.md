@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#relationship
+name: relationship
+description: An [[abstract_object]] that is what one thing has to do with one or more others.
+supertypes:
+  - "[[abstract_object]]"
+subtypes:
+  - "[[aggregation]]"
+  - "[[classification]]"
+  - "[[defined_relationship]]"
+  - "[[function_]]"
+  - "[[specialization]]"
+member_of: "[[class_of_relationship]]"
+category: entity
+aliases:
+  - Relationship
+tags:
+  - Abstract
+---
+
 # Relationship
 
 > An [`abstract_object`][abstract_object] that is what one thing has to do with one or more others.

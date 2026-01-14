@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#position
+name: position
+description: An [[organization_component]] that is also a [[state_of_position]] that may be held by a person.
+supertypes:
+  - "[[organization_component]]"
+  - "[[state_of_position]]"
+member_of: "[[class_of_position]]"
+member_of_kind: "[[kind_of_position]]"
+category: entity
+aliases:
+  - Position
+---
+
 # Position
 
 > An [`organization_component`][organization_component] that is also a [`state_of_position`][state_of_position] that may be held by a person.

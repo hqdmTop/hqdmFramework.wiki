@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#sales_product_instance
+name: sales_product_instance
+description: An [[ordinary_functional_object]] that is produced in order to be sold.
+supertypes:
+  - "[[ordinary_functional_object]]"
+  - "[[state_of_sales_product_instance]]"
+member_of: "[[class_of_sales_product_instance]]"
+category: entity
+aliases:
+  - Sales Product Instance
+---
+
 # Sales Product Instance
 
 > An [`ordinary_functional_object`][ordinary_functional_object] that is produced in order to be sold.

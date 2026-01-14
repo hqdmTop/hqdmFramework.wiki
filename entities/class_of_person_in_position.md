@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_person_in_position
+name: class_of_person_in_position
+description: A [[class_of_installed_object]] that is also a [[class_of_state_of_position]] that is [[person_in_position]] or any of its subsets.
+supertypes:
+  - "[[class_of_installed_object]]"
+  - "[[class_of_state_of_position]]"
+category: class
+aliases:
+  - Class of Person in Position
+tags:
+  - Class
+---
+
 # Class of Person in Position
 
 > A [`class_of_installed_object`][class_of_installed_object] that is also a [`class_of_state_of_position`][class_of_state_of_position] that is [`person_in_position`][person_in_position] or any of its subsets.

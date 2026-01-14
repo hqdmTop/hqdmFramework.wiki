@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_offer
+name: class_of_offer
+description: A [[class_of_socially_constructed_activity]] that is [[offer]] or any of its subsets.
+supertypes:
+  - "[[class_of_socially_constructed_activity]]"
+subtypes:
+  - "[[offering]]"
+category: class
+aliases:
+  - Class of Offer
+tags:
+  - Class
+---
+
 # Class of Offer
 
 > A [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity] that is [`offer`][offer] or any of its subsets.

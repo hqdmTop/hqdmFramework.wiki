@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_amount_of_money
+name: class_of_state_of_amount_of_money
+description: A [[class_of_state_of_socially_constructed_object]] that is also a [[class_of_state_of_physical_object]] that is [[state_of_amount_of_money]] or one of its subsets.
+supertypes:
+  - "[[class_of_state_of_physical_object]]"
+  - "[[class_of_state_of_socially_constructed_object]]"
+subtypes:
+  - "[[class_of_amount_of_money]]"
+category: class
+aliases:
+  - Class of State of Amount of Money
+tags:
+  - Class
+---
+
 # Class of State of Amount of Money
 
 > A [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is also a [`class_of_state_of_physical_object`][class_of_state_of_physical_object] that is [`state_of_amount_of_money`][state_of_amount_of_money] or one of its subsets.

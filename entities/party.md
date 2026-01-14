@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#party
+name: party
+description: A [[state_of_party]] that is also a [[system]] that is a [[person]] or an [[organization]].
+supertypes:
+  - "[[state_of_party]]"
+  - "[[system]]"
+subtypes:
+  - "[[organization]]"
+  - "[[person]]"
+category: entity
+aliases:
+  - Party
+tags:
+  - Abstract
+---
+
 # Party
 
 > A [`state_of_party`][state_of_party] that is also a [`system`][system] that is a [`person`][person] or an [`organization`][organization].

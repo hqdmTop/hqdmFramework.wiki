@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_contract_process
+name: class_of_contract_process
+description: A [[class_of_agreement_process]] that is [[contract_process]] or any of its subsets.
+supertypes:
+  - "[[class_of_agreement_process]]"
+category: class
+aliases:
+  - Class of Contract Process
+tags:
+  - Class
+---
+
 # Class of Contract Process
 
 > A [`class_of_agreement_process`][class_of_agreement_process] that is [`contract_process`][contract_process] or any of its subsets.

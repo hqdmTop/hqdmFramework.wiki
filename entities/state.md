@@ -1,3 +1,26 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state
+name: state
+description: A [[spatio_temporal_extent]] that is an [[individual]] or a `temporal_part_of` some [[individual]].
+supertypes:
+  - "[[spatio_temporal_extent]]"
+subtypes:
+  - "[[individual]]"
+  - "[[period_of_time]]"
+  - "[[state_of_activity]]"
+  - "[[state_of_association]]"
+  - "[[state_of_intentionally_constructed_object]]"
+  - "[[state_of_physical_object]]"
+temporal_part_of: "[[individual]]"
+member_of: "[[class_of_state]]"
+category: state
+aliases:
+  - State
+tags:
+  - State
+---
+
 # State
 
 > A [`spatio_temporal_extent`][spatio_temporal_extent] that is an [`individual`][individual] or a `temporal_part_of` some [`individual`][individual].

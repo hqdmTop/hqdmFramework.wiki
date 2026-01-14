@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#thing
+name: thing
+description: Anything that exists, real or imagined.
+subtypes:
+  - "[[abstract_object]]"
+  - "[[spatio_temporal_extent]]"
+member__of: "[[class]]"
+category: entity
+aliases:
+  - Thing
+---
+
 # Thing
 
 > Anything that exists, real or imagined.

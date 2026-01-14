@@ -1,3 +1,27 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_physical_object
+name: state_of_physical_object
+description: A [[state]] that is a [[physical_object]] or a `temporal_part_of` a [[physical_object]].
+supertypes:
+  - "[[state]]"
+subtypes:
+  - "[[participant]]"
+  - "[[physical_object]]"
+  - "[[state_of_amount_of_money]]"
+  - "[[state_of_biological_object]]"
+  - "[[state_of_functional_object]]"
+  - "[[state_of_ordinary_physical_object]]"
+  - "[[state_of_system_component]]"
+temporal_part_of: "[[physical_object]]"
+member_of: "[[class_of_state_of_physical_object]]"
+category: state
+aliases:
+  - State of Physical Object
+tags:
+  - State
+---
+
 # State of Physical Object
 
 > A [`state`][state] that is a [`physical_object`][physical_object] or a `temporal_part_of` a [`physical_object`][physical_object].

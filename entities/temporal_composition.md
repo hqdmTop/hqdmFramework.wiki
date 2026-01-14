@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#temporal_composition
+name: temporal_composition
+description: A [[composition]] where the part is the entire whole spatially, but part of the whole temporally.
+supertypes:
+  - "[[composition]]"
+category: entity
+aliases:
+  - Temporal Composition
+---
+
 # Temporal Composition
 
 > A [`composition`][composition] where the part is the entire whole spatially, but part of the whole temporally.

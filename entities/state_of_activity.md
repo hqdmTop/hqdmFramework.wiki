@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_activity
+name: state_of_activity
+description: A state that is an [[activity]] or a `temporal_part_of` an [[activity]].
+supertypes:
+  - "[[state]]"
+subtypes:
+  - "[[activity]]"
+  - "[[state_of_socially_constructed_activity]]"
+temporal_part_of: "[[activity]]"
+member_of: "[[class_of_state_of_activity]]"
+category: state
+aliases:
+  - State of Activity
+tags:
+  - State
+---
+
 # State of Activity
 
 > A state that is an [`activity`][activity] or a `temporal_part_of` an [`activity`][activity].

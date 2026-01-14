@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#organization
+name: organization
+description: A [[state_of_organization]], that is also a [[party]], and a [[socially_constructed_object]] that is an organized body of people.
+supertypes:
+  - "[[party]]"
+  - "[[socially_constructed_object]]"
+  - "[[state_of_organization]]"
+subtypes:
+  - "[[language_community]]"
+member_of: "[[class_of_organization]]"
+member_of_kind: "[[kind_of_organization]]"
+category: entity
+aliases:
+  - Organization
+---
+
 # Organization
 
 > A [`state_of_organization`][state_of_organization], that is also a [`party`][party], and a [`socially_constructed_object`][socially_constructed_object] that is an organized body of people.

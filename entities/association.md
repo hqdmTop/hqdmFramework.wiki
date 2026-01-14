@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#association
+name: association
+description: An [[individual]] that `consists_of` the participants that are associated, and where the participants are `part_of` the same [[period_of_time]].
+supertypes:
+  - "[[individual]]"
+  - "[[state_of_association]]"
+subtypes:
+  - "[[employment]]"
+  - "[[ownership]]"
+  - "[[representation_by_sign]]"
+category: entity
+aliases:
+  - Association
+member_of: "[[class_of_association]]"
+member_of_kind: "[[kind_of_association]]"
+consists_of_participant: "[[participant]]"
+---
+
 # Association
 
 > An [`individual`][individual] that `consists_of` the participants that are associated, and where the participants are `part_of` the same [`period_of_time`][period_of_time].

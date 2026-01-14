@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_individual
+name: kind_of_individual
+description: A [[class_of_individual]] where all the members possess attributes in common.
+supertypes:
+  - "[[class_of_individual]]"
+subtypes:
+  - "[[kind_of_intentionally_constructed_object]]"
+  - "[[kind_of_physical_object]]"
+category: kind
+aliases:
+  - Kind of Individual
+tags:
+  - Kind
+---
+
 # Kind of Individual
 
 > A [`class_of_individual`][class_of_individual] where all the members possess attributes in common.

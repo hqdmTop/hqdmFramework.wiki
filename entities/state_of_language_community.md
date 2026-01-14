@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_language_community
+name: state_of_language_community
+description: A [[state_of_organization]] that is a `temporal_part_of` a [[language_community]].
+supertypes:
+  - "[[state_of_organization]]"
+subtypes:
+  - "[[language_community]]"
+  - "[[recognizing_language_community]]"
+temporal_part_of: "[[language_community]]"
+category: state
+aliases:
+  - State of Language Community
+tags:
+  - State
+---
+
 # State of Language Community
 
 > A [`state_of_organization`][state_of_organization] that is a `temporal_part_of` a [`language_community`][language_community].

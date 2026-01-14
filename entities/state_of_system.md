@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_system
+name: state_of_system
+description: A [[state_of_ordinary_physical_object]] that is a [[system]] or a `temporal_part_of` a [[system]].
+supertypes:
+  - "[[state_of_ordinary_physical_object]]"
+subtypes:
+  - "[[state_of_biological_system]]"
+  - "[[state_of_functional_system]]"
+  - "[[state_of_party]]"
+  - "[[system]]"
+temporal_part_of: "[[system]]"
+member_of: "[[class_of_state_of_system]]"
+category: state
+aliases:
+  - State of System
+tags:
+  - State
+---
+
 # State of System
 
 > A [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object] that is a [`system`][system] or a `temporal_part_of` a [`system`][system].

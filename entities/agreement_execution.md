@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#agreement_execution
+name: agreement_execution
+description: A [[socially_constructed_activity]] where two or more parties carry out a course of action previously agreed upon.
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[contract_execution]]"
+member_of: "[[class_of_agreement_execution]]"
+part_of: "[[agreement_process]]"
+category: entity
+aliases:
+  - Agreement Execution
+---
+
 # Agreement Execution
 
 > A [`socially_constructed_activity`][socially_constructed_activity] where two or more parties carry out a course of action previously agreed upon.

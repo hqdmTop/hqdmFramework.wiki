@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#functional_system
+name: functional_system
+description: Any [[state_of_functional_system]] that is also an [[ordinary_functional_object]] and a [[system]].
+supertypes:
+  - "[[ordinary_functional_object]]"
+  - "[[state_of_functional_system]]"
+  - "[[system]]"
+member_of: "[[class_of_functional_system]]"
+member_of_kind: "[[kind_of_functional_system]]"
+category: entity
+aliases:
+  - Functional System
+---
+
 # Functional System
 
 > Any [`state_of_functional_system`][state_of_functional_system] that is also an [`ordinary_functional_object`][ordinary_functional_object] and a [`system`][system].

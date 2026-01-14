@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_biological_system_component
+name: class_of_biological_system_component
+description: A [[class_of_biological_object]], [[class_of_state_of_biological_system_component]], and [[class_of_system_component]] that is [[biological_system_component]] or any of its subsets.
+supertypes:
+  - "[[class_of_biological_object]]"
+  - "[[class_of_state_of_biological_system_component]]"
+  - "[[class_of_system_component]]"
+subtypes:
+  - "[[kind_of_biological_system_component]]"
+category: class
+aliases:
+  - Class of Biological System Component
+tags:
+  - Class
+---
+
 # Class of Biological System Component
 
 > A [`class_of_biological_object`][class_of_biological_object], [`class_of_state_of_biological_system_component`][class_of_state_of_biological_system_component], and [`class_of_system_component`][class_of_system_component] that is [`biological_system_component`][biological_system_component] or any of its subsets.

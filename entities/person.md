@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#person
+name: person
+description: A [[biological_system]] that is also a [[state_of_person]], and a [[party]] that is a human being.
+supertypes:
+  - "[[biological_system]]"
+  - "[[party]]"
+  - "[[state_of_person]]"
+member_of: "[[class_of_person]]"
+member_of_kind: "[[kind_of_person]]"
+category: entity
+aliases:
+  - Person
+---
+
 # Person
 
 > A [`biological_system`][biological_system] that is also, a [`state_of_person`][state_of_person], and a [`party`][party] that is a human being.

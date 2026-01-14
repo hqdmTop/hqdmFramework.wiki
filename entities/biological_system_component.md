@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#biological_system_component
+name: biological_system_component
+description: A [[biological_object]], [[state_of_biological_system_component]] and [[system_component]] that is any [[biological_object]] that is also a [[system_component]].
+supertypes:
+  - "[[biological_object]]"
+  - "[[state_of_biological_system_component]]"
+  - "[[system_component]]"
+component_of: "[[biological_system]]"
+member_of: "[[class_of_biological_system_component]]"
+category: entity
+aliases:
+  - Biological System Component
+---
+
 # Biological System Component
 
 > A [`biological_object`][biological_object], [`state_of_biological_system_component`][state_of_biological_system_component] and [`system_component`][system_component] that is any [`biological_object`][biological_object] that is also a [`system_component`][system_component].

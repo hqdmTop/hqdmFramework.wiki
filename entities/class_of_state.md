@@ -1,3 +1,26 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state
+name: class_of_state
+description: A [[class_of_spatio_temporal_extent]] that is [[state]] or any of its subsets.
+supertypes:
+  - "[[class_of_spatio_temporal_extent]]"
+subtypes:
+  - "[[class_of_individual]]"
+  - "[[class_of_period_of_time]]"
+  - "[[class_of_state_of_activity]]"
+  - "[[class_of_state_of_association]]"
+  - "[[class_of_state_of_intentionally_constructed_object]]"
+  - "[[class_of_state_of_physical_object]]"
+  - "[[physical_property_range]]"
+  - "[[physical_property]]"
+category: class
+aliases:
+  - Class of State
+tags:
+  - Class
+---
+
 # Class of State
 
 > A [`class_of_spatio_temporal_extent`][class_of_spatio_temporal_extent] that is [`state`][state] or any of its subsets.

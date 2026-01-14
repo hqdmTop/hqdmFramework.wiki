@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_biological_object
+name: kind_of_biological_object
+description: A [[class_of_biological_object]] and a [[kind_of_physical_object]] where each `member_of` a `kind_of_biological_object` is of the same kind.
+supertypes:
+  - "[[class_of_biological_object]]"
+  - "[[kind_of_physical_object]]"
+subtypes:
+  - "[[kind_of_ordinary_biological_object]]"
+category: kind
+aliases:
+  - Kind of Biological Object
+tags:
+  - Kind
+---
+
 # Kind of Biological Object
 
 > A [`class_of_biological_object`][class_of_biological_object] and a [`kind_of_physical_object`][kind_of_physical_object] where each `member_of` a `kind_of_biological_object` is of the same kind.

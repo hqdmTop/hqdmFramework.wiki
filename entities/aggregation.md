@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#aggregation
+name: aggregation
+description: A [[relationship]] where the whole is at least the sum of the parts.
+supertypes:
+  - "[[relationship]]"
+subtypes:
+  - "[[composition]]"
+whole: "[[spatio_temporal_extent]]"
+part: "[[spatio_temporal_extent]]"
+category: entity
+aliases:
+  - Aggregation
+---
+
 # Aggregation
 
 > A [`relationship`][relationship] where the whole is at least the sum of the parts.

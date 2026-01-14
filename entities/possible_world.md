@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#possible_world
+name: possible_world
+description: An [[individual]] that is a complete spatio-temporal history of some possible world.
+supertypes:
+  - "[[individual]]"
+subtypes:
+  - "[[plan]]"
+member_of: "[[class_of_possible_world]]"
+category: entity
+aliases:
+  - Possible World
+---
+
 # Possible World
 
 > An [`individual`][individual] that is a complete spatio-temporal history of some possible world.

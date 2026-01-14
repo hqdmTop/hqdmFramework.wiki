@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#individual
+name: individual
+description: A [[spatio_temporal_extent]] that is not a proper `temporal_part_of` any other [[individual]] of the same kind.
+supertypes:
+  - "[[spatio_temporal_extent]]"
+subtypes:
+  - "[[activity]]"
+  - "[[association]]"
+  - "[[intentionally_constructed_object]]"
+  - "[[physical_object]]"
+  - "[[possible_world]]"
+member_of: "[[class_of_individual]]"
+member_of_kind: "[[kind_of_individual]]"
+category: entity
+aliases:
+  - Individual
+---
+
 # Individual
 
 > A [`spatio_temporal_extent`][spatio_temporal_extent] that is not a proper `temporal_part_of` any other [`individual`][individual] of the same kind.

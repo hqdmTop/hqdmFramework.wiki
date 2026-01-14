@@ -1,3 +1,25 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_ordinary_functional_object
+name: state_of_ordinary_functional_object
+description: Any [[state_of_functional_object]] that is also a [[state_of_ordinary_physical_object]].
+supertypes:
+  - "[[state_of_functional_object]]"
+  - "[[state_of_ordinary_physical_object]]"
+subtypes:
+  - "[[installed_functional_system_component]]"
+  - "[[ordinary_functional_object]]"
+  - "[[state_of_functional_system]]"
+  - "[[state_of_sales_product_instance]]"
+temporal_part_of: "[[ordinary_functional_object]]"
+member_of: "[[class_of_state_of_ordinary_functional_object]]"
+category: state
+aliases:
+  - State of Ordinary Functional Object
+tags:
+  - State
+---
+
 # State of Ordinary Functional Object
 
 > Any [`state_of_functional_object`][state_of_functional_object] that is also a [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object].

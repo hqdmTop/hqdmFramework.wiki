@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#ordinary_biological_object
+name: ordinary_biological_object
+description: A [[state_of_ordinary_biological_object]], a [[biological_object]], and an [[ordinary_physical_object]] that is a [[biological_object]] that does not survive the replacement of all of its parts.
+supertypes:
+  - "[[biological_object]]"
+  - "[[ordinary_physical_object]]"
+  - "[[state_of_ordinary_biological_object]]"
+subtypes:
+  - "[[biological_system]]"
+member_of: "[[class_of_ordinary_biological_object]]"
+member_of_kind: "[[kind_of_ordinary_biological_object]]"
+category: entity
+aliases:
+  - Ordinary Biological Object
+---
+
 # Ordinary Biological Object
 
 > A [`state_of_ordinary_biological_object`][state_of_ordinary_biological_object], a [`biological_object`][biological_object], and an [`ordinary_physical_object`][ordinary_physical_object] that is a [`biological_object`][biological_object] that does not survive the replacement of all of its parts.

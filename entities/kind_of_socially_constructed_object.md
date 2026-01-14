@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_socially_constructed_object
+name: kind_of_socially_constructed_object
+description: A [[class_of_socially_constructed_object]] that is also a [[kind_of_intentionally_constructed_object]] where each `kind_of_socially_constructed_object` has members that are of the same kind.
+supertypes:
+  - "[[class_of_socially_constructed_object]]"
+  - "[[kind_of_intentionally_constructed_object]]"
+subtypes:
+  - "[[kind_of_organization_component]]"
+  - "[[kind_of_organization]]"
+category: kind
+aliases:
+  - Kind of Socially Constructed Object
+tags:
+  - Kind
+---
+
 # Kind of Socially Constructed Object
 
 > A [`class_of_socially_constructed_object`][class_of_socially_constructed_object] that is also a [`kind_of_intentionally_constructed_object`][kind_of_intentionally_constructed_object] where each `kind_of_socially_constructed_object` has members that are of the same kind.

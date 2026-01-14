@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_organization
+name: class_of_state_of_organization
+description: A [[class_of_state_of_socially_constructed_object]] that is also a [[class_of_state_of_party]] that is [[state_of_organization]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_party]]"
+  - "[[class_of_state_of_socially_constructed_object]]"
+subtypes:
+  - "[[class_of_organization]]"
+category: class
+aliases:
+  - Class of State of Organization
+tags:
+  - Class
+---
+
 # Class of State of Organization
 
 > A [`class_of_state_of_socially_constructed_object`][class_of_state_of_socially_constructed_object] that is also a [`class_of_state_of_party`][class_of_state_of_party] that is [`state_of_organization`][state_of_organization] or any of its subsets.

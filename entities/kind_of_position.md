@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_position
+name: kind_of_position
+description: A [[class_of_position]] that is also a [[kind_of_organization_component]] where all the members are of the same kind.
+supertypes:
+  - "[[class_of_position]]"
+  - "[[kind_of_organization_component]]"
+category: kind
+aliases:
+  - Kind of Position
+tags:
+  - Kind
+---
+
 # Kind of Position
 
 > A [`class_of_position`][class_of_position] that is also a [`kind_of_organization_component`][kind_of_organization_component] where all the members are of the same kind.

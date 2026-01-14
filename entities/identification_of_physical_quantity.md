@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#identification_of_physical_quantity
+name: identification_of_physical_quantity
+description: An [[identification]] that identifies a [[physical_quantity]]. An `identification_of_physical_quantity` consists of a REAL that is a representation of the `value_` the physical quantity maps to on the [[scale]].
+supertypes:
+  - "[[identification]]"
+represented: "[[physical_quantity]]"
+value_: REAL
+uses: "[[scale]]"
+category: entity
+aliases:
+  - Identification of Physical Quantity
+---
+
 # Identification of Physical Quantity
 
 > An [`identification`][identification] that identifies a [`physical_quantity`][physical_quantity]. An `identification_of_physical_quantity` consists of a REAL that is a representation of the `value_` the physical quantity maps to on the [`scale`][scale].

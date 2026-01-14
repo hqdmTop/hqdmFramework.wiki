@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#installed_object
+name: installed_object
+description: A [[state_of_ordinary_physical_object]] that is also a [[state_of_system_component]] that is a `temporal_part_of` an [[ordinary_physical_object]] from when it is installed as a [[system_component]] to when it is removed.
+supertypes:
+  - "[[state_of_ordinary_physical_object]]"
+  - "[[state_of_system_component]]"
+subtypes:
+  - "[[in_place_biological_component]]"
+  - "[[installed_functional_system_component]]"
+  - "[[person_in_position]]"
+member_of: "[[class_of_installed_object]]"
+category: entity
+aliases:
+  - Installed Object
+---
+
 # Installed Object
 
 > A [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object] that is also a [`state_of_system_component`][state_of_system_component] that is a `temporal_part_of` an [`ordinary_physical_object`][ordinary_physical_object] from when it is installed as a [`system_component`][system_component] to when it is removed.

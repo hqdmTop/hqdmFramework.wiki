@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_biological_system
+name: class_of_state_of_biological_system
+description: A [[class_of_state_of_ordinary_biological_object]] and [[class_of_state_of_system]] that is [[state_of_biological_system]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_ordinary_biological_object]]"
+  - "[[class_of_state_of_system]]"
+subtypes:
+  - "[[class_of_biological_system]]"
+  - "[[class_of_state_of_person]]"
+category: class
+aliases:
+  - Class of State of Biological System
+tags:
+  - Class
+---
+
 # Class of State of Biological System
 
 > A [`class_of_state_of_ordinary_biological_object`][class_of_state_of_ordinary_biological_object] and [`class_of_state_of_system`][class_of_state_of_system] that is [`state_of_biological_system`][state_of_biological_system] or any of its subsets.

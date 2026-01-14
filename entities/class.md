@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class
+name: class
+description: An [[abstract_object]] that has members and whose identity is defined by its membership.
+supertypes:
+  - "[[abstract_object]]"
+subtypes:
+  - "[[class_of_abstract_object]]"
+  - "[[class_of_spatio_temporal_extent]]"
+  - "[[enumerated_class]]"
+member_of: "[[class_of_class]]"
+has_superclass: "[[class]]"
+category: class
+aliases:
+  - Class
+tags:
+  - Class
+---
+
 # Class
 
 > An [`abstract_object`][abstract_object] that has members and whose identity is defined by its membership.

@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#exchange_of_goods_and_money
+name: exchange_of_goods_and_money
+description: An [[agreement_execution]] that consists of a [[transfer_of_ownership]] of goods and a [[transfer_of_ownership_of_money]].
+supertypes:
+  - "[[agreement_execution]]"
+part_of: "[[sale_of_goods]]"
+consists_of_: "[[transfer_of_ownership_of_money]]"
+consists_of: "[[transfer_of_ownership]]"
+category: entity
+aliases:
+  - Exchange of Goods and Money
+---
+
 # Exchange of Goods and Money
 
 > An [`agreement_execution`][agreement_execution] that consists of a [`transfer_of_ownership`][transfer_of_ownership] of goods and a [`transfer_of_ownership_of_money`][transfer_of_ownership_of_money].

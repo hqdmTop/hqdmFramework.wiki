@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#contract_process
+name: contract_process
+description: An [[agreement_process]] that consists of an [[agree_contract]] and a [[contract_execution]].
+supertypes:
+  - "[[agreement_process]]"
+subtypes:
+  - "[[sale_of_goods]]"
+member_of: "[[class_of_contract_process]]"
+consists_of_: "[[contract_execution]]"
+consists_of: "[[agree_contract]]"
+category: entity
+aliases:
+  - Contract Process
+---
+
 # Contract Process
 
 > An [`agreement_process`][agreement_process] that consists of an [`agree_contract`][agree_contract] and a [`contract_execution`][contract_execution].

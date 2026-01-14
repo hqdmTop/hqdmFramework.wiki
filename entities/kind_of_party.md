@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_party
+name: kind_of_party
+description: A [[class_of_party]] that is also a [[kind_of_system]] where all the members are of the same kind.
+supertypes:
+  - "[[class_of_party]]"
+  - "[[kind_of_system]]"
+subtypes:
+  - "[[kind_of_organization]]"
+  - "[[kind_of_person]]"
+category: kind
+aliases:
+  - Kind of Party
+tags:
+  - Kind
+---
+
 # Kind of Party
 
 > A [`class_of_party`][class_of_party] that is also a [`kind_of_system`][kind_of_system] where all the members are of the same kind.

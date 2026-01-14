@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_activity
+name: class_of_activity
+description: A [[class_of_individual]] and a [[class_of_state_of_activity]] that is [[activity]] or any of its possible subsets.
+supertypes:
+  - "[[class_of_individual]]"
+  - "[[class_of_state_of_activity]]"
+subtypes:
+  - "[[class_of_socially_constructed_activity]]"
+  - "[[kind_of_activity]]"
+category: class
+aliases:
+  - Class of Activity
+tags:
+  - Class
+---
+
 # Class of Activity
 
 > A [`class_of_individual`][class_of_individual] and a [`class_of_state_of_activity`][class_of_state_of_activity] that is [`activity`][activity] or any of its possible subsets.

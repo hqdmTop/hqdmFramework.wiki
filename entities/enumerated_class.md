@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#enumerated_class
+name: enumerated_class
+description: A [[class]] where each `member__of` the [[class]] is known.
+supertypes:
+  - "[[class]]"
+category: entity
+aliases:
+  - Enumerated Class
+---
+
 # Enumerated Class
 
 > A [`class`][class] where each `member__of` the [`class`][class] is known.

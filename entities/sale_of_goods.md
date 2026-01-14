@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#sale_of_goods
+name: sale_of_goods
+description: An [[agreement_process]] that consists of an [[offer_and_acceptance_for_goods]] and an [[exchange_of_goods_and_money]].
+supertypes:
+  - "[[contract_process]]"
+consists_of_: "[[exchange_of_goods_and_money]]"
+consists_of: "[[offer_and_acceptance_for_goods]]"
+category: entity
+aliases:
+  - Sale of Goods
+---
+
 # Sale of Goods
 
 > An [`agreement_process`][agreement_process] that consists of an [`offer_and_acceptance_for_goods`][offer_and_acceptance_for_goods] and an [`exchange_of_goods_and_money`][exchange_of_goods_and_money].

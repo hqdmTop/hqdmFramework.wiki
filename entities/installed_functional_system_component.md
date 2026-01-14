@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#installed_functional_system_component
+name: installed_functional_system_component
+description: Any [[installed_object]] that is also a [[state_of_ordinary_functional_object]] and a [[state_of_functional_system_component]].
+supertypes:
+  - "[[installed_object]]"
+  - "[[state_of_functional_system_component]]"
+  - "[[state_of_ordinary_functional_object]]"
+member_of: "[[class_of_installed_functional_system_component]]"
+category: entity
+aliases:
+  - Installed Functional System Component
+---
+
 # Installed Functional System Component
 
 > Any [`installed_object`][installed_object] that is also a [`state_of_ordinary_functional_object`][state_of_ordinary_functional_object] and a [`state_of_functional_system_component`][state_of_functional_system_component].

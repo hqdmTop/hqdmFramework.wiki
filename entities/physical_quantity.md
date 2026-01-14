@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#physical_quantity
+name: physical_quantity
+description: A [[physical_property]] that is a measurable quantity of a [[kind_of_physical_quantity]].
+supertypes:
+  - "[[physical_property]]"
+member_of: "[[class_of_physical_quantity]]"
+member_of_kind: "[[kind_of_physical_quantity]]"
+category: entity
+aliases:
+  - Physical Quantity
+---
+
 # Physical Quantity
 
 > A [`physical_property`][physical_property] that is a measurable quantity of a [`kind_of_physical_quantity`][kind_of_physical_quantity].

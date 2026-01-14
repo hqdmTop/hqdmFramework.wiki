@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_class
+name: class_of_class
+description: A [[class]] that is [[class]] or any of its subsets.
+supertypes:
+  - "[[class_of_abstract_object]]"
+subtypes:
+  - "[[class_of_class_of_spatio_temporal_extent]]"
+category: class
+aliases:
+  - Class of Class
+tags:
+  - Class
+---
+
 # Class of Class
 
 > A [`class`][class] that is [`class`][class] or any of its subsets.

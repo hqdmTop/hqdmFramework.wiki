@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#beginning_of_ownership
+name: beginning_of_ownership
+description: An [[event]] that is the beginning of an ownership association.
+supertypes:
+  - "[[event]]"
+category: entity
+aliases:
+  - Beginning of Ownership
+---
+
 # Beginning of Ownership
 
 > An [`event`][event] that is the beginning of an ownership association.

@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_functional_object
+name: class_of_functional_object
+description: A [[class_of_physical_object]], [[class_of_intentionally_constructed_object]], and [[class_of_state_of_functional_object]] that is [[functional_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_intentionally_constructed_object]]"
+  - "[[class_of_physical_object]]"
+  - "[[class_of_state_of_functional_object]]"
+subtypes:
+  - "[[class_of_ordinary_functional_object]]"
+  - "[[kind_of_functional_object]]"
+category: class
+aliases:
+  - Class of Functional Object
+tags:
+  - Class
+---
+
 # Class of Functional Object
 
 > A [`class_of_physical_object`][class_of_physical_object], [`class_of_intentionally_constructed_object`][class_of_intentionally_constructed_object], and [`class_of_state_of_functional_object`][class_of_state_of_functional_object] that is [`functional_object`][functional_object] or any of its subsets.

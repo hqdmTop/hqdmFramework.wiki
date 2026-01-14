@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#physical_property
+name: physical_property
+description: A [[class_of_state]] that is some characteristic that is the same for each state that possesses it (is a `member_of` it).
+supertypes:
+  - "[[class_of_state]]"
+subtypes:
+  - "[[physical_quantity]]"
+member_of: "[[class_of_physical_property]]"
+member_of_kind: "[[kind_of_physical_property]]"
+category: entity
+aliases:
+  - Physical Property
+---
+
 # Physical Property
 
 > A [`class_of_state`][class_of_state] that is some characteristic that is the same for each state that possesses it (is a `member_of` it).

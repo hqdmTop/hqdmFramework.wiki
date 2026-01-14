@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_biological_system
+name: kind_of_biological_system
+description: A [[class_of_biological_system]] that is also a [[kind_of_system]] all of whose members have a natural [[role]] that they play.
+supertypes:
+  - "[[class_of_biological_system]]"
+  - "[[kind_of_system]]"
+natural_role_by_class: "[[role]]"
+has_component_by_class: "[[kind_of_biological_system_component]]"
+category: kind
+aliases:
+  - Kind of Biological System
+tags:
+  - Kind
+---
+
 # Kind of Biological System
 
 > A [`class_of_biological_system`][class_of_biological_system] that is also a [`kind_of_system`][kind_of_system] all of whose members have a natural [`role`][role] that they play.

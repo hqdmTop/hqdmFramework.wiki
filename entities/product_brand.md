@@ -1,3 +1,15 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#product_brand
+name: product_brand
+description: A [[class_of_sales_product_instance]] that is a set of [[sales_product_instance]] sold under a brand name.
+supertypes:
+  - "[[class_of_sales_product_instance]]"
+category: entity
+aliases:
+  - Product Brand
+---
+
 # Product Brand
 
 > A [`class_of_sales_product_instance`][class_of_sales_product_instance] that is a set of [`sales_product_instance`][sales_product_instance] sold under a brand name.

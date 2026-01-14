@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#composition
+name: composition
+description: An [[aggregation]] where the whole is an arrangement of the parts that results in emergent properties.
+supertypes:
+  - "[[aggregation]]"
+subtypes:
+  - "[[temporal_composition]]"
+category: entity
+aliases:
+  - Composition
+---
+
 # Composition
 
 > An [`aggregation`][aggregation] where the whole is an arrangement of the parts that results in emergent properties.

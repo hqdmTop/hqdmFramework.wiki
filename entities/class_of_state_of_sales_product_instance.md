@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_state_of_sales_product_instance
+name: class_of_state_of_sales_product_instance
+description: A [[class_of_state_of_ordinary_functional_object]] that is [[state_of_sales_product_instance]] or any of its subsets.
+supertypes:
+  - "[[class_of_state_of_ordinary_functional_object]]"
+subtypes:
+  - "[[class_of_sales_product_instance]]"
+category: class
+aliases:
+  - Class of State of Sales Product Instance
+tags:
+  - Class
+---
+
 # Class of State of Sales Product Instance
 
 > A [`class_of_state_of_ordinary_functional_object`][class_of_state_of_ordinary_functional_object] that is [`state_of_sales_product_instance`][state_of_sales_product_instance] or any of its subsets.

@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#role
+name: role
+description: A [[class_of_participant]] where each member participates in the same way in an [[activity]] or [[association]].
+supertypes:
+  - "[[class_of_participant]]"
+part_of_by_class: "[[kind_of_activity]]"
+part_of_by_class_: "[[kind_of_association]]"
+category: entity
+aliases:
+  - Role
+---
+
 # Role
 
 > A [`class_of_participant`][class_of_participant] where each member participates in the same way in an [`activity`][activity] or [`association`][association].

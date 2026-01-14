@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#product_offering
+name: product_offering
+description: An [[offering]] that is for a [[sales_product]].
+supertypes:
+  - "[[offering]]"
+class_of_offered: "[[sales_product]]"
+category: entity
+aliases:
+  - Product Offering
+---
+
 # Product Offering
 
 > An [`offering`][offering] that is for a [`sales_product`][sales_product].

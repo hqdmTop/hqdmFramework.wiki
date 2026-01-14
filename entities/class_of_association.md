@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_association
+name: class_of_association
+description: A [[class_of_state_of_association]] that is also a [[class_of_individual]] that is [[association]] or any of its subsets.
+supertypes:
+  - "[[class_of_individual]]"
+  - "[[class_of_state_of_association]]"
+subtypes:
+  - "[[kind_of_association]]"
+category: class
+aliases:
+  - Class of Association
+tags:
+  - Class
+---
+
 # Class of Association
 
 > A [`class_of_state_of_association`][class_of_state_of_association] that is also a [`class_of_individual`][class_of_individual] that is [`association`][association] or any of its subsets.

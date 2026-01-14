@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_ordinary_biological_object
+name: state_of_ordinary_biological_object
+description: A [[state_of_biological_object]] that is also a [[state_of_ordinary_physical_object]] that is an [[ordinary_biological_object]] or a `temporal_part_of` an [[ordinary_biological_object]].
+supertypes:
+  - "[[state_of_biological_object]]"
+  - "[[state_of_ordinary_physical_object]]"
+subtypes:
+  - "[[in_place_biological_component]]"
+  - "[[ordinary_biological_object]]"
+  - "[[state_of_biological_object]]"
+temporal_part_of: "[[ordinary_biological_object]]"
+member_of: "[[class_of_state_of_ordinary_biological_object]]"
+category: state
+aliases:
+  - State of Ordinary Biological Object
+tags:
+  - State
+---
+
 # State of Ordinary Biological Object
 
 > A [`state_of_biological_object`][state_of_biological_object] that is also a [`state_of_ordinary_physical_object`][state_of_ordinary_physical_object] that is an [`ordinary_biological_object`][ordinary_biological_object] or a `temporal_part_of` an [`ordinary_biological_object`][ordinary_biological_object].

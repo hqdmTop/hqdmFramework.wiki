@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#reaching_agreement
+name: reaching_agreement
+description: A [[socially_constructed_activity]] where two or more parties determine a course of action.
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[agree_contract]]"
+member_of: "[[class_of_reaching_agreement]]"
+part_of: "[[agreement_process]]"
+category: entity
+aliases:
+  - Reaching Agreement
+---
+
 # Reaching Agreement
 
 > A [`socially_constructed_activity`][socially_constructed_activity] where two or more parties determine a course of action.

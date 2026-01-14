@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#functional_object
+name: functional_object
+description: An [[intentionally_constructed_object]] that is also a [[physical_object]] that has an `intended_role`.
+supertypes:
+  - "[[functional_object]]"
+  - "[[intentionally_constructed_object]]"
+  - "[[state_of_functional_object]]"
+subtypes:
+  - "[[functional_system_component]]"
+  - "[[ordinary_functional_object]]"
+member_of: "[[class_of_functional_object]]"
+intended_role: "[[role]]"
+member_of_kind: "[[kind_of_functional_object]]"
+category: entity
+aliases:
+  - Functional Object
+---
+
 # Functional Object
 
 > An [`intentionally_constructed_object`][intentionally_constructed_object] that is also a [`physical_object`][physical_object] that has an `intended_role`.

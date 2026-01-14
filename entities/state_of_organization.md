@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_organization
+name: state_of_organization
+description: A [[state_of_party]] that is also a [[state_of_socially_constructed_object]] that is an [[organization]] or a `temporal_part_of` an [[organization]].
+supertypes:
+  - "[[state_of_party]]"
+  - "[[state_of_socially_constructed_object]]"
+subtypes:
+  - "[[organization]]"
+  - "[[state_of_language_community]]"
+temporal_part_of: "[[organization]]"
+member_of: "[[class_of_state_of_organization]]"
+category: state
+aliases:
+  - State of Organization
+tags:
+  - State
+---
+
 # State of Organization
 
 > A [`state_of_party`][state_of_party] that is also a [`state_of_socially_constructed_object`][state_of_socially_constructed_object] that is an [`organization`][organization] or a `temporal_part_of` an [`organization`][organization].

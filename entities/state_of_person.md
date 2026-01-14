@@ -1,3 +1,24 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#state_of_person
+name: state_of_person
+description: A [[state_of_biological_system]] and [[state_of_party]] that is a [[person]] or a `temporal_part_of` a [[person]].
+supertypes:
+  - "[[state_of_biological_system]]"
+  - "[[state_of_party]]"
+subtypes:
+  - "[[employee]]"
+  - "[[person_in_position]]"
+  - "[[person]]"
+temporal_part_of: "[[person]]"
+member_of: "[[class_of_state_of_person]]"
+category: state
+aliases:
+  - State of Person
+tags:
+  - State
+---
+
 # State of Person
 
 > A [`state_of_biological_system`][state_of_biological_system] and [`state_of_party`][state_of_party] that is a [`person`][person] or a `temporal_part_of` a [`person`][person].

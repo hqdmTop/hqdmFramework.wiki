@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_relationship_with_restriction
+name: kind_of_relationship_with_restriction
+description: A [[kind_of_relationship_with_signature]] where one or more roles have fixed players.
+supertypes:
+  - "[[kind_of_relationship_with_signature]]"
+required_role_player: "[[classification]]"
+category: kind
+aliases:
+  - Kind of Relationship with Restriction
+---
+
 # Kind of Relationship with Restriction
 
 > A [`kind_of_relationship_with_signature`][kind_of_relationship_with_signature] where one or more roles have fixed players.

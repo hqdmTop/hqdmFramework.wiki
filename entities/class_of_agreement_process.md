@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_agreement_process
+name: class_of_agreement_process
+description: A [[class_of_socially_constructed_activity]] that is [[agreement_process]] or any of its subsets.
+supertypes:
+  - "[[class_of_socially_constructed_activity]]"
+subtypes:
+  - "[[class_of_contract_process]]"
+category: class
+aliases:
+  - Class of Agreement Process
+tags:
+  - Class
+---
+
 # Class of Agreement Process
 
 > A [`class_of_socially_constructed_activity`][class_of_socially_constructed_activity] that is [`agreement_process`][agreement_process] or any of its subsets.

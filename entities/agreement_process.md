@@ -1,3 +1,20 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#agreement_process
+name: agreement_process
+description: A [[socially_constructed_activity]] that consists of a [[reaching_agreement]] and an [[agreement_execution]], where the [[agreement_execution]] is the course of action agreed to in the [[reaching_agreement]].
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[contract_process]]"
+member_of: "[[class_of_agreement_process]]"
+consists_of_: "[[agreement_execution]]"
+consists_of: "[[reaching_agreement]]"
+category: entity
+aliases:
+  - Agreement Process
+---
+
 # Agreement Process
 
 > A [`socially_constructed_activity`][socially_constructed_activity] that consists of a [`reaching_agreement`][reaching_agreement] and an [`agreement_execution`][agreement_execution], where the [`agreement_execution`][agreement_execution] is the course of action agreed to in the [`reaching_agreement`][reaching_agreement].

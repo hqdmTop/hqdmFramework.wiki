@@ -1,3 +1,21 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#offering
+name: offering
+description: A [[class_of_offer]] that is for a [[class_of_individual]], at a [[price]], by a [[party]], for a [[period_of_time]].
+supertypes:
+  - "[[class_of_offer]]"
+subtypes:
+  - "[[product_offering]]"
+class_of_offered: "[[class_of_individual]]"
+consideration_by_class: "[[price]]"
+offeror: "[[party]]"
+period_offered: "[[period_of_time]]"
+category: entity
+aliases:
+  - Offering
+---
+
 # Offering
 
 > A [`class_of_offer`][class_of_offer] that is for a [`class_of_individual`][class_of_individual], at a [`price`][price], by a [`party`][party], for a [`period_of_time`][period_of_time].

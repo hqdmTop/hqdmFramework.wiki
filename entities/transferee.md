@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#transferee
+name: transferee
+description: A [[state_of_party]] and [[participant]] receiving ownership in a [[transfer_of_ownership]].
+supertypes:
+  - "[[participant]]"
+  - "[[state_of_party]]"
+participant_in: "[[transfer_of_ownership]]"
+category: entity
+aliases:
+  - Transferee
+---
+
 # Transferee
 
 > A [`state_of_party`][state_of_party] and [`participant`][participant] receiving ownership in a [`transfer_of_ownership`][transfer_of_ownership].

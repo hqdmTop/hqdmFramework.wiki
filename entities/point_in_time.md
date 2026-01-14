@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#point_in_time
+name: point_in_time
+description: An [[event]] that is the whole of space at an instant from some viewpoint.
+supertypes:
+  - "[[event]]"
+member_of: "[[class_of_point_in_time]]"
+category: entity
+aliases:
+  - Point in Time
+---
+
 # Point in Time
 
 > An [`event`][event] that is the whole of space at an instant from some viewpoint.

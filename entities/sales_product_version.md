@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#sales_product_version
+name: sales_product_version
+description: A [[class_of_sales_product_instance]] that is the customer facing specification of a version of a [[sales_product]].
+supertypes:
+  - "[[class_of_sales_product_instance]]"
+sold_as: "[[sales_product]]"
+successor: "[[sales_product_version]]"
+category: entity
+aliases:
+  - Sales Product Version
+---
+
 # Sales Product Version
 
 > A [`class_of_sales_product_instance`][class_of_sales_product_instance] that is the customer facing specification of a version of a [`sales_product`][sales_product].

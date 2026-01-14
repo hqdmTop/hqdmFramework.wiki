@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#sales_product
+name: sales_product
+description: A [[class_of_sales_product_instance]] that is a set of [[sales_product_instance]] sold under the same product name.
+supertypes:
+  - "[[class_of_sales_product_instance]]"
+sold_under: "[[product_brand]]"
+meets_specification: "[[requirement_specification]]"
+category: entity
+aliases:
+  - Sales Product
+---
+
 # Sales Product
 
 > A [`class_of_sales_product_instance`][class_of_sales_product_instance] that is a set of [`sales_product_instance`][sales_product_instance] sold under the same product name.

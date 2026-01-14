@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_biological_object
+name: class_of_biological_object
+description: A [[class_of_state_of_biological_object]] and [[class_of_physical_object]] that is [[biological_object]] or any of its subsets.
+supertypes:
+  - "[[class_of_physical_object]]"
+  - "[[class_of_state_of_biological_object]]"
+subtypes:
+  - "[[class_of_biological_system_component]]"
+  - "[[class_of_ordinary_biological_object]]"
+  - "[[kind_of_biological_object]]"
+category: class
+aliases:
+  - Class of Biological Object
+tags:
+  - Class
+---
+
 # Class of Biological Object
 
 > A [`class_of_state_of_biological_object`][class_of_state_of_biological_object] and [`class_of_physical_object`][class_of_physical_object] that is [`biological_object`][biological_object] or any of its subsets.

@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#acceptance_of_offer_for_goods
+name: acceptance_of_offer_for_goods
+description: A [[reaching_agreement]] that consists of an [[offer]] of some thing in exchange for some consideration, and an [[acceptance_of_offer]].
+supertypes:
+  - "[[reaching_agreement]]"
+member_of: "[[class_of_agree_contract]]"
+part_of: "[[contract_process]]"
+consists_of_: "[[offer]]"
+consists_of: "[[acceptance_of_offer]]"
+category: entity
+aliases:
+  - Acceptance of Offer for Goods
+---
+
 # Acceptance of Offer for Goods
 
 > A [`reaching_agreement`][reaching_agreement] that consists of an [`offer`][offer] of some thing in exchange for some consideration, and an [`acceptance_of_offer`][acceptance_of_offer].

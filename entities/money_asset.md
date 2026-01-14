@@ -1,3 +1,16 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#money_asset
+name: money_asset
+description: An [[asset]] that is a [[state_of_amount_of_money]].
+supertypes:
+  - "[[asset]]"
+  - "[[state_of_amount_of_money]]"
+category: entity
+aliases:
+  - Money Asset
+---
+
 # Money Asset
 
 > An [`asset`][asset] that is a [`state_of_amount_of_money`][state_of_amount_of_money].

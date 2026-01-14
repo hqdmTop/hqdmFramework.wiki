@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_system_component
+name: kind_of_system_component
+description: A [[class_of_system_component]] that is also a [[kind_of_physical_object]] where all the members are of the same kind.
+supertypes:
+  - "[[class_of_system_component]]"
+  - "[[kind_of_physical_object]]"
+subtypes:
+  - "[[kind_of_biological_system_component]]"
+  - "[[kind_of_functional_system_component]]"
+  - "[[kind_of_organization_component]]"
+category: kind
+aliases:
+  - Kind of System Component
+tags:
+  - Kind
+---
+
 # Kind of System Component
 
 > A [`class_of_system_component`][class_of_system_component] that is also a [`kind_of_physical_object`][kind_of_physical_object] where all the members are of the same kind.

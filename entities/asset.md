@@ -1,3 +1,18 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#asset
+name: asset
+description: A [[state_of_physical_object]] that is also a [[participant]] that is the `participant_in` an [[ownership]] that is owned.
+supertypes:
+  - "[[participant]]"
+subtypes:
+  - "[[money_asset]]"
+participant_in: "[[ownership]]"
+category: entity
+aliases:
+  - Asset
+---
+
 # Asset
 
 > A [`state_of_physical_object`][state_of_physical_object] that is also a [`participant`][participant] that is the `participant_in` an [`ownership`][ownership] that is owned.

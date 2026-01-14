@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_functional_system
+name: kind_of_functional_system
+description: A [[class_of_functional_system]] that is also a [[kind_of_system]] where each `kind_of_functional_system` has members that are of the same kind.
+supertypes:
+  - "[[class_of_functional_system]]"
+  - "[[kind_of_system]]"
+has_component_by_class: "[[kind_of_functional_system_component]]"
+category: kind
+aliases:
+  - Kind of Functional System
+tags:
+  - Kind
+---
+
 # Kind of Functional System
 
 > A [`class_of_functional_system`][class_of_functional_system] that is also a [`kind_of_system`][kind_of_system] where each `kind_of_functional_system` has members that are of the same kind.

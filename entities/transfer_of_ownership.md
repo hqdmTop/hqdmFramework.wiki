@@ -1,3 +1,23 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#transfer_of_ownership
+name: transfer_of_ownership
+description: A [[socially_constructed_activity]] that ends one [[ownership]] and begins another for assets that are a `temporal_part_of` the same [[physical_object]].
+supertypes:
+  - "[[socially_constructed_activity]]"
+subtypes:
+  - "[[transfer_of_ownership_of_money]]"
+causes_beginning: "[[beginning_of_ownership]]"
+causes_ending: "[[ending_of_ownership]]"
+references: "[[asset]]"
+part_of: "[[exchange_of_goods_and_money]]"
+consists_of_participant_: "[[transferee]]"
+consists_of_participant: "[[transferor]]"
+category: entity
+aliases:
+  - Transfer of Ownership
+---
+
 # Transfer of Ownership
 
 > A [`socially_constructed_activity`][socially_constructed_activity] that ends one [`ownership`][ownership] and begins another for assets that are a `temporal_part_of` the same [`physical_object`][physical_object].

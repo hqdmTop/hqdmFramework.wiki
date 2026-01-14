@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#period_of_time
+name: period_of_time
+description: A [[state]] that is a `temporal_part_of` some [[possible_world]].
+supertypes:
+  - "[[state]]"
+subtypes:
+  - "[[possible_world]]"
+temporal_part_of: "[[possible_world]]"
+member_of: "[[class_of_period_of_time]]"
+category: entity
+aliases:
+  - Period of Time
+---
+
 # Period of Time
 
 > A [`state`][state] that is a `temporal_part_of` some [`possible_world`][possible_world].

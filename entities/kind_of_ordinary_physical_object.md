@@ -1,3 +1,22 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#kind_of_ordinary_physical_object
+name: kind_of_ordinary_physical_object
+description: A [[class_of_ordinary_physical_object]] that is also a [[kind_of_physical_object]] where each [[ordinary_physical_object]] has members that are of the same kind.
+supertypes:
+  - "[[class_of_ordinary_physical_object]]"
+  - "[[kind_of_physical_object]]"
+subtypes:
+  - "[[kind_of_ordinary_biological_object]]"
+  - "[[kind_of_ordinary_functional_object]]"
+  - "[[kind_of_system]]"
+category: kind
+aliases:
+  - Kind of Ordinary Physical Object
+tags:
+  - Kind
+---
+
 # Kind of Ordinary Physical Object
 
 > A [`class_of_ordinary_physical_object`][class_of_ordinary_physical_object] that is also a [`kind_of_physical_object`][kind_of_physical_object] where each [`ordinary_physical_object`][ordinary_physical_object] has members that are of the same kind.

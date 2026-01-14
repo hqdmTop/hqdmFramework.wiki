@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#physical_quantity_range
+name: physical_quantity_range
+description: A [[physical_property_range]] that ranges over [[physical_quantity]] values.
+supertypes:
+  - "[[physical_property_range]]"
+upper_bound: "[[physical_quantity]]"
+lower_bound: "[[physical_quantity]]"
+category: entity
+aliases:
+  - Physical Quantity Range
+---
+
 # Physical Quantity Range
 
 > A [`physical_property_range`][physical_property_range] that ranges over [`physical_quantity`][physical_quantity] values.

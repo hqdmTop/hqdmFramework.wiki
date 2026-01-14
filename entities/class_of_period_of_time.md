@@ -1,3 +1,19 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#class_of_period_of_time
+name: class_of_period_of_time
+description: A [[class_of_state]] that is [[period_of_time]] or any of its subsets.
+supertypes:
+  - "[[class_of_state]]"
+subtypes:
+  - "[[class_of_possible_world]]"
+category: class
+aliases:
+  - Class of Period of Time
+tags:
+  - Class
+---
+
 # Class of Period of Time
 
 > A [`class_of_state`][class_of_state] that is [`period_of_time`][period_of_time] or any of its subsets.

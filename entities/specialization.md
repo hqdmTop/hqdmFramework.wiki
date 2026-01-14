@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#specialization
+name: specialization
+description: A [[relationship]] where each `member__of` the subclass is a `member__of` the superclass.
+supertypes:
+  - "[[relationship]]"
+superclass: "[[class]]"
+subclass: "[[class]]"
+category: entity
+aliases:
+  - Specialization
+---
+
 # Specialization
 
 > A [`relationship`][relationship] where each `member__of` the subclass is a `member__of` the superclass.

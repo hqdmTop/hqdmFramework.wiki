@@ -1,3 +1,17 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#scale
+name: scale
+description: A `scale` is a function from [[kind_of_physical_quantity]] to the real numbers.
+supertypes:
+  - "[[function_]]"
+unit: "[[unit_of_measure]]"
+domain: "[[kind_of_physical_quantity]]"
+category: entity
+aliases:
+  - Scale
+---
+
 # Scale
 
 > A `scale` is a [`function_`][function_] from [`kind_of_physical_quantity`][kind_of_physical_quantity] to the real numbers.

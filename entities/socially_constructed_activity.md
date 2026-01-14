@@ -1,3 +1,26 @@
+---
+fileClass: "[[HQDM Entity]]"
+iri: https://hqdmtop.github.io/hqdm#socially_constructed_activity
+name: socially_constructed_activity
+description: Any [[socially_constructed_object]] that is also an [[activity]].
+supertypes:
+  - "[[activity]]"
+  - "[[socially_constructed_object]]"
+subtypes:
+  - "[[acceptance_of_offer]]"
+  - "[[agreement_execution]]"
+  - "[[agreement_process]]"
+  - "[[offer]]"
+  - "[[reaching_agreement]]"
+  - "[[transfer_of_ownership]]"
+member_of: "[[class_of_socially_constructed_activity]]"
+part_of: "[[reaching_agreement]]"
+part_of_: "[[agreement_execution]]"
+category: entity
+aliases:
+  - Socially Constructed Activity
+---
+
 # Socially Constructed Activity
 
 > Any [`socially_constructed_object`][socially_constructed_object] that is also an [`activity`][activity].
