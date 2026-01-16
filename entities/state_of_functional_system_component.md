@@ -1,6 +1,6 @@
 # State of Functional System Component
 
-> A [`state_of_functional_object`][1] that is a [`state_of_system_component`][2] or a `temporal_part_of` a [`functional_system_component`][3].
+> A [`state_of_functional_object`][1] and [`state_of_system_component`][2] that is a [`functional_system_component`][3] or a `temporal_part_of` a [`functional_system_component`][3].
 
 ## Attributes
 
