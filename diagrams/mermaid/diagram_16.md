@@ -27,10 +27,10 @@ graph TD
     link16_1(["16,1 (6,14)"]):::linkNode
     link16_2(["16,2 (6,14)"]):::linkNode
     link16_3(["16,3 (29)"]):::linkNode
-    link16_4(["16,4 (14)"]):::linkNode
+    link16_4(["16,4 (9,14)"]):::linkNode
     link16_5(["16,5 (9,10,15,22,26)"]):::linkNode
     link16_6(["16,6 (7,15)"]):::linkNode
-    link16_7(["16,7 (13)"]):::linkNode
+    link16_7(["16,7 (9,13)"]):::linkNode
     link16_8(["16,8 (6,13)"]):::linkNode
     link16_9(["16,9 (6,13)"]):::linkNode
 
