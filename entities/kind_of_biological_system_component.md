@@ -5,6 +5,7 @@ name: kind_of_biological_system_component
 description: A [[class_of_biological_system_component]] that is also a [[kind_of_system_component]] where all the member components play the same role in some [[biological_system]].
 supertypes:
   - "[[class_of_biological_system_component]]"
+  - "[[kind_of_biological_object]]"
   - "[[kind_of_system_component]]"
 category: kind
 aliases:

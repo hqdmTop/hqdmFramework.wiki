@@ -5,6 +5,7 @@ name: kind_of_biological_system
 description: A [[class_of_biological_system]] that is also a [[kind_of_system]] all of whose members have a natural [[role]] that they play.
 supertypes:
   - "[[class_of_biological_system]]"
+  - "[[kind_of_ordinary_biological_object]]"
   - "[[kind_of_system]]"
 natural_role_by_class: "[[role]]"
 has_component_by_class: "[[kind_of_biological_system_component]]"

@@ -6,6 +6,8 @@ description: A [[class_of_individual]] where all the members possess attributes 
 supertypes:
   - "[[class_of_individual]]"
 subtypes:
+  - "[[kind_of_activity]]"
+  - "[[kind_of_association]]"
   - "[[kind_of_intentionally_constructed_object]]"
   - "[[kind_of_physical_object]]"
 category: kind

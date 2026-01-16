@@ -4,6 +4,11 @@ iri: https://hqdmtop.github.io/hqdm#kind_of_ordinary_functional_object
 name: kind_of_ordinary_functional_object
 description: A [[class_of_ordinary_functional_object]], that is also a [[kind_of_ordinary_physical_object]], and a [[kind_of_functional_object]] where each `member_of` a [[kind_of_ordinary_functional_object]] is of the same kind.
 supertypes:
+  - "[[class_of_ordinary_functional_object]]"
+  - "[[kind_of_functional_object]]"
+  - "[[kind_of_ordinary_physical_object]]"
+subtypes:
+  - "[[kind_of_functional_system]]"
 category: kind
 aliases:
   - Kind of Ordinary Functional Object

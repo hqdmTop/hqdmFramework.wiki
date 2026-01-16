@@ -5,6 +5,7 @@ name: kind_of_functional_system_component
 description: A [[class_of_functional_system_component]] that is also a [[kind_of_system_component]] where each `member_of` a [[kind_of_functional_system_component]] is of the same kind.
 supertypes:
   - "[[class_of_functional_system_component]]"
+  - "[[kind_of_functional_object]]"
   - "[[kind_of_system_component]]"
 category: kind
 aliases:

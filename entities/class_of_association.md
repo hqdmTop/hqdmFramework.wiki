@@ -7,6 +7,7 @@ supertypes:
   - "[[class_of_individual]]"
   - "[[class_of_state_of_association]]"
 subtypes:
+  - "[[class_of_representation]]"
   - "[[kind_of_association]]"
 category: class
 aliases:

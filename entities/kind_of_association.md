@@ -5,6 +5,7 @@ name: kind_of_association
 description: A [[class_of_association]] where all the members are of the same kind.
 supertypes:
   - "[[class_of_association]]"
+  - "[[kind_of_individual]]"
 consists_of_by_class: "[[role]]"
 category: kind
 aliases:

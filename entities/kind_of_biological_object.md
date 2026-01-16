@@ -7,6 +7,7 @@ supertypes:
   - "[[class_of_biological_object]]"
   - "[[kind_of_physical_object]]"
 subtypes:
+  - "[[kind_of_biological_system_component]]"
   - "[[kind_of_ordinary_biological_object]]"
 category: kind
 aliases:

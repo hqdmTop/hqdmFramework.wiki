@@ -5,6 +5,7 @@ name: kind_of_activity
 description: A [[class_of_activity]] all of whose members are of the same kind.
 supertypes:
   - "[[class_of_activity]]"
+  - "[[kind_of_individual]]"
 determines_by_class: "[[class]]"
 references_by_class: "[[class]]"
 causes_by_class: "[[class_of_event]]"

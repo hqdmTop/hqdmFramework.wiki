@@ -8,6 +8,7 @@ supertypes:
   - "[[kind_of_intentionally_constructed_object]]"
   - "[[kind_of_physical_object]]"
 subtypes:
+  - "[[kind_of_functional_system_component]]"
   - "[[kind_of_ordinary_functional_object]]"
 intended_role_by_class: "[[role]]"
 category: kind
