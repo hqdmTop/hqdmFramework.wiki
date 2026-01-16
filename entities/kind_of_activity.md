@@ -17,7 +17,7 @@
 
 ```
 ENTITY kind_of_activity
-  SUBTYPE OF(class_of_activity);
+  SUBTYPE OF(class_of_activity, kind_of_individual);
     determines_by_class  : OPTIONAL SET [1:?] OF class;
     references_by_class  : OPTIONAL SET [1:?] OF class;
     causes_by_class      : OPTIONAL SET [1:?] OF class_of_event;

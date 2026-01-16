@@ -14,7 +14,7 @@
 
 ```
 ENTITY kind_of_association
-  SUBTYPE OF(class_of_association);
+  SUBTYPE OF(class_of_association, kind_of_individual);
   INVERSE
     consists_of_by_class : SET [2:?] OF role FOR part_of_by_class_;
 END_ENTITY;

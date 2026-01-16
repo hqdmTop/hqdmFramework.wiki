@@ -15,7 +15,7 @@
 
 ```
 ENTITY kind_of_biological_system
-  SUBTYPE OF(class_of_biological_system, kind_of_system);
+  SUBTYPE OF(class_of_biological_system, kind_of_system, kind_of_ordinary_biological_object);
     natural_role_by_class                      : role;
     SELF\kind_of_system.has_component_by_class : SET [1:?] OF kind_of_biological_system_component;
 END_ENTITY;

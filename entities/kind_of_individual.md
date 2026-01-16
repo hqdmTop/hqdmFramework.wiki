@@ -4,6 +4,8 @@
 
 ## Subtypes
 
+- [`kind_of_activity`][4]
+- [`kind_of_association`][5]
 - [`kind_of_intentionally_constructed_object`][2]
 - [`kind_of_physical_object`][3]
 
@@ -50,3 +52,5 @@ END_ENTITY;
 [1]: class_of_individual
 [2]: kind_of_intentionally_constructed_object
 [3]: kind_of_physical_object
+[4]: kind_of_activity
+[5]: kind_of_association

@@ -5,6 +5,7 @@
 ## Subtypes
 
 - [`kind_of_ordinary_biological_object`][3]
+- [`kind_of_biological_system_component`][4]
 
 ## EXPRESS Specification
 
@@ -120,3 +121,4 @@ END_ENTITY;
 [1]: class_of_biological_object
 [2]: kind_of_physical_object
 [3]: kind_of_ordinary_biological_object
+[4]: kind_of_biological_system_component

@@ -10,7 +10,7 @@
 
 ```
 ENTITY kind_of_functional_system_component
-  SUBTYPE OF(class_of_functional_system_component, kind_of_system_component);
+  SUBTYPE OF(class_of_functional_system_component, kind_of_system_component, kind_of_functional_object);
 END_ENTITY;
 ```
 

@@ -14,7 +14,7 @@
 
 ```
 ENTITY kind_of_functional_system
-  SUBTYPE OF(class_of_functional_system, kind_of_system);
+  SUBTYPE OF(class_of_functional_system, kind_of_system, kind_of_ordinary_functional_object);
     SELF\kind_of_system.has_component_by_class : SET [1:?] OF kind_of_functional_system_component;
 END_ENTITY;
 ```

@@ -9,6 +9,7 @@
 ## Subtypes
 
 - [`kind_of_ordinary_functional_object`][6]
+- [`kind_of_functional_system_component`][7]
 
 ## EXPRESS Specification
 
@@ -211,3 +212,4 @@ END_ENTITY;
 [4]: kind_of_functional_object
 [5]: role
 [6]: kind_of_ordinary_functional_object
+[7]: kind_of_functional_system_component
