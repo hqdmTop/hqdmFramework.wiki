@@ -15,6 +15,7 @@ category: kind
 aliases:
   - Kind of Functional Object
 tags:
+  - Class
   - Kind
 ---
 

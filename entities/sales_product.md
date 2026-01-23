@@ -7,9 +7,11 @@ supertypes:
   - "[[class_of_sales_product_instance]]"
 sold_under: "[[product_brand]]"
 meets_specification: "[[requirement_specification]]"
-category: entity
+category: class
 aliases:
   - Sales Product
+tags:
+  - Class
 ---
 
 # Sales Product

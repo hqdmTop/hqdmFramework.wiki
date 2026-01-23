@@ -7,7 +7,6 @@ supertypes:
   - "[[spatio_temporal_extent]]"
 defined_by: "[[requirement_specification]]"
 part_of_plan: "[[plan]]"
-category: entity
 aliases:
   - Requirement
 ---

@@ -12,9 +12,12 @@ subtypes:
 component_of: "[[organization]]"
 member_of: "[[class_of_organization_component]]"
 member_of_kind: "[[kind_of_organization_component]]"
-category: entity
+category: state
 aliases:
   - Organization Component
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Organization Component

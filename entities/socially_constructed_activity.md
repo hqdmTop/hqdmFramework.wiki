@@ -16,9 +16,12 @@ subtypes:
 member_of: "[[class_of_socially_constructed_activity]]"
 part_of: "[[reaching_agreement]]"
 part_of_: "[[agreement_execution]]"
-category: entity
+category: state
 aliases:
   - Socially Constructed Activity
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Socially Constructed Activity

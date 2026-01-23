@@ -9,9 +9,11 @@ supertypes:
   - "[[state_of_ordinary_biological_object]]"
   - "[[state_of_system_component]]"
 member_of: "[[class_of_in_place_biological_component]]"
-category: entity
+category: state
 aliases:
   - In-Place Biological Component
+tags:
+  - State
 ---
 
 # In-Place Biological Component

@@ -11,9 +11,12 @@ subtypes:
   - "[[socially_constructed_object]]"
 member_of: "[[class_of_intentionally_constructed_object]]"
 member_of_kind: "[[kind_of_intentionally_constructed_object]]"
-category: entity
+category: state
 aliases:
   - Intentionally Constructed Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Intentionally Constructed Object

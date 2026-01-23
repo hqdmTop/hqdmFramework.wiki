@@ -9,9 +9,12 @@ subtypes:
   - "[[agree_contract]]"
 member_of: "[[class_of_reaching_agreement]]"
 part_of: "[[agreement_process]]"
-category: entity
+category: state
 aliases:
   - Reaching Agreement
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Reaching Agreement

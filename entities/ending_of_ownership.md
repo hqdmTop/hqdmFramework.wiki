@@ -5,7 +5,6 @@ name: ending_of_ownership
 description: An [[event]] that is the ending of an [[ownership]].
 supertypes:
   - "[[event]]"
-category: entity
 aliases:
   - Ending of Ownership
 ---

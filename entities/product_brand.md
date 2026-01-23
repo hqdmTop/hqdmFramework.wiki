@@ -5,9 +5,11 @@ name: product_brand
 description: A [[class_of_sales_product_instance]] that is a set of [[sales_product_instance]] sold under a brand name.
 supertypes:
   - "[[class_of_sales_product_instance]]"
-category: entity
+category: class
 aliases:
   - Product Brand
+tags:
+  - Class
 ---
 
 # Product Brand

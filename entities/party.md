@@ -9,11 +9,13 @@ supertypes:
 subtypes:
   - "[[organization]]"
   - "[[person]]"
-category: entity
+category: state
 aliases:
   - Party
 tags:
   - Abstract
+  - State
+  - WholeLifeObject
 ---
 
 # Party

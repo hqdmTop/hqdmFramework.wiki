@@ -8,9 +8,11 @@ supertypes:
 subtypes:
   - "[[money_asset]]"
 participant_in: "[[ownership]]"
-category: entity
+category: state
 aliases:
   - Asset
+tags:
+  - State
 ---
 
 # Asset

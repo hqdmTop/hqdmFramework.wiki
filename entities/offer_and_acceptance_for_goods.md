@@ -8,9 +8,12 @@ supertypes:
 part_of: "[[sale_of_goods]]"
 consists_of_: "[[offer_for_goods]]"
 consists_of: "[[offer_and_acceptance_for_goods]]"
-category: entity
+category: state
 aliases:
   - Offer and Acceptance for Goods
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Offer and Acceptance for Goods

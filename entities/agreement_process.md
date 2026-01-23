@@ -10,9 +10,12 @@ subtypes:
 member_of: "[[class_of_agreement_process]]"
 consists_of_: "[[agreement_execution]]"
 consists_of: "[[reaching_agreement]]"
-category: entity
+category: state
 aliases:
   - Agreement Process
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Agreement Process

@@ -7,9 +7,12 @@ supertypes:
   - "[[transfer_of_ownership]]"
 references: "[[money_asset]]"
 part_of: "[[exchange_of_goods_and_money]]"
-category: entity
+category: state
 aliases:
   - Transfer of Ownership of Money
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Transfer of Ownership of Money

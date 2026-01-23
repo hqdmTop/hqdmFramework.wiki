@@ -11,9 +11,12 @@ member_of: "[[class_of_agree_contract]]"
 part_of: "[[contract_process]]"
 consists_of_: "[[offer]]"
 consists_of: "[[acceptance_of_offer]]"
-category: entity
+category: state
 aliases:
   - Agree Contract
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Agree Contract

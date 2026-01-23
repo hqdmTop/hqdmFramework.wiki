@@ -10,12 +10,15 @@ subtypes:
   - "[[employment]]"
   - "[[ownership]]"
   - "[[representation_by_sign]]"
-category: entity
+category: state
 aliases:
   - Association
 member_of: "[[class_of_association]]"
 member_of_kind: "[[kind_of_association]]"
 consists_of_participant: "[[participant]]"
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Association

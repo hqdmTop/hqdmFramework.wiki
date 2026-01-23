@@ -5,7 +5,7 @@ name: currency
 description: A [[class_of_amount_of_money]] that is the subset of [[amount_of_money]] that has as members all the money issued by an issuing authority.
 supertypes:
   - "[[class_of_amount_of_money]]"
-category: entity
+category: class
 aliases:
   - Currency
 tags:

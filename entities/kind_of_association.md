@@ -11,6 +11,7 @@ category: kind
 aliases:
   - Kind of Association
 tags:
+  - Class
   - Kind
 ---
 

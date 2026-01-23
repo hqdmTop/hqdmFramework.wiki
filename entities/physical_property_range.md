@@ -8,9 +8,11 @@ supertypes:
 subtypes:
   - "[[physical_quantity_range]]"
 ranges_over: "[[physical_property]]"
-category: entity
+category: class
 aliases:
   - Physical Property Range
+tags:
+  - Class
 ---
 
 # Physical Property Range

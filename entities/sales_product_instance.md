@@ -7,9 +7,12 @@ supertypes:
   - "[[ordinary_functional_object]]"
   - "[[state_of_sales_product_instance]]"
 member_of: "[[class_of_sales_product_instance]]"
-category: entity
+category: state
 aliases:
   - Sales Product Instance
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Sales Product Instance

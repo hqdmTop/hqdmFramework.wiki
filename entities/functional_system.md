@@ -9,9 +9,12 @@ supertypes:
   - "[[system]]"
 member_of: "[[class_of_functional_system]]"
 member_of_kind: "[[kind_of_functional_system]]"
-category: entity
+category: state
 aliases:
   - Functional System
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Functional System

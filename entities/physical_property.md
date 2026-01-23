@@ -9,9 +9,11 @@ subtypes:
   - "[[physical_quantity]]"
 member_of: "[[class_of_physical_property]]"
 member_of_kind: "[[kind_of_physical_property]]"
-category: entity
+category: class
 aliases:
   - Physical Property
+tags:
+  - Class
 ---
 
 # Physical Property

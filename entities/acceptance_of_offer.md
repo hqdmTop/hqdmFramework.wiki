@@ -9,9 +9,12 @@ subtypes:
   - "[[acceptance_of_offer_for_goods]]"
 references: "[[offer]]"
 part_of: "[[agree_contract]]"
-category: entity
+category: state
 aliases:
   - Acceptance of Offer
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Acceptance of Offer

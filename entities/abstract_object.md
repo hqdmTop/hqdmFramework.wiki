@@ -8,7 +8,6 @@ supertypes:
 subtypes:
   - "[[class]]"
   - "[[relationship]]"
-category: entity
 aliases:
   - Abstract Object
 ---

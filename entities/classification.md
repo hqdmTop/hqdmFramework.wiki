@@ -7,7 +7,6 @@ supertypes:
   - "[[relationship]]"
 classifier: "[[class]]"
 member: "[[thing]]"
-category: entity
 aliases:
   - Classification
 ---

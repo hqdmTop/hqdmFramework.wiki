@@ -10,6 +10,7 @@ category: kind
 aliases:
   - Kind of Position
 tags:
+  - Class
   - Kind
 ---
 

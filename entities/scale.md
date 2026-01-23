@@ -7,7 +7,6 @@ supertypes:
   - "[[function_]]"
 unit: "[[unit_of_measure]]"
 domain: "[[kind_of_physical_quantity]]"
-category: entity
 aliases:
   - Scale
 ---

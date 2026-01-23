@@ -14,9 +14,12 @@ subtypes:
   - "[[socially_constructed_activity]]"
 member_of: "[[class_of_socially_constructed_object]]"
 member_of_kind: "[[kind_of_socially_constructed_object]]"
-category: entity
+category: state
 aliases:
   - Socially Constructed Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Socially Constructed Object

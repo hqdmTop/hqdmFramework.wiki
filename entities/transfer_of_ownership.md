@@ -13,9 +13,12 @@ references: "[[asset]]"
 part_of: "[[exchange_of_goods_and_money]]"
 consists_of_participant_: "[[transferee]]"
 consists_of_participant: "[[transferor]]"
-category: entity
+category: state
 aliases:
   - Transfer of Ownership
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Transfer of Ownership

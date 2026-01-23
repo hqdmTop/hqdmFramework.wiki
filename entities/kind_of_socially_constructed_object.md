@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Socially Constructed Object
 tags:
+  - Class
   - Kind
 ---
 

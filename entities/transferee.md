@@ -7,9 +7,11 @@ supertypes:
   - "[[participant]]"
   - "[[state_of_party]]"
 participant_in: "[[transfer_of_ownership]]"
-category: entity
+category: state
 aliases:
   - Transferee
+tags:
+  - State
 ---
 
 # Transferee

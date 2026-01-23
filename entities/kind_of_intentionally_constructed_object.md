@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Intentionally Constructed Object
 tags:
+  - Class
   - Kind
 ---
 

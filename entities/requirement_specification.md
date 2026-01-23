@@ -6,9 +6,11 @@ description: A [[class_of_spatio_temporal_extent]] that is the intersection_of o
 supertypes:
   - "[[class_of_spatio_temporal_extent]]"
 intersection_of: "[[class_of_state]]"
-category: entity
+category: class
 aliases:
   - Requirement Specification
+tags:
+  - Class
 ---
 
 # Requirement Specification

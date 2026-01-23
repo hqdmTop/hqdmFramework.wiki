@@ -7,9 +7,11 @@ supertypes:
   - "[[physical_property]]"
 member_of: "[[class_of_physical_quantity]]"
 member_of_kind: "[[kind_of_physical_quantity]]"
-category: entity
+category: class
 aliases:
   - Physical Quantity
+tags:
+  - Class
 ---
 
 # Physical Quantity

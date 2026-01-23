@@ -5,9 +5,11 @@ name: description
 description: A [[representation_by_pattern]] that describes some [[thing]].
 supertypes:
   - "[[representation_by_pattern]]"
-category: entity
+category: class
 aliases:
   - Description
+tags:
+  - Class
 ---
 
 # Description

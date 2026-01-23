@@ -11,6 +11,7 @@ category: kind
 aliases:
   - Kind of Biological System Component
 tags:
+  - Class
   - Kind
 ---
 

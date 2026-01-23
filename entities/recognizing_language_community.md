@@ -7,9 +7,11 @@ supertypes:
   - "[[participant]]"
   - "[[state_of_language_community]]"
 participant_in: "[[representation_by_sign]]"
-category: entity
+category: state
 aliases:
   - Recognizing Language Community
+tags:
+  - State
 ---
 
 # Recognizing Language Community

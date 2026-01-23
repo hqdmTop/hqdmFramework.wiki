@@ -9,9 +9,12 @@ ending: "[[ending_of_ownership]]"
 beginning: "[[beginning_of_ownership]]"
 consists_of_participant: "[[owner]]"
 consists_of_participant_: "[[asset]]"
-category: entity
+category: state
 aliases:
   - Ownership
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Ownership

@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Ordinary Functional Object
 tags:
+  - Class
   - Kind
 ---
 

@@ -8,9 +8,12 @@ supertypes:
 subtypes:
   - "[[plan]]"
 member_of: "[[class_of_possible_world]]"
-category: entity
+category: state
 aliases:
   - Possible World
+tags:
+  - WholeLifeObject
+  - State
 ---
 
 # Possible World

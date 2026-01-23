@@ -8,9 +8,12 @@ supertypes:
 part_of: "[[sale_of_goods]]"
 consists_of_: "[[transfer_of_ownership_of_money]]"
 consists_of: "[[transfer_of_ownership]]"
-category: entity
+category: state
 aliases:
   - Exchange of Goods and Money
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Exchange of Goods and Money

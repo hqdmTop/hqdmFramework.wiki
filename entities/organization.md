@@ -11,9 +11,12 @@ subtypes:
   - "[[language_community]]"
 member_of: "[[class_of_organization]]"
 member_of_kind: "[[kind_of_organization]]"
-category: entity
+category: state
 aliases:
   - Organization
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Organization

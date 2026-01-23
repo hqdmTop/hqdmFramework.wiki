@@ -8,9 +8,11 @@ supertypes:
   - "[[state_of_functional_system_component]]"
   - "[[state_of_ordinary_functional_object]]"
 member_of: "[[class_of_installed_functional_system_component]]"
-category: entity
+category: state
 aliases:
   - Installed Functional System Component
+tags:
+  - State
 ---
 
 # Installed Functional System Component

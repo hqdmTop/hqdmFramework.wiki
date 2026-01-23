@@ -8,9 +8,12 @@ supertypes:
   - "[[state_of_position]]"
 member_of: "[[class_of_position]]"
 member_of_kind: "[[kind_of_position]]"
-category: entity
+category: state
 aliases:
   - Position
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Position

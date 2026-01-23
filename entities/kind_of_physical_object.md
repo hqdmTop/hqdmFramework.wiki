@@ -15,6 +15,7 @@ category: kind
 aliases:
   - Kind of Physical Object
 tags:
+  - Class
   - Kind
 ---
 

@@ -6,9 +6,11 @@ description: A [[state_of_person]] that is a `participant_in` an [[employment]].
 supertypes:
   - "[[state_of_person]]"
 participant_in: "[[employment]]"
-category: entity
+category: state
 aliases:
   - Employee
+tags:
+  - State
 ---
 
 # Employee

@@ -7,7 +7,6 @@ supertypes:
   - "[[aggregation]]"
 subtypes:
   - "[[temporal_composition]]"
-category: entity
 aliases:
   - Composition
 ---

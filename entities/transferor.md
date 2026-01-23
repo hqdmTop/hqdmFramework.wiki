@@ -8,9 +8,11 @@ supertypes:
   - "[[state_of_party]]"
 temporal_part_of: "[[owner]]"
 participant_in: "[[transfer_of_ownership]]"
-category: entity
+category: state
 aliases:
   - Transferor
+tags:
+  - State
 ---
 
 # Transferor

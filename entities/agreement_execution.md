@@ -9,9 +9,12 @@ subtypes:
   - "[[contract_execution]]"
 member_of: "[[class_of_agreement_execution]]"
 part_of: "[[agreement_process]]"
-category: entity
+category: state
 aliases:
   - Agreement Execution
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Agreement Execution

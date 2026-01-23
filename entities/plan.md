@@ -5,9 +5,12 @@ name: plan
 description: A [[possible_world]] that some party would like to bring about.
 supertypes:
   - "[[possible_world]]"
-category: entity
+category: state
 aliases:
   - Plan
+tags:
+  - WholeLifeObject
+  - State
 ---
 
 # Plan

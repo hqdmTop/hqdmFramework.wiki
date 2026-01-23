@@ -9,9 +9,12 @@ supertypes:
   - "[[state_of_person]]"
 member_of: "[[class_of_person]]"
 member_of_kind: "[[kind_of_person]]"
-category: entity
+category: state
 aliases:
   - Person
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Person

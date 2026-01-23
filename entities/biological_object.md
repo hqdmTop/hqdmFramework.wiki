@@ -11,9 +11,12 @@ subtypes:
   - "[[ordinary_biological_object]]"
 member_of: "[[class_of_biological_object]]"
 member_of_kind: "[[kind_of_biological_object]]"
-category: entity
+category: state
 aliases:
   - Biological Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Biological Object

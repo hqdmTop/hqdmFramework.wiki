@@ -17,7 +17,6 @@ member_of: "[[class_of_spatio_temporal_extent]]"
 temporal__part_of: "[[spatio_temporal_extent]]"
 aggregated_into: "[[spatio_temporal_extent]]"
 consists__of: "[[spatio_temporal_extent]]"
-category: entity
 aliases:
   - Spatio-Temporal Extent
 ---

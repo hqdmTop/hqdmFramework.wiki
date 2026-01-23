@@ -10,6 +10,7 @@ category: kind
 aliases:
   - Kind of Person
 tags:
+  - Class
   - Kind
 ---
 

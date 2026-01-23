@@ -10,6 +10,7 @@ category: kind
 aliases:
   - Kind of Physical Quantity
 tags:
+  - Class
   - Kind
 ---
 

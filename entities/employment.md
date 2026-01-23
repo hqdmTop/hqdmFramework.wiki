@@ -7,9 +7,12 @@ supertypes:
   - "[[association]]"
 consists_of_participant: "[[employer]]"
 consists_of_participant_: "[[employee]]"
-category: entity
+category: state
 aliases:
   - Employment
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Employment

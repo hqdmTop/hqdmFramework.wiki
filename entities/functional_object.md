@@ -13,9 +13,12 @@ subtypes:
 member_of: "[[class_of_functional_object]]"
 intended_role: "[[role]]"
 member_of_kind: "[[kind_of_functional_object]]"
-category: entity
+category: state
 aliases:
   - Functional Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Functional Object

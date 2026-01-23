@@ -10,9 +10,12 @@ supertypes:
 member_of: "[[class_of_sign]]"
 member_of_: "[[pattern]]"
 participant_in: "[[representation_by_sign]]"
-category: entity
+category: state
 aliases:
   - Sign
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Sign

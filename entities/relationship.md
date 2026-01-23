@@ -12,7 +12,7 @@ subtypes:
   - "[[function_]]"
   - "[[specialization]]"
 member_of: "[[class_of_relationship]]"
-category: entity
+category: state
 aliases:
   - Relationship
 tags:

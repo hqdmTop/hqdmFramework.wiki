@@ -14,9 +14,12 @@ subtypes:
   - "[[system_component]]"
 member_of: "[[class_of_physical_object]]"
 member_of_kind: "[[kind_of_physical_object]]"
-category: entity
+category: state
 aliases:
   - Physical Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Physical Object

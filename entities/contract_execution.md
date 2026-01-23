@@ -9,9 +9,12 @@ subtypes:
   - "[[exchange_of_goods_and_money]]"
 member_of: "[[class_of_contract_execution]]"
 part_of: "[[contract_process]]"
-category: entity
+category: state
 aliases:
   - Contract Execution
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Contract Execution

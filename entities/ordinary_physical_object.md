@@ -12,9 +12,12 @@ subtypes:
   - "[[system]]"
 member_of: "[[class_of_ordinary_physical_object]]"
 member_of_kind: "[[kind_of_ordinary_physical_object]]"
-category: entity
+category: state
 aliases:
   - Ordinary Physical Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Ordinary Physical Object

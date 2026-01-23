@@ -11,6 +11,7 @@ category: kind
 aliases:
   - Kind of Organization
 tags:
+  - Class
   - Kind
 ---
 

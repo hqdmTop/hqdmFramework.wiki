@@ -7,7 +7,6 @@ supertypes:
   - "[[relationship]]"
 superclass: "[[class]]"
 subclass: "[[class]]"
-category: entity
 aliases:
   - Specialization
 ---

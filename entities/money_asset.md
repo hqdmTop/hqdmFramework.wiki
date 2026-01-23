@@ -6,9 +6,11 @@ description: An [[asset]] that is a [[state_of_amount_of_money]].
 supertypes:
   - "[[asset]]"
   - "[[state_of_amount_of_money]]"
-category: entity
+category: state
 aliases:
   - Money Asset
+tags:
+  - State
 ---
 
 # Money Asset

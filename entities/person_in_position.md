@@ -8,7 +8,7 @@ supertypes:
   - "[[state_of_person]]"
   - "[[state_of_position]]"
 member_of: "[[class_of_person_in_position]]"
-category: entity
+category: state
 aliases:
   - Person in Position
 tags:

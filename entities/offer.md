@@ -9,9 +9,12 @@ subtypes:
   - "[[offer_for_goods]]"
 member_of: "[[class_of_offer]]"
 part_of: "[[agree_contract]]"
-category: entity
+category: state
 aliases:
   - Offer
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Offer

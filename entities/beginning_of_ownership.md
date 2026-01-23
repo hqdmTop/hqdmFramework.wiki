@@ -5,7 +5,6 @@ name: beginning_of_ownership
 description: An [[event]] that is the beginning of an ownership association.
 supertypes:
   - "[[event]]"
-category: entity
 aliases:
   - Beginning of Ownership
 ---

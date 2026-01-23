@@ -9,9 +9,12 @@ supertypes:
   - "[[system_component]]"
 component_of: "[[biological_system]]"
 member_of: "[[class_of_biological_system_component]]"
-category: entity
+category: state
 aliases:
   - Biological System Component
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Biological System Component

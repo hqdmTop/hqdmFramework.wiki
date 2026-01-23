@@ -7,9 +7,11 @@ supertypes:
   - "[[class_of_participant]]"
 part_of_by_class: "[[kind_of_activity]]"
 part_of_by_class_: "[[kind_of_association]]"
-category: entity
+category: class
 aliases:
   - Role
+tags:
+  - Class
 ---
 
 # Role

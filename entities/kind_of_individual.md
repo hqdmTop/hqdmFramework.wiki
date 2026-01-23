@@ -14,6 +14,7 @@ category: kind
 aliases:
   - Kind of Individual
 tags:
+  - Class
   - Kind
 ---
 

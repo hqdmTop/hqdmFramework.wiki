@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Biological System
 tags:
+  - Class
   - Kind
 ---
 

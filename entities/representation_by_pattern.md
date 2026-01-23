@@ -12,9 +12,11 @@ subtypes:
 represented: "[[thing]]"
 consists_of_by_class: "[[pattern]]"
 consists_of_in_members: "[[recognizing_language_community]]"
-category: entity
+category: state
 aliases:
   - Representation by Pattern
+tags:
+  - Class
 ---
 
 # Representation by Pattern

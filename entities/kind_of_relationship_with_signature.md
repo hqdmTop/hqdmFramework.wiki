@@ -12,6 +12,7 @@ category: kind
 aliases:
   - Kind of Relationship with Signature
 tags:
+  - Class
   - Kind
 ---
 

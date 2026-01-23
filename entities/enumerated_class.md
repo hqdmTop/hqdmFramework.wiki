@@ -5,9 +5,11 @@ name: enumerated_class
 description: A [[class]] where each `member__of` the [[class]] is known.
 supertypes:
   - "[[class]]"
-category: entity
+category: class
 aliases:
   - Enumerated Class
+tags:
+  - Class
 ---
 
 # Enumerated Class

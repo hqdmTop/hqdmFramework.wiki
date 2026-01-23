@@ -15,6 +15,7 @@ category: kind
 aliases:
   - Kind of System
 tags:
+  - Class
   - Kind
 ---
 

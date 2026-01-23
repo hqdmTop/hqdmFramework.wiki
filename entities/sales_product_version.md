@@ -7,9 +7,11 @@ supertypes:
   - "[[class_of_sales_product_instance]]"
 sold_as: "[[sales_product]]"
 successor: "[[sales_product_version]]"
-category: entity
+category: class
 aliases:
   - Sales Product Version
+tags:
+  - Class
 ---
 
 # Sales Product Version

@@ -7,9 +7,12 @@ supertypes:
   - "[[contract_process]]"
 consists_of_: "[[exchange_of_goods_and_money]]"
 consists_of: "[[offer_and_acceptance_for_goods]]"
-category: entity
+category: state
 aliases:
   - Sale of Goods
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Sale of Goods

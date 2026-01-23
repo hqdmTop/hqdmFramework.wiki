@@ -7,9 +7,12 @@ supertypes:
   - "[[offer]]"
 references: "[[exchange_of_goods_and_money]]"
 part_of: "[[offer_and_acceptance_for_goods]]"
-category: entity
+category: state
 aliases:
   - Offer for Goods
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Offer for Goods

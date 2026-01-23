@@ -10,9 +10,12 @@ subtypes:
 member_of: "[[class_of_contract_process]]"
 consists_of_: "[[contract_execution]]"
 consists_of: "[[agree_contract]]"
-category: entity
+category: state
 aliases:
   - Contract Process
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Contract Process

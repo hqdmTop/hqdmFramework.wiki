@@ -7,7 +7,6 @@ subtypes:
   - "[[abstract_object]]"
   - "[[spatio_temporal_extent]]"
 member__of: "[[class]]"
-category: entity
 aliases:
   - Thing
 ---

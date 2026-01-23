@@ -12,6 +12,7 @@ category: kind
 aliases:
   - Kind of Functional System
 tags:
+  - Class
   - Kind
 ---
 

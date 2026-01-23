@@ -17,9 +17,11 @@ subtypes:
   - "[[transferor]]"
 member_of: "[[class_of_participant]]"
 member_of_kind: "[[role]]"
-category: entity
+category: state
 aliases:
   - Participant
+tags:
+  - State
 ---
 
 # Participant

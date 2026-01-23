@@ -5,9 +5,11 @@ name: price
 description: A [[class_of_amount_of_money]] that is the `consideration_by_class` in an [[offering]].
 supertypes:
   - "[[class_of_amount_of_money]]"
-category: entity
+category: class
 aliases:
   - Price
+tags:
+  - Class
 ---
 
 # Price

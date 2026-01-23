@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Ordinary Biological Object
 tags:
+  - Class
   - Kind
 ---
 

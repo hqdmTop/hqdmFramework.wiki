@@ -7,7 +7,6 @@ supertypes:
   - "[[relationship]]"
 member_of_kind: "[[kind_of_relationship_with_signature]]"
 involves: "[[classification]]"
-category: entity
 aliases:
   - Defined Relationship
 ---

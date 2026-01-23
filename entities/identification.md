@@ -7,9 +7,11 @@ supertypes:
   - "[[representation_by_pattern]]"
 subtypes:
   - "[[identification_of_physical_quantity]]"
-category: entity
+category: state
 aliases:
   - Identification
+tags:
+  - Class
 ---
 
 # Identification

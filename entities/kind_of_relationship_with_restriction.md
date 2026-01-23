@@ -9,6 +9,8 @@ required_role_player: "[[classification]]"
 category: kind
 aliases:
   - Kind of Relationship with Restriction
+tags:
+  - Kind
 ---
 
 # Kind of Relationship with Restriction

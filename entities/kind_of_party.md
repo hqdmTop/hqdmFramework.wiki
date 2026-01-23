@@ -13,6 +13,7 @@ category: kind
 aliases:
   - Kind of Party
 tags:
+  - Class
   - Kind
 ---
 

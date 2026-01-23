@@ -11,9 +11,12 @@ subtypes:
 member_of: "[[class_of_biological_system]]"
 natural_role: "[[role]]"
 member_of_kind: "[[kind_of_biological_system]]"
-category: entity
+category: state
 aliases:
   - Biological System
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Biological System

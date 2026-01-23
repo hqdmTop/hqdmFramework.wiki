@@ -5,7 +5,6 @@ name: temporal_composition
 description: A [[composition]] where the part is the entire whole spatially, but part of the whole temporally.
 supertypes:
   - "[[composition]]"
-category: entity
 aliases:
   - Temporal Composition
 ---

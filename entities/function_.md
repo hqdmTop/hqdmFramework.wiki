@@ -8,7 +8,6 @@ supertypes:
 subtypes:
   - "[[scale]]"
   - "[[unit_of_measure]]"
-category: entity
 aliases:
   - Function
 ---

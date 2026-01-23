@@ -11,6 +11,7 @@ category: kind
 aliases:
   - Kind of Functional System Component
 tags:
+  - Class
   - Kind
 ---
 

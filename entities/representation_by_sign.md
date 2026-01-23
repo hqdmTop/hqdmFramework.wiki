@@ -10,9 +10,12 @@ member_of: "[[class_of_representation]]"
 member_of_: "[[representation_by_pattern]]"
 consists_of_: "[[recognizing_language_community]]"
 consists_of: "[[sign]]"
-category: entity
+category: state
 aliases:
   - Representation by Sign
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Representation by Sign

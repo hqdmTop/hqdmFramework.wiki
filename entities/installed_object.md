@@ -11,9 +11,11 @@ subtypes:
   - "[[installed_functional_system_component]]"
   - "[[person_in_position]]"
 member_of: "[[class_of_installed_object]]"
-category: entity
+category: state
 aliases:
   - Installed Object
+tags:
+  - State
 ---
 
 # Installed Object

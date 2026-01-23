@@ -11,9 +11,11 @@ class_of_offered: "[[class_of_individual]]"
 consideration_by_class: "[[price]]"
 offeror: "[[party]]"
 period_offered: "[[period_of_time]]"
-category: entity
+category: class
 aliases:
   - Offering
+tags:
+  - Class
 ---
 
 # Offering

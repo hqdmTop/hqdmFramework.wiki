@@ -8,9 +8,11 @@ supertypes:
 represented: "[[physical_quantity]]"
 value_: REAL
 uses: "[[scale]]"
-category: entity
+category: state
 aliases:
   - Identification of Physical Quantity
+tags:
+  - Class
 ---
 
 # Identification of Physical Quantity

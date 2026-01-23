@@ -14,6 +14,7 @@ category: kind
 aliases:
   - Kind of System Component
 tags:
+  - Class
   - Kind
 ---
 

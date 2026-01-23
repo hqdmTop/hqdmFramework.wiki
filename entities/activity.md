@@ -16,9 +16,12 @@ part_of: "[[activity]]"
 member_of_kind: "[[kind_of_activity]]"
 consists_of: "[[activity]]"
 consists_of_participant: "[[participant]]"
-category: entity
+category: state
 aliases:
   - Activity
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Activity

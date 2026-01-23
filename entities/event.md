@@ -10,7 +10,6 @@ subtypes:
   - "[[ending_of_ownership]]"
   - "[[point_in_time]]"
 member_of: "[[class_of_event]]"
-category: entity
 aliases:
   - Event
 ---

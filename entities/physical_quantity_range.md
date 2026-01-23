@@ -7,9 +7,11 @@ supertypes:
   - "[[physical_property_range]]"
 upper_bound: "[[physical_quantity]]"
 lower_bound: "[[physical_quantity]]"
-category: entity
+category: class
 aliases:
   - Physical Quantity Range
+tags:
+  - Class
 ---
 
 # Physical Quantity Range

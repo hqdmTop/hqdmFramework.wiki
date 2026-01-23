@@ -13,9 +13,12 @@ subtypes:
   - "[[possible_world]]"
 member_of: "[[class_of_individual]]"
 member_of_kind: "[[kind_of_individual]]"
-category: entity
+category: state
 aliases:
   - Individual
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Individual

@@ -7,9 +7,12 @@ supertypes:
   - "[[organization]]"
   - "[[state_of_language_community]]"
   - "[[state_of_organization]]"
-category: entity
+category: state
 aliases:
   - Language Community
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Language Community

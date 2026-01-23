@@ -5,9 +5,11 @@ name: pattern
 description: A [[class_of_sign]] where all the signs are of the same `pattern`.
 supertypes:
   - "[[class_of_sign]]"
-category: entity
+category: class
 aliases:
   - Pattern
+tags:
+  - Class
 ---
 
 # Pattern

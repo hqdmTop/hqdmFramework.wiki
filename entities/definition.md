@@ -6,9 +6,11 @@ description: A [[representation_by_pattern]] that defines a [[class]].
 supertypes:
   - "[[representation_by_pattern]]"
 represented: "[[class]]"
-category: entity
+category: class
 aliases:
   - Definition
+tags:
+  - Class
 ---
 
 # Definition

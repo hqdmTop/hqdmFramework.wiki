@@ -12,9 +12,12 @@ subtypes:
   - "[[sales_product_instance]]"
 member_of: "[[ordinary_functional_object]]"
 member_of_kind: "[[kind_of_ordinary_functional_object]]"
-category: entity
+category: state
 aliases:
   - Ordinary Functional Object
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Ordinary Functional Object

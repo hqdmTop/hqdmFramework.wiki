@@ -9,7 +9,6 @@ subtypes:
   - "[[composition]]"
 whole: "[[spatio_temporal_extent]]"
 part: "[[spatio_temporal_extent]]"
-category: entity
 aliases:
   - Aggregation
 ---

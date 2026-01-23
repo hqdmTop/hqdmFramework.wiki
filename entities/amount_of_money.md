@@ -9,9 +9,12 @@ supertypes:
   - "[[state_of_amount_of_money]]"
 member_of: "[[class_of_amount_of_money]]"
 member_of_currency: "[[currency]]"
-category: entity
+category: state
 aliases:
   - Amount of Money
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # Amount of Money

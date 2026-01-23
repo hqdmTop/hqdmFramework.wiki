@@ -9,9 +9,11 @@ subtypes:
   - "[[possible_world]]"
 temporal_part_of: "[[possible_world]]"
 member_of: "[[class_of_period_of_time]]"
-category: entity
+category: state
 aliases:
   - Period of Time
+tags:
+  - State
 ---
 
 # Period of Time

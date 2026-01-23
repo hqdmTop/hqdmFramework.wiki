@@ -12,9 +12,12 @@ subtypes:
   - "[[party]]"
 member_of: "[[class_of_system]]"
 member_of_kind: "[[kind_of_system]]"
-category: entity
+category: state
 aliases:
   - System
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # System

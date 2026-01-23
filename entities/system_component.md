@@ -12,9 +12,12 @@ subtypes:
   - "[[organization_component]]"
 component_of: "[[system]]"
 member_of: "[[class_of_system_component]]"
-category: entity
+category: state
 aliases:
   - System Component
+tags:
+  - State
+  - WholeLifeObject
 ---
 
 # System Component

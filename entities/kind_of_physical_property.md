@@ -11,6 +11,7 @@ category: kind
 aliases:
   - Kind of Physical Property
 tags:
+  - Class
   - Kind
 ---
 

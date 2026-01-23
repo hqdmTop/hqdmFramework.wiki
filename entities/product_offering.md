@@ -6,9 +6,11 @@ description: An [[offering]] that is for a [[sales_product]].
 supertypes:
   - "[[offering]]"
 class_of_offered: "[[sales_product]]"
-category: entity
+category: class
 aliases:
   - Product Offering
+tags:
+  - Class
 ---
 
 # Product Offering
