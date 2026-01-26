@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `references`: A references relationship type where a `transfer_of_ownership_of_money` references exactly one [`money_asset`][3].
+- `references`: A `references` relationship type where a `transfer_of_ownership_of_money` `references` exactly one [`money_asset`][3].
 - `part_of`: A `part_of` relationship type where a `transfer_of_ownership_of_money` may be a `part_of` at most one [`exchange_of_goods_and_money`][4].
 
 ## EXPRESS Specification

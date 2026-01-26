@@ -5,7 +5,7 @@
 ## Attributes
 
 - `member_of`: A `member_of` relationship type where a `biological_system` may be a `member_of` one or more [`class_of_biological_system`][3].
-- `natural_role`: A `member_of` relationship type where a `biological_system` has a natural [`role`][4] that it plays
+- `natural_role`: A `member_of` relationship type where a `biological_system` has a natural [`role`][4] that it plays.
   - Example: My circulatory system has the natural role of circulating blood around the body.
 - `member_of_kind`: A `member_of_kind` relationship type where a `biological_system` may be a `member_of` one or more [`kind_of_biological_system`][5].
 

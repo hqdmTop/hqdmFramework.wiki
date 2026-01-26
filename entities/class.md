@@ -4,7 +4,7 @@
 
 ## Attributes
 
-- `member__of`: A `member_of` relationship type where a class may be a `member_of` one or more [`class_of_class`][2].
+- `member_of`: A `member_of` relationship type where a class may be a `member_of` one or more [`class_of_class`][2].
 - `has_superclass`: A relationship type where each `member_of` the `class` is a `member_of` the superclass.
 
 ## Subtypes
